@@ -182,17 +182,6 @@ textarea.nt{width:100%;min-height:64px;padding:8px 10px;border:1px solid var(--r
 .warn{font-size:13px;color:var(--muted);border-left:3px solid var(--pen);padding-left:10px;margin:8px 0}
 @media(prefers-reduced-motion:reduce){.orb{transition:none}.sgrid button.bad{animation:none}}
 
-/* daily/vocab */
-.art{font-size:18px;line-height:1.85;background:var(--soft);border-radius:10px;padding:14px 16px;margin:8px 0}
-.art mark{background:color-mix(in srgb,var(--R) 28%,transparent);color:inherit;border-radius:4px;padding:0 2px}
-.chrow{display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:center;padding:8px 0;border-top:1px solid var(--rule)}
-.chrow b{font-size:16px}.chrow span{display:block;font-size:13px;color:var(--muted)}
-.fc{background:var(--soft);border-radius:12px;padding:22px 16px;text-align:center;margin:10px 0;min-height:130px}
-.fc .w{font-size:26px;font-weight:700}.fc .bk{margin-top:10px;text-align:left}
-.inp{width:100%;font:inherit;padding:8px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink);box-sizing:border-box;margin:0 0 8px}
-.vrow{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:10px 0;border-top:1px solid var(--rule)}
-.vrow b{font-size:16px}.vrow small{color:var(--muted);display:block}
-
 /* diagnose */
 .dgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
 .dgroup{background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--sk);border-radius:10px;padding:12px 14px;margin-bottom:12px}
@@ -239,7 +228,7 @@ footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);f
 </style>
 </head>
 <body>
-<div class="ticker" aria-label="最新消息"><div class="track">11/28 新增「每日一文」與「單字簿」：每天一篇短文、重點語塊一鍵收藏、間隔複習｜11/28 新增「讀書方法」互動區：番茄鐘滾動背誦、舒爾特方格、4-4-3 呼吸、睡前音頻與啟動清單｜11/28 新增口說 Part 1 題庫 10 題：中文題意、三步驟答法、實用句型、原創示範回答，可遮住答案練習並計時｜11/27 上線：聽說讀寫共 44 條痛點，分 Band 5、6、7、8+ 四個關卡，另有痛點診斷與分數換算｜內容為備考整理，非官方資料，請同時對照 IELTS 官方說明</div></div>
+<div class="ticker" aria-label="最新消息"><div class="track">11/28 新增「讀書方法」互動區：番茄鐘滾動背誦、舒爾特方格、4-4-3 呼吸、睡前音頻與啟動清單｜11/28 新增口說 Part 1 題庫 10 題：中文題意、三步驟答法、實用句型、原創示範回答，可遮住答案練習並計時｜11/27 上線：聽說讀寫共 44 條痛點，分 Band 5、6、7、8+ 四個關卡，另有痛點診斷與分數換算｜內容為備考整理，非官方資料，請同時對照 IELTS 官方說明</div></div>
 <div class="bar">
   <div class="wrap">
     <div class="brand">
@@ -255,8 +244,6 @@ footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);f
       <a href="#speaking" data-v="speaking" style="--c:var(--S)"><i></i>口說</a>
       <a href="#bank" data-v="bank" style="--c:var(--S)"><i></i>口說題庫</a>
       <a href="#study" data-v="study" style="--c:var(--ok)"><i></i>讀書方法</a>
-      <a href="#daily" data-v="daily" style="--c:var(--R)"><i></i>每日一文</a>
-      <a href="#vocab" data-v="vocab" style="--c:var(--W)"><i></i>單字簿</a>
       <a href="#diagnose" data-v="diagnose"><i></i>痛點診斷</a>
       <a href="#bands" data-v="bands"><i></i>Band 工具</a>
       <a href="#all" data-v="all"><i></i>全部痛點</a>
@@ -707,37 +694,6 @@ const BANK=[
  focus:"未來意願：would like to；條件：depends on whether"}
 ];
 
-const ART=[
-{id:"A1",topic:"工作",title:"Working from Home",zh:"在家工作",
-text:"More people now work from home, and the change has a mixed effect on daily life. On the one hand, employees save time because they no longer have to commute, which allows them to spend more time with their families. On the other hand, it can be hard to switch off after work, so some people end up working longer hours than before. In the long run, companies will need to find a balance between flexibility and teamwork. Many experts argue that a hybrid model offers the best of both worlds.",
-ch:[["On the one hand","on the one hand ... on the other hand","一方面…另一方面（對比論點）"],["switch off","switch off","放鬆、不再想工作"],["end up working","end up + V-ing","最後落得…"],["In the long run","in the long run","長遠來看"],["find a balance between","find a balance between A and B","在 A 與 B 之間取得平衡"],["offers the best of both worlds","offer the best of both worlds","兩全其美"]],
-q:[["What is one benefit of working from home?","It saves commuting time, so people can spend more time with family."],["What do many experts suggest?","A hybrid model, mixing home and office work."]]},
-{id:"A2",topic:"城市",title:"Cities and Public Transport",zh:"城市與大眾運輸",
-text:"Cities around the world are encouraging residents to use public transport rather than private cars. Heavy traffic causes air pollution, and it also wastes a great deal of time. Some governments have introduced congestion charges, which discourage drivers from entering the city centre. As a result, the number of cyclists has risen sharply. However, critics point out that people living in rural areas still depend on cars, so any policy should take their needs into account.",
-ch:[["encouraging residents to use","encourage sb to do sth","鼓勵某人做某事"],["rather than","A rather than B","而不是"],["a great deal of","a great deal of + 不可數名詞","大量的"],["As a result","as a result","因此"],["risen sharply","rise sharply","急遽上升"],["point out that","point out that","指出"],["take their needs into account","take sth into account","把…納入考量"],["depend on","depend on","依賴"]],
-q:[["Why do governments introduce congestion charges?","To discourage drivers from entering the city centre."],["Why do critics object to such policies?","People in rural areas still depend on cars."]]},
-{id:"A3",topic:"教育與健康",title:"Sleep and Study",zh:"睡眠與讀書",
-text:"Students often sacrifice sleep in order to study, but research suggests this habit does more harm than good. When we are tired, it becomes difficult to concentrate, and memories formed during the day are less likely to be retained. A regular sleep schedule can improve both mood and academic performance. Teachers therefore advise learners to review new material in the evening and then get a good night's rest.",
-ch:[["sacrifice sleep in order to","sacrifice A in order to do B","為了…而犧牲 A"],["does more harm than good","do more harm than good","弊大於利"],["concentrate","concentrate on","專心於"],["less likely to be retained","be (un)likely to + V","(不)太可能"],["improve both mood and academic performance","improve performance","提升表現"],["get a good night's rest","get a good night's rest","睡個好覺"]],
-q:[["What happens to memory when we are tired?","Memories from the day are less likely to be retained."],["When should learners review new material?","In the evening, followed by a good night's sleep."]]},
-{id:"A4",topic:"環境",title:"The Plastic Problem",zh:"塑膠問題",
-text:"Plastic waste is one of the most serious environmental problems of our time. Much of it ends up in the ocean, where it harms marine life. Individuals can make a difference by carrying reusable bags and bottles, but many argue that large companies should take more responsibility. Stricter regulations on packaging could reduce the amount of rubbish we produce. Ultimately, a combination of personal effort and government action is needed.",
-ch:[["ends up in","end up in","最後落到…"],["marine life","marine life","海洋生物"],["make a difference","make a difference","帶來改變"],["take more responsibility","take responsibility for","承擔責任"],["reduce the amount of","reduce the amount of","減少…的量"],["Ultimately","ultimately","最終"],["a combination of","a combination of A and B","A 與 B 的結合"]],
-q:[["Where does much plastic waste end up?","In the ocean."],["What does the writer say is needed in the end?","Personal effort combined with government action."]]},
-{id:"A5",topic:"食品",title:"A Changing Food Industry",zh:"改變中的食品產業",
-text:"The food industry is changing quickly as consumers become more health-conscious. Many customers now check ingredient labels and prefer products with less sugar. To meet this demand, manufacturers are developing plant-based alternatives that taste similar to traditional options. Small businesses can stand out by focusing on quality and sustainability, rather than competing on price alone.",
-ch:[["health-conscious","health-conscious","重視健康的"],["ingredient labels","ingredient label","成分標示"],["meet this demand","meet the demand","滿足需求"],["plant-based alternatives","plant-based alternative","植物基替代品"],["stand out","stand out","脫穎而出"],["focusing on","focus on","專注於"],["competing on price","compete on price","以價格競爭"],["sustainability","sustainability","永續性"]],
-q:[["Why are manufacturers making plant-based products?","To meet the demand of health-conscious consumers."],["How can small businesses stand out?","By focusing on quality and sustainability instead of price."]]},
-{id:"A6",topic:"科技",title:"Technology and Language Learning",zh:"科技與語言學習",
-text:"Technology has transformed the way people learn languages. With a smartphone, learners can practise speaking at any time, receive instant feedback, and access thousands of lessons. Nevertheless, apps cannot completely replace real conversation. Learners who combine regular practice with opportunities to speak to native speakers tend to make faster progress.",
-ch:[["transformed the way","transform the way + S + V","改變…的方式"],["receive instant feedback","receive feedback","得到回饋"],["access thousands of lessons","access","取得、使用"],["Nevertheless","nevertheless","儘管如此"],["replace real conversation","replace","取代"],["tend to","tend to + V","傾向於"],["make faster progress","make progress","進步"]],
-q:[["What can learners do with a smartphone?","Practise speaking, get instant feedback and access many lessons."],["Why can't apps replace conversation completely?","Real conversation with native speakers still helps learners progress faster."]]},
-{id:"A7",topic:"旅遊",title:"The Cost of Tourism",zh:"旅遊的代價",
-text:"Tourism brings income to many regions, but it also puts pressure on local communities. In popular destinations, housing prices rise because visitors rent flats for short stays. Some residents complain about crowds and noise. To address these issues, authorities are limiting the number of visitors and encouraging tourists to explore less well-known areas. Visitors, for their part, can help by choosing locally owned accommodation.",
-ch:[["brings income to","bring income to","為…帶來收入"],["puts pressure on","put pressure on","對…造成壓力"],["popular destinations","popular destination","熱門目的地"],["complain about","complain about","抱怨"],["address these issues","address an issue","處理問題"],["limiting the number of","limit the number of","限制…的數量"],["for their part","for one's part","就他們而言"]],
-q:[["Why do housing prices rise in popular destinations?","Visitors rent flats for short stays."],["What can visitors do to help?","Choose locally owned accommodation."]]}
-];
-
 
 const SK={L:{name:'聽力',en:'Listening',key:'listening'},R:{name:'閱讀',en:'Reading',key:'reading'},W:{name:'寫作',en:'Writing',key:'writing'},S:{name:'口說',en:'Speaking',key:'speaking'}};
 const KEY2SK={listening:'L',reading:'R',writing:'W',speaking:'S'};
@@ -847,7 +803,6 @@ function viewHome(){
   <ol class="how"><li>選一個科目，或到「痛點診斷」勾選你符合的狀況</li><li>依 Step 練習，每條配有今日練習的分鐘數</li><li>在「我的紀錄」標示進度並寫下錯題心得</li></ol></section>
   <a class="newbar" href="#bank"><b>11/28 新增</b>口說 Part 1 題庫 10 題：三步驟答法、實用句型、原創示範回答與計時練習</a>
   <a class="newbar" href="#study" style="border-left-color:var(--ok)"><b>11/28 新增</b>讀書方法互動區：番茄鐘滾動背誦、舒爾特方格、4-4-3 呼吸、睡前音頻</a>
-  <a class="newbar" href="#daily" style="border-left-color:var(--R)"><b>今日一文</b>每天一篇短文，重點語塊收進單字簿，還能做間隔複習</a>
   <h3>四科入口</h3><div class="tiles">${tiles}</div>
   <h3>依 Band 關卡瀏覽</h3><div class="stages">${stages}</div>
   <h3>分數影響最大的 6 個痛點</h3><p class="note">依「對分數的影響」與「發生頻率」排序，是整理者的判斷，不是考試統計。</p><div class="list">${top.map(card).join('')}</div>`;
@@ -1031,59 +986,6 @@ function viewStudy(){
   sgNew();rollPaint();brPaint();
   TM.pomo={iv:setInterval(pomoTick,1000)};TM.br={iv:setInterval(brTick,1000)};
 }
-
-/* ===== daily article + vocab ===== */
-function VB(){const c=S.cfg;if(!c.vocab)c.vocab=[];return c.vocab;}
-function dayN(d){const t=new Date(d||Date.now());return Math.floor((t-new Date(t.getFullYear(),0,0))/864e5);}
-let AI=null;
-function addDays(n){const d=new Date();d.setDate(d.getDate()+n);return d.toISOString().slice(0,10);}
-const LIT=[1,3,7,14,30];
-function hlText(a){
-  let h=esc(a.text);
-  a.ch.forEach(c=>{const k=esc(c[0]);const i=h.toLowerCase().indexOf(k.toLowerCase());if(i>=0&&!h.slice(0,i).endsWith('<mark>'))h=h.slice(0,i)+'<mark>'+h.slice(i,i+k.length)+'</mark>'+h.slice(i+k.length);});
-  return h;
-}
-function sentenceOf(a,k){const ss=a.text.split(/(?<=\.)\s+/);return ss.find(x=>x.toLowerCase().includes(k.toLowerCase()))||a.text;}
-function viewDaily(){
-  stopTimers();
-  if(AI===null)AI=dayN()%ART.length;
-  const a=ART[AI],t=STD(),key='ar'+a.id;
-  if(!t.ar)t.ar={};const done=t.ar[key]||{};
-  const inV=k=>VB().some(v=>v.w.toLowerCase()===k.toLowerCase());
-  app.innerHTML=`<section class="skhead" style="--sk:var(--R)"><h2>每日一文<span>Daily Article</span></h2><p class="lead">每天一篇約 80–100 字的短文（共 ${ART.length} 篇輪流）。文章為原創撰寫，句型貼近 IELTS 常見表達。照下面三步做，約 15 分鐘。</p></section>
-  <div class="st" style="border-left-color:var(--R)"><h3>${a.id}・${esc(a.title)}<span class="ev">${esc(a.topic)}｜${esc(a.zh)}</span></h3>
-  <div class="art" id="art-text">${hlText(a)}</div>
-  <div class="btnrow"><button type="button" class="btn" data-act="ar-prev">上一篇</button><button type="button" class="btn" data-act="ar-next">下一篇</button><button type="button" class="btn" data-act="ar-today">回到今天這篇</button></div></div>
-  <div class="st" style="border-left-color:var(--R)"><h3>三步驟</h3><div class="chk">
-   <label><input type="checkbox" data-ar="${key}" data-i="0"${done[0]?' checked':''}> 先讀一遍，不查字典，劃出看不懂的</label>
-   <label><input type="checkbox" data-ar="${key}" data-i="1"${done[1]?' checked':''}> 出聲跟讀三次，注意重音與斷句（shadowing）</label>
-   <label><input type="checkbox" data-ar="${key}" data-i="2"${done[2]?' checked':''}> 蓋住文章，用自己的話說出主旨 3 句</label></div></div>
-  <div class="st" style="border-left-color:var(--R)"><h3>重點語塊</h3><p class="why">按「收進單字簿」，之後在單字簿用間隔複習。</p>
-  ${a.ch.map((c,i)=>`<div class="chrow"><div><b>${esc(c[1])}</b><span>${esc(c[2])}</span></div><button type="button" class="btn" data-act="ar-add" data-i="${i}"${inV(c[1])?' disabled':''}>${inV(c[1])?'已收藏':'收進單字簿'}</button></div>`).join('')}</div>
-  <div class="st" style="border-left-color:var(--R)"><h3>理解小問答</h3>${a.q.map((x,i)=>`<p><b>Q${i+1}. ${esc(x[0])}</b></p><div class="rollbox"><h5>參考答案（點一下顯示）</h5><span class="hid" data-reveal>${esc(x[1])}</span></div>`).join('')}</div>
-  <p class="note">每天 8:30 的手機推播由排程任務發送；網頁本身不能主動推播。進度存在這個瀏覽器裡。</p>`;
-}
-function viewVocab(){
-  stopTimers();const v=VB(),today=addDays(0),due=v.filter(x=>x.due<=today);
-  window.VQ=null;
-  app.innerHTML=`<section class="skhead" style="--sk:var(--W)"><h2>單字簿<span>Vocabulary</span></h2><p class="lead">共 ${v.length} 個，今天要複習 <b>${due.length}</b> 個。答「記得」會把下次複習往後排（1、3、7、14、30 天），答「忘了」會明天再出現。</p></section>
-  <div class="st" style="border-left-color:var(--W)"><h3>複習</h3><div id="vc-area">${due.length?'<button type="button" class="btn" data-act="vc-start">開始複習（'+due.length+' 個）</button>':'<p class="note">今天沒有要複習的。可以去每日一文收藏新的語塊，或在下面自己新增。</p>'}</div></div>
-  <div class="st" style="border-left-color:var(--W)"><h3>新增</h3>
-  <input class="inp" id="v-w" placeholder="單字或語塊，例如 make a difference" aria-label="單字或語塊">
-  <input class="inp" id="v-zh" placeholder="中文意思" aria-label="中文意思">
-  <input class="inp" id="v-root" placeholder="字根、字首或搭配（選填），例如 trans- 轉變" aria-label="字根">
-  <input class="inp" id="v-ex" placeholder="自己的例句（選填）" aria-label="例句">
-  <button type="button" class="btn" data-act="vc-add">加入</button></div>
-  <div class="st" style="border-left-color:var(--W)"><h3>全部單字</h3>${v.length?v.map((x,i)=>`<div class="vrow"><div><b>${esc(x.w)}</b> <small>${esc(x.zh||'')}${x.root?'｜'+esc(x.root):''}</small>${x.ex?'<small>'+esc(x.ex)+'</small>':''}<small>第 ${x.box+1}/5 階，下次：${x.due}</small></div><button type="button" class="btn" data-act="vc-del" data-i="${i}" aria-label="刪除 ${esc(x.w)}">刪除</button></div>`).join(''):'<p class="note">還沒有單字。</p>'}</div>
-  <p class="note">單字簿存在你自己的瀏覽器裡，換裝置或清除資料就不會跟著走。</p>`;
-}
-function vcShow(){
-  const a=$('#vc-area'),Q=window.VQ;if(!a)return;
-  if(!Q||!Q.q.length){a.innerHTML='<p>今天的複習完成。</p><button type="button" class="btn" data-act="vc-done">回到單字簿</button>';return;}
-  const x=Q.q[0];
-  a.innerHTML=`<p class="note">剩 ${Q.q.length} 個</p><div class="fc"><div class="w">${esc(x.w)}</div>${Q.flip?`<div class="bk"><p><b>${esc(x.zh||'')}</b></p>${x.root?'<p class="note">'+esc(x.root)+'</p>':''}${x.ex?'<p>'+esc(x.ex)+'</p>':''}</div>`:'<p class="note">先想一下意思，再按「翻面」。可以試著造一個句子。</p>'}</div>
-  <div class="btnrow">${Q.flip?'<button type="button" class="btn" data-act="vc-no">忘了</button><button type="button" class="btn" data-act="vc-ok">記得</button>':'<button type="button" class="btn" data-act="vc-flip">翻面</button>'}</div>`;
-}
 function conv(t,n){for(const x of t)if(n>=x[0])return x[1];return 2;}
 function opt(from,to,step,sel){let h='';for(let v=from;v<=to+1e-9;v+=step){h+=`<option value="${v}"${Number(sel)===v?' selected':''}>${v.toFixed(1)}</option>`;}return h;}
 function viewBands(){
@@ -1127,7 +1029,7 @@ function calc(){
 function route(){
   stopTimers();
   let h=(location.hash||'#home').slice(1);
-  const okv=['home','listening','reading','writing','speaking','bank','study','daily','vocab','diagnose','bands','all'];
+  const okv=['home','listening','reading','writing','speaking','bank','study','diagnose','bands','all'];
   if(okv.indexOf(h)<0)h='home';
   VIEW=h;
   document.querySelectorAll('#nav a').forEach(a=>{if(a.dataset.v===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
@@ -1135,8 +1037,6 @@ function route(){
   else if(KEY2SK[h])viewSkill(KEY2SK[h]);
   else if(h==='bank')viewBank();
   else if(h==='study')viewStudy();
-  else if(h==='daily')viewDaily();
-  else if(h==='vocab')viewVocab();
   else if(h==='diagnose')viewDiag();
   else if(h==='bands')viewBands();
   else viewAll();
@@ -1152,7 +1052,7 @@ function refreshList(){
 /* events */
 $('#q').addEventListener('input',e=>{
   S.q=e.target.value;
-  if(!KEY2SK[VIEW]&&VIEW!=='all'&&VIEW!=='bank'&&VIEW!=='study'&&VIEW!=='daily'&&VIEW!=='vocab'){location.hash='#all';}
+  if(!KEY2SK[VIEW]&&VIEW!=='all'&&VIEW!=='bank'&&VIEW!=='study'){location.hash='#all';}
   else refreshList();
 });
 document.addEventListener('toggle',e=>{
@@ -1166,16 +1066,6 @@ app.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.sg){sgClick(b);return;}
   const ac=b.dataset.act;
-  if(ac==='ar-prev'){AI=(AI+ART.length-1)%ART.length;viewDaily();return;}
-  if(ac==='ar-next'){AI=(AI+1)%ART.length;viewDaily();return;}
-  if(ac==='ar-today'){AI=dayN()%ART.length;viewDaily();return;}
-  if(ac==='ar-add'){const a=ART[AI],c=a.ch[Number(b.dataset.i)];VB().push({w:c[1],zh:c[2],root:'',ex:sentenceOf(a,c[0]),box:0,due:addDays(0),src:a.id});save();viewDaily();return;}
-  if(ac==='vc-add'){const w=$('#v-w').value.trim();if(!w)return;VB().push({w,zh:$('#v-zh').value.trim(),root:$('#v-root').value.trim(),ex:$('#v-ex').value.trim(),box:0,due:addDays(0)});save();viewVocab();return;}
-  if(ac==='vc-del'){VB().splice(Number(b.dataset.i),1);save();viewVocab();return;}
-  if(ac==='vc-start'){window.VQ={q:VB().filter(x=>x.due<=addDays(0)),flip:false};vcShow();return;}
-  if(ac==='vc-flip'){window.VQ.flip=true;vcShow();return;}
-  if(ac==='vc-ok'||ac==='vc-no'){const Q=window.VQ,x=Q.q.shift();if(ac==='vc-ok'){x.box=Math.min(4,x.box+1);x.due=addDays(LIT[x.box]);}else{x.box=0;x.due=addDays(1);}save();Q.flip=false;vcShow();return;}
-  if(ac==='vc-done'){viewVocab();return;}
   if(ac==='pm-go'){POMO.run=!POMO.run;pomoPaint();return;}
   if(ac==='pm-skip'){pomoNext();return;}
   if(ac==='pm-reset'){Object.assign(POMO,{cy:0,ph:0,left:PH[0][1]*60,run:false,brk:false});pomoPaint();return;}
@@ -1223,7 +1113,6 @@ function syncFilters(){
 }
 app.addEventListener('change',e=>{
   const t=e.target;
-  if(t.dataset&&t.dataset.ar){const st=STD();st.ar=st.ar||{};st.ar[t.dataset.ar]=st.ar[t.dataset.ar]||{};st.ar[t.dataset.ar][t.dataset.i]=t.checked;save();return;}
   if(t.dataset&&t.dataset.chk!==undefined){const st=STD();st.chk[t.dataset.chk]=t.checked;save();return;}
   if(t.id==='cover'){COVER=t.checked;const l=$('#list');if(l)l.classList.toggle('cover',COVER);}
   else if(t.id==='fstatus'){S.f.status=t.value;refreshList();}
