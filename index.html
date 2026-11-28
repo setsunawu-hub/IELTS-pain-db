@@ -141,6 +141,20 @@ textarea.nt{width:100%;min-height:64px;padding:8px 10px;border:1px solid var(--r
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .tags span{font-size:12px;padding:1px 8px;border-radius:5px;background:var(--soft);color:var(--muted)}
 
+/* bank */
+.newbar{display:block;text-decoration:none;background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--S);border-radius:10px;padding:12px 14px;margin:0 0 20px;box-shadow:var(--shadow)}
+.newbar b{color:var(--pen);font-size:12px;letter-spacing:.06em;margin-right:8px}
+.ex.wide div{grid-template-columns:1fr;gap:2px}
+.ex.wide b{font-size:14px;letter-spacing:0;color:var(--ink)}
+.model .txt{font-size:16px;line-height:1.75;background:var(--soft);border-radius:8px;padding:10px 12px}
+.cover .model .txt:not(.show){filter:blur(7px);cursor:pointer;user-select:none}
+.cover .model h4::after{content:"點一下顯示";font-size:12px;font-weight:400;letter-spacing:0}
+.btnrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:8px}
+.btn{padding:6px 14px;border:1px solid var(--ink);background:var(--card);border-radius:8px;cursor:pointer;font-size:14px}
+.tm{font-variant-numeric:tabular-nums;font-size:18px;font-weight:700;min-width:64px}
+.chkline{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--muted)}
+.chkline input{width:18px;height:18px;accent-color:var(--S)}
+
 /* diagnose */
 .dgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
 .dgroup{background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--sk);border-radius:10px;padding:12px 14px;margin-bottom:12px}
@@ -187,7 +201,7 @@ footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);f
 </style>
 </head>
 <body>
-<div class="ticker" aria-label="最新消息"><div class="track">11/27 上線：聽說讀寫共 44 條痛點，分 Band 5、6、7、8+ 四個關卡｜新增「痛點診斷」與「分數換算」｜每條都有考官怎麼看、解法步驟、範例與當日練習｜內容為備考整理，非官方資料，請同時對照 IELTS 官方說明</div></div>
+<div class="ticker" aria-label="最新消息"><div class="track">11/28 新增口說 Part 1 題庫 10 題：中文題意、三步驟答法、實用句型、原創示範回答，可遮住答案練習並計時｜11/27 上線：聽說讀寫共 44 條痛點，分 Band 5、6、7、8+ 四個關卡，另有痛點診斷與分數換算｜內容為備考整理，非官方資料，請同時對照 IELTS 官方說明</div></div>
 <div class="bar">
   <div class="wrap">
     <div class="brand">
@@ -201,6 +215,7 @@ footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);f
       <a href="#reading" data-v="reading" style="--c:var(--R)"><i></i>閱讀</a>
       <a href="#writing" data-v="writing" style="--c:var(--W)"><i></i>寫作</a>
       <a href="#speaking" data-v="speaking" style="--c:var(--S)"><i></i>口說</a>
+      <a href="#bank" data-v="bank" style="--c:var(--S)"><i></i>口說題庫</a>
       <a href="#diagnose" data-v="diagnose"><i></i>痛點診斷</a>
       <a href="#bands" data-v="bands"><i></i>Band 工具</a>
       <a href="#all" data-v="all"><i></i>全部痛點</a>
@@ -588,6 +603,69 @@ DATA.push(
  tags:["FC","語調","立場細膩度"]}
 );
 
+const BANK=[
+{id:"P01",topic:"工作與學習",q:"Do you work or are you a student?",zh:"你有工作，還是還在念書？",
+ steps:["先用一句話直接回答","補充你具體做什麼","再說做了多久，或讀了多久"],
+ st:[["I work as…","I work as a nurse in a local hospital."],["I work for…","I work for a software company in the city centre."],["I've been working there for…","I've been working there for about four years."],["I'm studying…","I'm studying economics at a university in Taipei."]],
+ model:"I work as an accountant for a medium-sized firm. I've been working there for about four years, mainly preparing reports for clients.",
+ up:"想上 7 分：不只說職稱，再補一句你實際做的事和成果。",
+ focus:"現在完成進行式：for + 一段時間"},
+{id:"P02",topic:"工作與學習",q:"Why did you choose that job?",zh:"你為什麼選這份工作？",
+ steps:["說明是什麼吸引你","提一個興趣、技能或現實原因","說明為什麼適合你"],
+ st:[["I've always been interested in…","I've always been interested in how people learn."],["I wanted to do something that would allow me to…","I wanted to do something that would allow me to help others."],["… seemed like a good fit","Teaching seemed like a good fit for my personality."],["One of the main reasons was…","One of the main reasons was the flexible schedule."]],
+ model:"To be honest, I've always been interested in numbers, and I wanted a job that would allow me to solve problems every day. Accounting seemed like a good fit, and one of the main reasons was the stable career path.",
+ up:"想上 7 分：把原因分成兩層，個人興趣加一個現實考量。",
+ focus:"現在完成式表達長期興趣；would 表達目的"},
+{id:"P03",topic:"工作與學習",q:"What do you enjoy most about your work?",zh:"你最喜歡工作的哪一點？",
+ steps:["選一件具體的事","說明為什麼喜歡","補一點細節"],
+ st:[["What I particularly enjoy is…","What I particularly enjoy is the variety of tasks."],["I get to…","I get to try out new ideas every week."],["put what I've learnt into practice","It's great to put what I've learnt into practice."],["really rewarding","It feels really rewarding when a project goes well."]],
+ model:"I'd say what I particularly enjoy is solving problems with a team. I get to hear different opinions, which keeps things interesting, and it's really rewarding when we finish a difficult project on time.",
+ up:"想上 7 分：開頭句之後補一個具體例子，而不是只講感受。",
+ focus:"名詞子句：What I enjoy is…"},
+{id:"P04",topic:"工作與學習",q:"Is there anything you dislike about your work?",zh:"你的工作有沒有什麼你不喜歡的地方？",
+ steps:["先給整體正面的評價，讓回答平衡","只提一個困難","簡短說明它對你的影響"],
+ st:[["On the whole, I enjoy it, although…","On the whole, I enjoy it, although the commute is tiring."],["The only thing I'm not so keen on is…","The only thing I'm not so keen on is working at weekends."],["meet deadlines","It can be stressful to meet tight deadlines."],["workload","My workload tends to grow at the end of the month."]],
+ model:"On the whole, I enjoy my job, although the workload can be heavy at the end of the month. It's tiring when I have to meet tight deadlines, but I've learnt to plan ahead.",
+ up:"想上 7 分：用 although 這類讓步連接詞做平衡，不要只抱怨。",
+ focus:"讓步句：although + 完整句"},
+{id:"P05",topic:"居住",q:"Do you live in a house or a flat?",zh:"你住在獨棟房子，還是公寓？",
+ steps:["直接回答","補充和誰住、住在哪裡","提一個優點"],
+ st:[["I live in… with…","I live in an apartment with my family."],["on the outskirts","Our house is on the outskirts of the city."],["It's not particularly…, but…","It's not particularly big, but it's well located."],["cosy","My room is small but cosy."]],
+ model:"I live in a flat with my parents, close to the city centre. It's not particularly big, but it's well located and very convenient.",
+ up:"想上 7 分：用 not particularly…, but… 這類對比句，展現句型彈性。",
+ focus:"but 對比；介系詞片語表示位置"},
+{id:"P06",topic:"居住",q:"What is your favourite room in your home?",zh:"你家裡最喜歡哪個房間？",
+ steps:["說出房間名稱","說你在那裡做什麼","提一個你喜歡的特色"],
+ st:[["I'd probably say…","I'd probably say the kitchen."],["It's where I…","It's where I cook and chat with my family."],["unwind","Reading helps me unwind after a long day."],["What I like most about it is…","What I like most about it is the natural light."]],
+ model:"I'd probably say my bedroom. It's where I go to unwind in the evening, usually by listening to music. What I like most about it is the warm lighting, which makes it feel peaceful.",
+ up:"想上 7 分：描述用途時加感官細節，例如光線、聲音，詞彙會更具體。",
+ focus:"關係副詞：It's where I…"},
+{id:"P07",topic:"居住",q:"How long have you been living in your current home?",zh:"你住在現在的家多久了？",
+ steps:["說住了多久","解釋為什麼搬來","說現在的感受"],
+ st:[["I've been living here for…","I've been living here for around six years."],["I moved here to…","I moved here to start my new job."],["settle in","It took a few weeks to settle in."],["feel at home","I finally feel at home in this neighbourhood."]],
+ model:"I've been living here for about five years. We moved here to be closer to my parents, and the neighbours were friendly, so we settled in quickly. I definitely feel at home now.",
+ up:"想上 7 分：同一段回答裡混用現在完成式與過去式，展示時態控制。",
+ focus:"現在完成進行式與過去式並用"},
+{id:"P08",topic:"家鄉與社區",q:"What is your hometown like?",zh:"你的家鄉是什麼樣子？",
+ steps:["給整體印象","提一個主要特色","說明這個地方的變化"],
+ st:[["It's a fairly…","It's a fairly large industrial city."],["laid-back","People are laid-back and friendly there."],["It's known for…","It's known for its night markets."],["It used to be…, but now…","It used to be a small fishing village, but now it's a popular destination."]],
+ model:"It's a fairly large city in the south, known for its street food. It used to be quite quiet, but now there are lots of cafés and visitors, especially at weekends.",
+ up:"想上 7 分：用 used to be…, but now… 呈現過去與現在的對比。",
+ focus:"used to + 原形；過去與現在對比"},
+{id:"P09",topic:"家鄉與社區",q:"What do you like about the area where you live?",zh:"你喜歡你居住的地區的哪一點？",
+ steps:["聚焦在你住的社區","提便利性或設施","補充交通，或另一個優點"],
+ st:[["What I like most about the area is…","What I like most about the area is how peaceful it is."],["within walking distance","Everything I need is within walking distance."],["There are plenty of…","There are plenty of parks nearby."],["well connected","The area is well connected by bus and metro."]],
+ model:"What I like most about the area is the sense of community. There's a market within walking distance, and the metro station is close by, so it's well connected to the rest of the city.",
+ up:"想上 7 分：用具體形容詞取代 good、nice，例如 convenient、peaceful、well connected。",
+ focus:"There is / There are；how + 形容詞 + it is"},
+{id:"P10",topic:"居住",q:"Would you like to continue living there in the future?",zh:"你以後還想繼續住在那裡嗎？",
+ steps:["說現在的想法","對比長期的計畫","說明決定取決於什麼"],
+ st:[["For the time being…","For the time being, I'm happy with my current place."],["I can see myself…","I can see myself living here for a few more years."],["In the long term…","In the long term, I'd like to buy my own home."],["It depends on…","It depends on whether I find a job abroad."]],
+ model:"For the time being, yes, because it suits my lifestyle. I can see myself staying for a couple of years, but in the long term I'd like to live closer to the sea, although it depends on my career plans.",
+ up:"想上 7 分：用 it depends on whether… 表達條件，展現推測與假設的能力。",
+ focus:"未來意願：would like to；條件：depends on whether"}
+];
+
 
 const SK={L:{name:'聽力',en:'Listening',key:'listening'},R:{name:'閱讀',en:'Reading',key:'reading'},W:{name:'寫作',en:'Writing',key:'writing'},S:{name:'口說',en:'Speaking',key:'speaking'}};
 const KEY2SK={listening:'L',reading:'R',writing:'W',speaking:'S'};
@@ -695,13 +773,14 @@ function viewHome(){
   const top=DATA.slice().sort((x,y)=>pri(y)-pri(x)||x.id.localeCompare(y.id)).slice(0,6);
   app.innerHTML=`<section class="hero"><h2>先找到你的痛點，再看考官怎麼扣分、怎麼補</h2><p class="lead">${DATA.length} 條痛點，涵蓋聽力、閱讀、寫作、口說，依 Band 5 到 8+ 分成四個關卡。每條都有成因、症狀、解法步驟、範例與當日練習。</p>
   <ol class="how"><li>選一個科目，或到「痛點診斷」勾選你符合的狀況</li><li>依 Step 練習，每條配有今日練習的分鐘數</li><li>在「我的紀錄」標示進度並寫下錯題心得</li></ol></section>
+  <a class="newbar" href="#bank"><b>11/28 新增</b>口說 Part 1 題庫 10 題：三步驟答法、實用句型、原創示範回答與計時練習</a>
   <h3>四科入口</h3><div class="tiles">${tiles}</div>
   <h3>依 Band 關卡瀏覽</h3><div class="stages">${stages}</div>
   <h3>分數影響最大的 6 個痛點</h3><p class="note">依「對分數的影響」與「發生頻率」排序，是整理者的判斷，不是考試統計。</p><div class="list">${top.map(card).join('')}</div>`;
 }
 function viewSkill(s){
   const k=SK[s],F=FACTS[s];
-  app.innerHTML=`<section class="skhead" style="--sk:var(--${s})"><h2>${k.name}<span>${k.en}</span></h2><p class="lead">${F.lead}</p><dl class="facts">${F.rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl><blockquote>${F.tip}</blockquote></section>${filterBar(false)}`;
+  app.innerHTML=`<section class="skhead" style="--sk:var(--${s})"><h2>${k.name}<span>${k.en}</span></h2><p class="lead">${F.lead}</p><dl class="facts">${F.rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl><blockquote>${F.tip}</blockquote>${s==='S'?'<p class="note" style="margin:10px 0 0"><a href="#bank">前往口說 Part 1 題庫（10 題，含計時練習）</a></p>':''}</section>${filterBar(false)}`;
   renderList(s);
 }
 function viewAll(){
@@ -725,6 +804,44 @@ function renderDiag(){
   const worst=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a])[0];
   const first=sel.slice(0,5),rest=sel.slice(5);
   el.innerHTML=`<div class="summ">你勾了 <b>${sel.length}</b> 條。聽力 ${cnt.L}、閱讀 ${cnt.R}、寫作 ${cnt.W}、口說 ${cnt.S}。勾選最多的是 <b>${SK[worst].name}</b>。先從下面 ${first.length} 條開始。</div><div class="list">${first.map(card).join('')}</div>${rest.length?`<h3>其他已勾選（${rest.length}）</h3><div class="list">${rest.map(card).join('')}</div>`:''}`;
+}
+
+const TM={};
+let COVER=false,BT='全部';
+function fmt(n){return Math.floor(n/60)+':'+String(n%60).padStart(2,'0');}
+function stopTimers(){Object.keys(TM).forEach(k=>{clearInterval(TM[k].iv);delete TM[k];});}
+function qcard(q){
+  const stat=S.status[q.id]||0;
+  const seg=STAT.map((n,i)=>`<button type="button" data-act="status" data-v="${i}" class="${i===stat?'on':''}">${n}</button>`).join('');
+  return `<article class="card" data-id="${q.id}" style="--sk:var(--S)"><details${OPEN.has(q.id)?' open':''}><summary>
+  <div class="meta"><span class="id">${q.id}</span><span class="tag sk">口說 Part 1</span><span class="tag st">${esc(q.topic)}</span><span class="pill s${stat}">${STAT[stat]}</span></div>
+  <h3>${esc(q.q)}</h3><p class="t">${esc(q.zh)}</p></summary>
+  <div class="body">
+   <section><h4>答題三步驟</h4><ol class="steps">${q.steps.map((f,i)=>`<li><span class="stp">Step ${i+1}</span><span>${esc(f)}</span></li>`).join('')}</ol></section>
+   <section><h4>實用句型與範例</h4><div class="ex wide">${q.st.map(r=>`<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join('')}</div></section>
+   <section class="model"><h4>示範回答（原創）</h4><p class="txt">${esc(q.model)}</p></section>
+   <section class="drill"><h4>往上一階</h4><p>${esc(q.up)}</p><p class="note" style="margin-top:6px">文法重點：${esc(q.focus)}</p></section>
+   <section><h4>換你說</h4><div class="btnrow"><button type="button" class="btn" data-act="timer" data-id="${q.id}">開始計時</button><span class="tm" aria-live="off">0:00</span><span class="note">目標 30–40 秒</span></div>
+    <div class="seg" role="group" aria-label="進度">${seg}</div>
+    <textarea class="nt" data-note="${q.id}" id="nt-${q.id}" placeholder="先自己說一次，再把你的回答或要改的地方寫在這裡" aria-label="${q.id} 我的回答">${esc(S.note[q.id]||'')}</textarea></section>
+  </div></details></article>`;
+}
+function renderBank(){
+  stopTimers();
+  const l=$('#list');if(!l)return;
+  const t=S.q.trim();
+  const a=BANK.filter(q=>(BT==='全部'||q.topic===BT)&&(!t||[q.id,q.q,q.zh,q.topic,q.steps.join(' '),q.st.map(x=>x.join(' ')).join(' '),q.model].join(' ').toLowerCase().includes(t.toLowerCase())));
+  const m=BANK.filter(q=>S.status[q.id]===2).length;
+  $('#count').textContent='共 '+a.length+' 題・已掌握 '+m+' / '+BANK.length+(t?'，關鍵字「'+t+'」':'');
+  l.classList.toggle('cover',COVER);
+  l.innerHTML=a.length?a.map(qcard).join(''):'<div class="empty">沒有符合的題目。清除關鍵字或換一個主題試試。</div>';
+}
+function viewBank(){
+  const topics=['全部','工作與學習','居住','家鄉與社區'];
+  app.innerHTML=`<section class="skhead" style="--sk:var(--S)"><h2>口說 Part 1 題庫<span>Speaking Part 1</span></h2><p class="lead">${BANK.length} 道常見題，分成工作與學習、居住、家鄉與社區三組。每題有三步驟答法、實用句型、示範回答，可以先遮住示範自己說，再用計時器練 30–40 秒。</p><blockquote>題目、句型與答題方向參考 English Pro Tips 的「10 Common IELTS Speaking Questions」圖卡（englishprotips.com）。範例句與示範回答為原創撰寫。</blockquote></section>
+  <div class="filters"><div class="chips" role="group" aria-label="主題">${topics.map(x=>`<button type="button" class="chip" data-topic="${x}" aria-pressed="${BT===x}">${x}</button>`).join('')}</div>
+  <label class="chkline"><input type="checkbox" id="cover"${COVER?' checked':''}> 遮住示範回答（練習模式）</label></div><p class="count" id="count"></p><div class="list" id="list"></div>`;
+  renderBank();
 }
 function conv(t,n){for(const x of t)if(n>=x[0])return x[1];return 2;}
 function opt(from,to,step,sel){let h='';for(let v=from;v<=to+1e-9;v+=step){h+=`<option value="${v}"${Number(sel)===v?' selected':''}>${v.toFixed(1)}</option>`;}return h;}
@@ -767,13 +884,15 @@ function calc(){
 
 /* routing */
 function route(){
+  stopTimers();
   let h=(location.hash||'#home').slice(1);
-  const okv=['home','listening','reading','writing','speaking','diagnose','bands','all'];
+  const okv=['home','listening','reading','writing','speaking','bank','diagnose','bands','all'];
   if(okv.indexOf(h)<0)h='home';
   VIEW=h;
   document.querySelectorAll('#nav a').forEach(a=>{if(a.dataset.v===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   if(h==='home')viewHome();
   else if(KEY2SK[h])viewSkill(KEY2SK[h]);
+  else if(h==='bank')viewBank();
   else if(h==='diagnose')viewDiag();
   else if(h==='bands')viewBands();
   else viewAll();
@@ -783,12 +902,13 @@ function route(){
 function refreshList(){
   if(KEY2SK[VIEW])renderList(KEY2SK[VIEW]);
   else if(VIEW==='all')renderList('');
+  else if(VIEW==='bank')renderBank();
 }
 
 /* events */
 $('#q').addEventListener('input',e=>{
   S.q=e.target.value;
-  if(!KEY2SK[VIEW]&&VIEW!=='all'){location.hash='#all';}
+  if(!KEY2SK[VIEW]&&VIEW!=='all'&&VIEW!=='bank'){location.hash='#all';}
   else refreshList();
 });
 document.addEventListener('toggle',e=>{
@@ -797,7 +917,15 @@ document.addEventListener('toggle',e=>{
   if(d.open)OPEN.add(id);else OPEN.delete(id);
 },true);
 app.addEventListener('click',e=>{
+  const mt=e.target.closest('.model .txt');if(mt){mt.classList.toggle('show');return;}
   const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.act==='timer'){
+    const id=b.dataset.id,out=b.parentElement.querySelector('.tm');
+    if(TM[id]){clearInterval(TM[id].iv);out.textContent=fmt(TM[id].s);b.textContent='重新計時';delete TM[id];return;}
+    TM[id]={s:0};b.textContent='停止';out.textContent='0:00';
+    TM[id].iv=setInterval(()=>{TM[id].s++;out.textContent=fmt(TM[id].s);},1000);return;
+  }
+  if(b.dataset.topic!==undefined){BT=b.dataset.topic;document.querySelectorAll('[data-topic]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.topic===BT)));renderBank();return;}
   if(b.dataset.act==='status'){
     const c=b.closest('.card'),id=c.dataset.id,v=Number(b.dataset.v);
     S.status[id]=v;save();
@@ -829,7 +957,8 @@ function syncFilters(){
 }
 app.addEventListener('change',e=>{
   const t=e.target;
-  if(t.id==='fstatus'){S.f.status=t.value;refreshList();}
+  if(t.id==='cover'){COVER=t.checked;const l=$('#list');if(l)l.classList.toggle('cover',COVER);}
+  else if(t.id==='fstatus'){S.f.status=t.value;refreshList();}
   else if(t.id==='fsort'){S.f.sort=t.value;refreshList();}
   else if(t.dataset&&t.dataset.sel){S.sel[t.dataset.sel]=t.checked;if(!t.checked)delete S.sel[t.dataset.sel];save();renderDiag();}
   else if(t.id&&t.id.startsWith('c-'))calc();
