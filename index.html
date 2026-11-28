@@ -155,6 +155,33 @@ textarea.nt{width:100%;min-height:64px;padding:8px 10px;border:1px solid var(--r
 .chkline{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--muted)}
 .chkline input{width:18px;height:18px;accent-color:var(--S)}
 
+/* study */
+.st{background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--ok);border-radius:10px;padding:14px 16px;margin:0 0 16px;box-shadow:var(--shadow)}
+.st h3{margin:0 0 4px;font-size:18px}
+.st .ev{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid var(--rule);color:var(--muted);margin-left:8px;font-weight:400;vertical-align:middle}
+.st .why{color:var(--muted);font-size:14px;margin:0 0 10px}
+.clock{font-variant-numeric:tabular-nums;font-size:44px;font-weight:700;letter-spacing:.02em;line-height:1.1}
+.phase{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--soft);font-weight:700;font-size:14px;margin-bottom:6px}
+.dotsrow{display:flex;gap:6px;margin:8px 0}
+.dotsrow i{width:14px;height:14px;border-radius:50%;border:2px solid var(--ok);display:inline-block}
+.dotsrow i.on{background:var(--ok)}
+.sgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;max-width:340px;margin:10px 0}
+.sgrid button{aspect-ratio:1;font-size:22px;font-weight:700;border:1px solid var(--rule);background:var(--soft);color:var(--ink);border-radius:8px;cursor:pointer;font-variant-numeric:tabular-nums}
+.sgrid button.done{background:var(--ok);color:#fff;border-color:var(--ok)}
+.sgrid button.bad{animation:shk .25s}
+@keyframes shk{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.breath{display:flex;flex-direction:column;align-items:center;gap:8px;margin:10px 0}
+.orb{width:150px;height:150px;border-radius:50%;background:var(--soft);border:3px solid var(--ok);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;transition:transform 1s linear}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;font-size:15px;cursor:pointer}
+.chk input{width:20px;height:20px;margin-top:2px;accent-color:var(--ok);flex:none}
+.rollbox{background:var(--soft);border-radius:8px;padding:10px 12px;margin:8px 0}
+.rollbox h5{margin:0 0 4px;font-size:12px;letter-spacing:.06em;color:var(--pen)}
+.rollbox ol{margin:0;padding-left:20px}
+.rollbox .hid{filter:blur(7px);cursor:pointer;user-select:none}
+.ta{width:100%;min-height:96px;font:inherit;padding:8px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink);box-sizing:border-box}
+.warn{font-size:13px;color:var(--muted);border-left:3px solid var(--pen);padding-left:10px;margin:8px 0}
+@media(prefers-reduced-motion:reduce){.orb{transition:none}.sgrid button.bad{animation:none}}
+
 /* diagnose */
 .dgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
 .dgroup{background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--sk);border-radius:10px;padding:12px 14px;margin-bottom:12px}
@@ -201,7 +228,7 @@ footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);f
 </style>
 </head>
 <body>
-<div class="ticker" aria-label="最新消息"><div class="track">11/28 新增口說 Part 1 題庫 10 題：中文題意、三步驟答法、實用句型、原創示範回答，可遮住答案練習並計時｜11/27 上線：聽說讀寫共 44 條痛點，分 Band 5、6、7、8+ 四個關卡，另有痛點診斷與分數換算｜內容為備考整理，非官方資料，請同時對照 IELTS 官方說明</div></div>
+<div class="ticker" aria-label="最新消息"><div class="track">11/28 新增「讀書方法」互動區：番茄鐘滾動背誦、舒爾特方格、4-4-3 呼吸、睡前音頻與啟動清單｜11/28 新增口說 Part 1 題庫 10 題：中文題意、三步驟答法、實用句型、原創示範回答，可遮住答案練習並計時｜11/27 上線：聽說讀寫共 44 條痛點，分 Band 5、6、7、8+ 四個關卡，另有痛點診斷與分數換算｜內容為備考整理，非官方資料，請同時對照 IELTS 官方說明</div></div>
 <div class="bar">
   <div class="wrap">
     <div class="brand">
@@ -216,6 +243,7 @@ footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);f
       <a href="#writing" data-v="writing" style="--c:var(--W)"><i></i>寫作</a>
       <a href="#speaking" data-v="speaking" style="--c:var(--S)"><i></i>口說</a>
       <a href="#bank" data-v="bank" style="--c:var(--S)"><i></i>口說題庫</a>
+      <a href="#study" data-v="study" style="--c:var(--ok)"><i></i>讀書方法</a>
       <a href="#diagnose" data-v="diagnose"><i></i>痛點診斷</a>
       <a href="#bands" data-v="bands"><i></i>Band 工具</a>
       <a href="#all" data-v="all"><i></i>全部痛點</a>
@@ -774,6 +802,7 @@ function viewHome(){
   app.innerHTML=`<section class="hero"><h2>先找到你的痛點，再看考官怎麼扣分、怎麼補</h2><p class="lead">${DATA.length} 條痛點，涵蓋聽力、閱讀、寫作、口說，依 Band 5 到 8+ 分成四個關卡。每條都有成因、症狀、解法步驟、範例與當日練習。</p>
   <ol class="how"><li>選一個科目，或到「痛點診斷」勾選你符合的狀況</li><li>依 Step 練習，每條配有今日練習的分鐘數</li><li>在「我的紀錄」標示進度並寫下錯題心得</li></ol></section>
   <a class="newbar" href="#bank"><b>11/28 新增</b>口說 Part 1 題庫 10 題：三步驟答法、實用句型、原創示範回答與計時練習</a>
+  <a class="newbar" href="#study" style="border-left-color:var(--ok)"><b>11/28 新增</b>讀書方法互動區：番茄鐘滾動背誦、舒爾特方格、4-4-3 呼吸、睡前音頻</a>
   <h3>四科入口</h3><div class="tiles">${tiles}</div>
   <h3>依 Band 關卡瀏覽</h3><div class="stages">${stages}</div>
   <h3>分數影響最大的 6 個痛點</h3><p class="note">依「對分數的影響」與「發生頻率」排序，是整理者的判斷，不是考試統計。</p><div class="list">${top.map(card).join('')}</div>`;
@@ -843,6 +872,120 @@ function viewBank(){
   <label class="chkline"><input type="checkbox" id="cover"${COVER?' checked':''}> 遮住示範回答（練習模式）</label></div><p class="count" id="count"></p><div class="list" id="list"></div>`;
   renderBank();
 }
+
+/* ===== study ===== */
+function today(){return new Date().toISOString().slice(0,10);}
+function STD(){const c=S.cfg;if(!c.study)c.study={};const t=c.study;if(t.day!==today()){t.day=today();t.pomos=0;t.chk={};t.br=0;}return t;}
+const PH=[['複習昨天與前一輪',5],['學新內容',15],['不看資料回想',5]];
+const POMO={cy:0,ph:0,left:PH[0][1]*60,run:false,brk:false};
+const PCHK=['喝一杯溫水','學習前 10 分鐘簡單活動','手機放到看不到的地方，只留一個學習視窗','每 45 分鐘起身走動（番茄鐘休息時就做）','今天最後留 5 分鐘放空，不滑手機'];
+const SGS={t0:0,next:1,iv:null,run:false};
+const BRS={ph:0,left:4,r:0,run:false};
+const BRP=[['吸氣',4],['憋氣',4],['吐氣',3]];
+function pomoLabel(){return POMO.brk?(POMO.cy>=4?'長休息':'休息'):PH[POMO.ph][0];}
+function pomoHTML(){
+  const t=STD();
+  return `<div class="phase" id="pm-ph">${pomoLabel()}</div><div class="clock" id="pm-clk">${fmt(POMO.left)}</div>
+  <div class="dotsrow" id="pm-dots" aria-label="本輪完成的番茄鐘">${[0,1,2,3].map(i=>`<i class="${i<POMO.cy?'on':''}"></i>`).join('')}</div>
+  <div class="btnrow"><button type="button" class="btn" data-act="pm-go">${POMO.run?'暫停':'開始'}</button><button type="button" class="btn" data-act="pm-skip">跳到下一段</button><button type="button" class="btn" data-act="pm-reset">重來</button><span class="note">今天已完成 <b id="pm-n">${t.pomos}</b> 個番茄鐘</span></div>`;
+}
+function pomoPaint(){
+  const a=$('#pm-ph');if(!a)return;
+  a.textContent=pomoLabel();$('#pm-clk').textContent=fmt(POMO.left);
+  document.querySelectorAll('#pm-dots i').forEach((x,i)=>x.classList.toggle('on',i<POMO.cy));
+  const g=document.querySelector('[data-act="pm-go"]');if(g)g.textContent=POMO.run?'暫停':'開始';
+  $('#pm-n').textContent=STD().pomos;
+}
+function pomoNext(){
+  if(POMO.brk){POMO.brk=false;if(POMO.cy>=4)POMO.cy=0;POMO.ph=0;POMO.left=PH[0][1]*60;}
+  else if(POMO.ph<2){POMO.ph++;POMO.left=PH[POMO.ph][1]*60;}
+  else{POMO.cy++;STD().pomos++;save();POMO.brk=true;POMO.ph=0;POMO.left=(POMO.cy>=4?20:5)*60;}
+  pomoPaint();
+}
+function pomoTick(){if(!POMO.run)return;POMO.left--;if(POMO.left<=0)pomoNext();else{const c=$('#pm-clk');if(c)c.textContent=fmt(POMO.left);}}
+function sgNew(){
+  const a=[...Array(25)].map((_,i)=>i+1);
+  for(let i=24;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}
+  SGS.next=1;SGS.t0=0;SGS.run=false;clearInterval(SGS.iv);
+  const g=$('#sg');if(!g)return;
+  g.innerHTML=a.map(n=>`<button type="button" data-sg="${n}" aria-label="${n}">${n}</button>`).join('');
+  $('#sg-t').textContent='0.0 秒';$('#sg-msg').textContent='按順序從 1 點到 25，點第一格開始計時。';
+}
+function sgClick(b){
+  const n=Number(b.dataset.sg);
+  if(n===1&&!SGS.run){SGS.run=true;SGS.t0=Date.now();SGS.iv=setInterval(()=>{$('#sg-t').textContent=((Date.now()-SGS.t0)/1000).toFixed(1)+' 秒';},100);TM.sg={iv:SGS.iv};}
+  if(!SGS.run)return;
+  if(n===SGS.next){b.classList.add('done');SGS.next++;
+    if(SGS.next>25){clearInterval(SGS.iv);delete TM.sg;SGS.run=false;const sec=(Date.now()-SGS.t0)/1000;const t=STD();let m='完成：'+sec.toFixed(1)+' 秒。';
+      if(!t.sgBest||sec<t.sgBest){t.sgBest=sec;m+='新的個人最佳。';}else m+='個人最佳 '+t.sgBest.toFixed(1)+' 秒。';
+      t.sgN=(t.sgN||0)+1;save();$('#sg-t').textContent=sec.toFixed(1)+' 秒';$('#sg-msg').textContent=m+' 再來一次看看能不能更快。';}}
+  else{b.classList.remove('bad');void b.offsetWidth;b.classList.add('bad');}
+}
+function brTick(){
+  if(!BRS.run)return;
+  BRS.left--;
+  if(BRS.left<=0){BRS.ph++;if(BRS.ph>2){BRS.ph=0;BRS.r++;STD().br++;save();}BRS.left=BRP[BRS.ph][1];}
+  brPaint();
+}
+function brPaint(){
+  const o=$('#orb');if(!o)return;
+  const p=BRP[BRS.ph];o.textContent=BRS.run?p[0]+' '+BRS.left:'準備好了就按開始';
+  o.style.transform=BRS.run?(BRS.ph===0?'scale(1.25)':BRS.ph===1?'scale(1.25)':'scale(1)'):'scale(1)';
+  const r=$('#br-r');if(r)r.textContent='本次 '+BRS.r+' 輪（建議 5–6 輪）';
+}
+function rollInit(){window.ROLL={items:[],n:3,k:0,show:false};}
+function rollPaint(){
+  const o=$('#roll-out');if(!o)return;const R=window.ROLL;
+  if(!R.items.length){o.innerHTML='<p class="note">貼上你要背的項目，一行一個（單字、片語、口說句型都可以），再按「開始滾動」。</p>';return;}
+  const blocks=[];for(let i=0;i<R.items.length;i+=R.n)blocks.push(R.items.slice(i,i+R.n));
+  if(R.k>=blocks.length){o.innerHTML='<div class="rollbox"><h5>完成</h5>這一輪全部滾完。明天先從第 1 組複習，再接新的。</div>';return;}
+  const old=R.k>0?blocks[R.k-1]:null,cur=blocks[R.k];
+  const li=a=>'<ol>'+a.map(x=>`<li class="${R.show?'':'hid'}" data-reveal>${esc(x)}</li>`).join('')+'</ol>';
+  o.innerHTML=`<p class="note">第 ${R.k+1} / ${blocks.length} 組</p>`+
+   (old?`<div class="rollbox"><h5>舊的：先回想上一組（點一下顯示）</h5>${li(old)}</div>`:'')+
+   `<div class="rollbox"><h5>新的：這一組要背</h5><ol>${cur.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div>`+
+   `<div class="btnrow"><button type="button" class="btn" data-act="roll-next">下一組</button><button type="button" class="btn" data-act="roll-show">${R.show?'再遮住':'全部顯示'}</button></div>`;
+}
+function viewStudy(){
+  stopTimers();rollInit();const t=STD();
+  Object.assign(POMO,{cy:0,ph:0,left:PH[0][1]*60,run:false,brk:false});Object.assign(BRS,{ph:0,left:4,r:0,run:false});
+  app.innerHTML=`<section class="skhead" style="--sk:var(--ok)"><h2>讀書方法<span>Study Method</span></h2><p class="lead">把「滾車輪背書法」整理成可以直接照做的流程，每個工具都能在這頁操作。每天的進度會記在這個瀏覽器裡。</p>
+  <blockquote>方法來源：一則讀書方法影片的整理貼文（Meta AI 頁面）。我在每個工具標了「證據強度」：番茄鐘與間隔複習有研究支持，其他多半只是輔助，不要期待神奇效果。</blockquote></section>
+
+  <div class="st"><h3>1. 滾車輪背書法＋番茄鐘<span class="ev">有研究支持：間隔複習、提取練習</span></h3>
+  <p class="why">核心是「舊的帶新的」：每個 25 分鐘先複習前面學過的，再學新的，最後不看資料回想。四個番茄鐘為一輪，之後長休息 20 分鐘。</p>
+  ${pomoHTML()}
+  <p class="note">一個番茄鐘 = 複習 5 分鐘＋新內容 15 分鐘＋回想 5 分鐘，休息 5 分鐘。頁面要保持開著，計時才會走。</p>
+  <h4 style="margin:14px 0 4px">滾動背誦清單</h4>
+  <p class="why">把今天要背的項目貼進來，系統分組。每按一次「下一組」，就先回想上一組、再看新的一組。</p>
+  <textarea class="ta" id="roll-in" placeholder="例如：&#10;make a difference&#10;in the long run&#10;a wide range of&#10;..." aria-label="要背的項目"></textarea>
+  <div class="btnrow" style="margin-top:8px"><label class="note">每組 <select id="roll-n"><option>2</option><option selected>3</option><option>4</option><option>5</option></select> 個</label><button type="button" class="btn" data-act="roll-start">開始滾動</button></div>
+  <div id="roll-out"></div></div>
+
+  <div class="st"><h3>2. 啟動清單<span class="ev">證據弱到中：運動與休息有幫助</span></h3>
+  <p class="why">開始學習前的小習慣，目的是降低開始的阻力。每天自動重置。</p>
+  <div class="chk">${PCHK.map((x,i)=>`<label><input type="checkbox" data-chk="${i}"${t.chk&&t.chk[i]?' checked':''}> ${x}</label>`).join('')}</div>
+  <p class="warn">原影片還提到用左手刷牙刺激另一邊大腦。這個說法沒有可靠證據，我沒放進清單。</p></div>
+
+  <div class="st"><h3>3. 舒爾特方格<span class="ev">證據弱：只確定會更會玩這個遊戲</span></h3>
+  <p class="why">1–25 隨機排在 5×5 方格，依序點。影片說 12–14 歲 16 秒內算優秀、成人 8 秒內是頂尖，這是影片的說法，不是標準。拿來當專注力熱身，跟自己的紀錄比就好。</p>
+  <div class="btnrow"><button type="button" class="btn" data-act="sg-new">重新洗牌</button><span class="clock" id="sg-t" style="font-size:24px">0.0 秒</span><span class="note">個人最佳：<b>${t.sgBest?t.sgBest.toFixed(1)+' 秒':'尚無'}</b></span></div>
+  <div class="sgrid" id="sg"></div><p class="note" id="sg-msg"></p></div>
+
+  <div class="st"><h3>4. 4-4-3 呼吸<span class="ev">證據中：放鬆有效，記憶翻倍沒有證據</span></h3>
+  <p class="why">吸 4 秒、憋 4 秒、吐 3 秒。適合在開始前或考前緊張時用，讓身體放鬆。不舒服就停，不要硬憋。</p>
+  <div class="breath"><div class="orb" id="orb" role="status" aria-live="off">準備好了就按開始</div><div class="btnrow"><button type="button" class="btn" data-act="br-go">開始</button><button type="button" class="btn" data-act="br-stop">停止</button></div><span class="note" id="br-r">本次 0 輪（建議 5–6 輪）</span><span class="note">今天累計 <b id="br-t">${t.br}</b> 輪</span></div></div>
+
+  <div class="st"><h3>5. 睡前音頻法<span class="ev">證據弱：睡眠本身比音頻重要</span></h3>
+  <p class="why">做法：把當天要背的內容錄成音頻，睡前先清醒地認真聽 20 分鐘，再讓它繼續播到入睡。</p>
+  <ol class="steps"><li><span class="stp">Step 1</span><span>白天整理好當天的單字、句型與例句，錄成 15–30 分鐘。</span></li><li><span class="stp">Step 2</span><span>睡前前 20 分鐘清醒地聽，跟著小聲唸。</span></li><li><span class="stp">Step 3</span><span>音量調小、定時關閉，不要因此少睡。</span></li></ol>
+  <p class="warn">影片說持續 35 天會從短期變長期記憶，這個說法沒有可靠證據。睡著時聽到的內容不太會被學進去，真正有幫助的是睡眠本身與前面清醒的那 20 分鐘。這一步當作加分，不要取代白天的練習。</p></div>
+
+  <div class="st"><h3>一天怎麼排（IELTS 版）</h3>
+  <ol class="steps"><li><span class="stp">Step 1</span><span>8:30 啟動清單＋ 4-4-3 呼吸 1 分鐘。</span></li><li><span class="stp">Step 2</span><span>番茄鐘 ×4：複習昨天的單字與句型，再學今天的任務，最後口說或默寫回想。</span></li><li><span class="stp">Step 3</span><span>休息時起身走動，不滑手機。</span></li><li><span class="stp">Step 4</span><span>睡前 20 分鐘聽今天的錄音。</span></li></ol></div>`;
+  sgNew();rollPaint();brPaint();
+  TM.pomo={iv:setInterval(pomoTick,1000)};TM.br={iv:setInterval(brTick,1000)};
+}
 function conv(t,n){for(const x of t)if(n>=x[0])return x[1];return 2;}
 function opt(from,to,step,sel){let h='';for(let v=from;v<=to+1e-9;v+=step){h+=`<option value="${v}"${Number(sel)===v?' selected':''}>${v.toFixed(1)}</option>`;}return h;}
 function viewBands(){
@@ -886,13 +1029,14 @@ function calc(){
 function route(){
   stopTimers();
   let h=(location.hash||'#home').slice(1);
-  const okv=['home','listening','reading','writing','speaking','bank','diagnose','bands','all'];
+  const okv=['home','listening','reading','writing','speaking','bank','study','diagnose','bands','all'];
   if(okv.indexOf(h)<0)h='home';
   VIEW=h;
   document.querySelectorAll('#nav a').forEach(a=>{if(a.dataset.v===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   if(h==='home')viewHome();
   else if(KEY2SK[h])viewSkill(KEY2SK[h]);
   else if(h==='bank')viewBank();
+  else if(h==='study')viewStudy();
   else if(h==='diagnose')viewDiag();
   else if(h==='bands')viewBands();
   else viewAll();
@@ -908,7 +1052,7 @@ function refreshList(){
 /* events */
 $('#q').addEventListener('input',e=>{
   S.q=e.target.value;
-  if(!KEY2SK[VIEW]&&VIEW!=='all'&&VIEW!=='bank'){location.hash='#all';}
+  if(!KEY2SK[VIEW]&&VIEW!=='all'&&VIEW!=='bank'&&VIEW!=='study'){location.hash='#all';}
   else refreshList();
 });
 document.addEventListener('toggle',e=>{
@@ -918,7 +1062,19 @@ document.addEventListener('toggle',e=>{
 },true);
 app.addEventListener('click',e=>{
   const mt=e.target.closest('.model .txt');if(mt){mt.classList.toggle('show');return;}
+  const rv=e.target.closest('[data-reveal]');if(rv){rv.classList.toggle('hid');return;}
   const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.sg){sgClick(b);return;}
+  const ac=b.dataset.act;
+  if(ac==='pm-go'){POMO.run=!POMO.run;pomoPaint();return;}
+  if(ac==='pm-skip'){pomoNext();return;}
+  if(ac==='pm-reset'){Object.assign(POMO,{cy:0,ph:0,left:PH[0][1]*60,run:false,brk:false});pomoPaint();return;}
+  if(ac==='sg-new'){sgNew();return;}
+  if(ac==='br-go'){BRS.run=true;BRS.ph=0;BRS.left=BRP[0][1];brPaint();return;}
+  if(ac==='br-stop'){BRS.run=false;brPaint();const t=$('#br-t');if(t)t.textContent=STD().br;return;}
+  if(ac==='roll-start'){const R=window.ROLL;R.items=($('#roll-in').value||'').split(/\n/).map(x=>x.trim()).filter(Boolean);R.n=Number($('#roll-n').value)||3;R.k=0;R.show=false;rollPaint();return;}
+  if(ac==='roll-next'){window.ROLL.k++;window.ROLL.show=false;rollPaint();return;}
+  if(ac==='roll-show'){window.ROLL.show=!window.ROLL.show;rollPaint();return;}
   if(b.dataset.act==='timer'){
     const id=b.dataset.id,out=b.parentElement.querySelector('.tm');
     if(TM[id]){clearInterval(TM[id].iv);out.textContent=fmt(TM[id].s);b.textContent='重新計時';delete TM[id];return;}
@@ -957,6 +1113,7 @@ function syncFilters(){
 }
 app.addEventListener('change',e=>{
   const t=e.target;
+  if(t.dataset&&t.dataset.chk!==undefined){const st=STD();st.chk[t.dataset.chk]=t.checked;save();return;}
   if(t.id==='cover'){COVER=t.checked;const l=$('#list');if(l)l.classList.toggle('cover',COVER);}
   else if(t.id==='fstatus'){S.f.status=t.value;refreshList();}
   else if(t.id==='fsort'){S.f.sort=t.value;refreshList();}
