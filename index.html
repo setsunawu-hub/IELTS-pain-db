@@ -736,7 +736,7 @@ const BANK=[
 
 const SK={L:{name:'聽力',en:'Listening',key:'listening'},R:{name:'閱讀',en:'Reading',key:'reading'},W:{name:'寫作',en:'Writing',key:'writing'},S:{name:'口說',en:'Speaking',key:'speaking'}};
 const KEY2SK={listening:'L',reading:'R',writing:'W',speaking:'S'};
-const ST={5:{label:'B5',name:'起步',range:'5.0–5.5',desc:'基本能力在，分數多半丟在習慣與格式'},6:{label:'B6',name:'目標關',range:'6.0–6.5',desc:'卡在題型判斷與文法精確度，也是許多研究所門檻所在'},7:{label:'B7',name:'進階',range:'7.0–7.5',desc:'卡在細節控制、準確度與時間'},8:{label:'B8+',name:'頂尖',range:'8.0 以上',desc:'卡在專注力、論述深度與自然度'}};
+const ST={5:{label:'B5',name:'起步',range:'5.0–5.5',desc:'基本能力在，分數多半丟在習慣與格式'},6:{label:'B6',name:'衝刺前',range:'6.0–6.5',desc:'卡在題型判斷與文法精確度，是通往 7.0 的最後一關'},7:{label:'B7',name:'目標關',range:'7.0–7.5',desc:'卡在細節控制、準確度與時間'},8:{label:'B8+',name:'頂尖',range:'8.0 以上',desc:'卡在專注力、論述深度與自然度'}};
 const STAT=['未開始','練習中','已掌握'];
 const FACTS={
  L:{lead:'四個 Section、40 題，錄音只播一次。',rows:[['結構','Section 1–2 是社交情境，Section 3–4 偏學術'],['題數與時間','40 題；錄音約 30 分鐘，只播一次'],['謄寫','紙筆版另有 10 分鐘謄寫；電腦版約 2 分鐘檢查'],['常見題型','表格、筆記、摘要填空，選擇題，配對，地圖與平面圖，簡答'],['計分','答對題數換算成 Band；拼寫與字數限制都算']],tip:'聽力沒有第二次機會，策略是「放掉」而不是「追回」。'},
@@ -776,11 +776,11 @@ const CONV=[[9,'39–40','39–40'],[8.5,'37–38','37–38'],[8,'35–36','35�
 ];/*DAILY-END*/
 const BYID={};DATA.forEach(e=>BYID[e.id]=e);
 const KEY='ielts-pain-db-v1';
-const S={vk:{},status:{},note:{},sel:{},cfg:{tgt:6.5,min:6.0,l:30,r:30,w:6.5,s:6.5},f:{stage:0,skill:'',status:'',sort:'pri'},q:''};
+const S={vk:{},status:{},note:{},sel:{},cfg:{tgt:7.0,min:6.5,l:30,r:30,w:6.5,s:6.5,v7:1},f:{stage:0,skill:'',status:'',sort:'pri'},q:''};
 const OPEN=new Set();
 let VIEW='home';
 
-function load(){try{const j=JSON.parse(localStorage.getItem(KEY)||'{}');Object.assign(S.vk,j.vk||{});Object.assign(S.status,j.status||{});Object.assign(S.note,j.note||{});Object.assign(S.sel,j.sel||{});Object.assign(S.cfg,j.cfg||{});}catch(e){}}
+function load(){try{const j=JSON.parse(localStorage.getItem(KEY)||'{}');Object.assign(S.vk,j.vk||{});Object.assign(S.status,j.status||{});Object.assign(S.note,j.note||{});Object.assign(S.sel,j.sel||{});Object.assign(S.cfg,j.cfg||{});if(!S.cfg.v7){S.cfg.tgt=7.0;S.cfg.min=6.5;S.cfg.v7=1;}}catch(e){}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify({vk:S.vk,status:S.status,note:S.note,sel:S.sel,cfg:S.cfg}));}catch(e){}}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 const pri=e=>e.sev*10+e.freq*3;
@@ -1125,7 +1125,7 @@ function viewBands(){
   const tbl=(o)=>`<div class="scroll"><table class="tbl"><thead><tr><th>評分項</th>${hd.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${Object.keys(o).map(k=>`<tr><th>${k}</th>${[5,6,7,8].map(b=>`<td>${o[k][b]}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   app.innerHTML=`<h2>Band 工具</h2><p class="lead">分數換算、總分計算，以及各關卡的評分描述。</p>
   <section class="panel"><h3 style="margin-top:0">總分計算與達標檢查</h3>
-   <p class="note">預設門檻是愛爾蘭 UCC 碩士一般要求（總分 6.5、單項 6.0），出處見下方。請改成你目標學校的要求。</p>
+   <p class="note">預設目標是總分 7.0、單項 6.5，可以自己調整。</p>
    <div class="calc">
     <label>聽力答對題數（0–40）<input id="c-l" type="number" min="0" max="40" inputmode="numeric" value="${S.cfg.l}"></label>
     <label>閱讀答對題數（0–40）<input id="c-r" type="number" min="0" max="40" inputmode="numeric" value="${S.cfg.r}"></label>
@@ -1139,8 +1139,7 @@ function viewBands(){
   <div class="grid2"><section class="panel"><h3 style="margin-top:0">答對題數換算（參考）</h3><div class="scroll"><table class="tbl"><thead><tr><th>Band</th><th>聽力</th><th>閱讀（學術組）</th></tr></thead><tbody>${rows}</tbody></table></div><p class="note" style="margin-top:8px">各場次的換算可能略有差異，這是常見的參考範圍。</p></section>
   <section class="panel"><h3 style="margin-top:0">怎麼用這張表</h3><ul><li>聽力或閱讀要上 6.5，約需答對 26–29 題左右，也就是可以錯約 11–14 題。</li><li>要上 7.0，約需答對 30 題以上。</li><li>要上 8.0，約需答對 35 題以上，只能錯約 5 題。</li><li>先看哪一科離目標最遠，再回到該科的痛點卡。</li></ul></section></div>
   <section class="panel"><h3 style="margin-top:0">寫作評分描述（簡化整理）</h3>${tbl(WR)}</section>
-  <section class="panel"><h3 style="margin-top:0">口說評分描述（簡化整理）</h3>${tbl(SP)}<p class="note" style="margin-top:8px">以上是依官方評分項目整理的白話摘要，不是官方原文。評分以官方 Band descriptors 為準。</p></section>
-  <p class="note">門檻出處：<a href="https://ucc.ie/en/study/comparison/english/postgraduate/" target="_blank" rel="noopener">UCC 研究所英語入學要求</a>（雅思學術版總分 6.5、單項 6.0）。實際要求以學校最新公告為準。</p>`;
+  <section class="panel"><h3 style="margin-top:0">口說評分描述（簡化整理）</h3>${tbl(SP)}<p class="note" style="margin-top:8px">以上是依官方評分項目整理的白話摘要，不是官方原文。評分以官方 Band descriptors 為準。</p></section>`;
   calc();
 }
 function calc(){
