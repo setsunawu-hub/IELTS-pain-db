@@ -182,6 +182,18 @@ textarea.nt{width:100%;min-height:64px;padding:8px 10px;border:1px solid var(--r
 .warn{font-size:13px;color:var(--muted);border-left:3px solid var(--pen);padding-left:10px;margin:8px 0}
 @media(prefers-reduced-motion:reduce){.orb{transition:none}.sgrid button.bad{animation:none}}
 
+/* review + listening */
+.mybox{background:var(--card);border:1px solid var(--rule);border-left:6px solid var(--W);border-radius:10px;padding:14px 16px;margin:0 0 18px;box-shadow:var(--shadow)}
+.mybox h3{margin:0 0 6px;font-size:18px}
+.fc{background:var(--soft);border-radius:12px;padding:20px 16px;text-align:center;margin:10px 0;min-height:120px}
+.fc .w{font-size:26px;font-weight:700}.fc .bk{margin-top:10px;text-align:left}
+.inp{width:100%;font:inherit;padding:8px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink);box-sizing:border-box;margin:0 0 8px}
+.btn2{padding:6px 14px;border:1px solid var(--ink);background:var(--card);color:var(--ink);border-radius:8px;cursor:pointer;font-size:14px;margin:0 8px 6px 0}
+.btn2[disabled]{opacity:.5;cursor:default}
+.myrow{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:8px 0;border-top:1px solid var(--rule)}
+.myrow small{color:var(--muted);display:block}
+a.go2{display:inline-block;text-decoration:none;background:var(--ink);color:var(--paper);padding:9px 16px;border-radius:8px;font-weight:600}
+
 /* diagnose */
 .dgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
 .dgroup{background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--sk);border-radius:10px;padding:12px 14px;margin-bottom:12px}
@@ -211,6 +223,25 @@ textarea.nt{width:100%;min-height:64px;padding:8px 10px;border:1px solid var(--r
 .out .ok b{color:var(--ok)}
 .out .no b{color:var(--pen)}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+/* vocab */
+.vcta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;background:var(--card);border:1px solid var(--rule);border-left:6px solid var(--W);border-radius:10px;padding:14px 16px;margin:0 0 18px;box-shadow:var(--shadow)}
+.vcta a.go{display:inline-block;text-decoration:none;background:var(--ink);color:var(--paper);padding:9px 16px;border-radius:8px;font-weight:600}
+.vday{margin:22px 0 8px;font-size:15px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.vday b{color:var(--W);font-size:17px}
+.vcard{background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--W);border-radius:10px;padding:14px 16px;margin:0 0 12px;box-shadow:var(--shadow);min-width:0}
+.vcard.known{border-style:dashed;opacity:.8}
+.vcard .vh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.vcard .vw{font-size:22px;font-weight:700;letter-spacing:.01em}
+.vcard .vp{font-size:13px;color:var(--W);font-variant-numeric:tabular-nums}
+.vcard .vz{font-weight:600}
+.vcard .vrow{display:grid;grid-template-columns:58px 1fr;gap:8px;margin-top:8px;font-size:14px}
+.vcard .vrow>b{font-size:12px;letter-spacing:.04em;color:var(--muted);padding-top:2px}
+.vcard .vrow span{min-width:0;overflow-wrap:anywhere}
+.vcard .vrow em{display:block;font-style:normal;color:var(--muted);font-size:13px}
+.vcard .vrow strong{color:var(--pen)}
+.vcard .vk{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:13px;color:var(--muted);cursor:pointer}
+.vcard .vk input{width:18px;height:18px;accent-color:var(--W)}
+@media (max-width:420px){.vcard .vrow{grid-template-columns:1fr;gap:2px}}
 footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);font-size:13px}
 
 @media (max-width:820px){
@@ -225,10 +256,16 @@ footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);f
   .facts dt{margin-top:6px}
   .ex div{grid-template-columns:1fr;gap:2px}
 }
+.dly .art{font-size:17px;line-height:1.85;margin:0 0 12px}
+.dly details{border-top:1px dashed var(--rule);margin-top:10px}
+.dly details summary{padding:10px 0}
+.dly details p{margin:0 0 10px}
+.dly details ul{margin:0 0 10px;padding-left:20px}
+.dly details li{margin-bottom:8px}
 </style>
 </head>
 <body>
-<div class="ticker" aria-label="最新消息"><div class="track">11/28 新增「讀書方法」互動區：番茄鐘滾動背誦、舒爾特方格、4-4-3 呼吸、睡前音頻與啟動清單｜11/28 新增口說 Part 1 題庫 10 題：中文題意、三步驟答法、實用句型、原創示範回答，可遮住答案練習並計時｜11/27 上線：聽說讀寫共 44 條痛點，分 Band 5、6、7、8+ 四個關卡，另有痛點診斷與分數換算｜內容為備考整理，非官方資料，請同時對照 IELTS 官方說明</div></div>
+<div class="ticker" aria-label="最新消息"><div class="track">11/28 新增「今日聽力」（平日 BBC 6 Minute English、假日 TED）與單字簿「我的複習單字」間隔複習｜11/28 新增「每日一文」：每天 09:00 一篇英文短文，中文翻譯與單字點開才顯示｜11/28 新增「單字簿」分頁：每日 5 字（字根拆解、雅思語塊、商業與日常例句）與完整單字簿連結｜11/28 新增「讀書方法」互動區：番茄鐘滾動背誦、舒爾特方格、4-4-3 呼吸、睡前音頻與啟動清單｜11/28 新增口說 Part 1 題庫 10 題：中文題意、三步驟答法、實用句型、原創示範回答，可遮住答案練習並計時｜11/27 上線：聽說讀寫共 44 條痛點，分 Band 5、6、7、8+ 四個關卡，另有痛點診斷與分數換算｜內容為備考整理，非官方資料，請同時對照 IELTS 官方說明</div></div>
 <div class="bar">
   <div class="wrap">
     <div class="brand">
@@ -243,6 +280,8 @@ footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);f
       <a href="#writing" data-v="writing" style="--c:var(--W)"><i></i>寫作</a>
       <a href="#speaking" data-v="speaking" style="--c:var(--S)"><i></i>口說</a>
       <a href="#bank" data-v="bank" style="--c:var(--S)"><i></i>口說題庫</a>
+      <a href="#vocab" data-v="vocab" style="--c:var(--W)"><i></i>單字簿</a>
+      <a href="#daily" data-v="daily" style="--c:var(--R)"><i></i>每日一文</a>
       <a href="#study" data-v="study" style="--c:var(--ok)"><i></i>讀書方法</a>
       <a href="#diagnose" data-v="diagnose"><i></i>痛點診斷</a>
       <a href="#bands" data-v="bands"><i></i>Band 工具</a>
@@ -717,14 +756,32 @@ const LT=[[39,9],[37,8.5],[35,8],[32,7.5],[30,7],[26,6.5],[23,6],[18,5.5],[16,5]
 const RT=[[39,9],[37,8.5],[35,8],[33,7.5],[30,7],[27,6.5],[23,6],[19,5.5],[15,5],[13,4.5],[10,4],[8,3.5],[6,3],[4,2.5]];
 const CONV=[[9,'39–40','39–40'],[8.5,'37–38','37–38'],[8,'35–36','35–36'],[7.5,'32–34','33–34'],[7,'30–31','30–32'],[6.5,'26–29','27–29'],[6,'23–25','23–26'],[5.5,'18–22','19–22'],[5,'16–17','15–18'],[4.5,'13–15','13–14']];
 
+/* 每日一文：新文章加在 const DAILY=[ 的後面（最新的排最前面），條目之間用逗號分隔 */
+/*DAILY-START*/const DAILY=[
+{date:"2026-11-28",topic:"Habits & Identity",title:"Why Starting Over Feels So Hard",
+ en:["Most of us have, at some point, wanted to start over. A new year, a new job or a new habit seems to promise a clean slate. Yet when Monday arrives, we often slip back into the same routines without noticing. Psychologists call this living on autopilot: a state in which our actions are driven by habit rather than by conscious choice.",
+ "Autopilot is not a flaw; it is a useful feature of the brain. Habits save mental energy, which is why we can brush our teeth or drive to work while thinking about something else. The problem begins when the same shortcuts also decide how we spend our evenings, whom we reply to, and how often we pick up our phones.",
+ "Changing this does not require a dramatic reinvention. Researchers who study behaviour suggest that small, specific changes are more sustainable than sweeping promises. Instead of vowing to be more focused, you might leave your phone in another room for the first hour of work. A tiny adjustment makes the old pattern visible, and what is visible can be questioned.",
+ "Perhaps the most important step is how you describe yourself. People who say \"I am someone who reads every night\" tend to act more consistently than those who say \"I should read more\". Identity, in other words, quietly shapes behaviour. Starting over, then, may be less about erasing the past and more about choosing, again and again, who you intend to become."],
+ zh:["我們多數人都曾在某個時刻想要重新開始。新的一年、新的工作或新的習慣，似乎都承諾給我們一張白紙。然而當星期一來臨，我們常常不知不覺又回到同樣的日常。心理學家把這稱為「自動駕駛」式的生活：行動是由習慣驅動，而不是由有意識的選擇驅動。",
+ "自動駕駛不是缺陷，而是大腦很有用的功能。習慣能節省心智能量，所以我們可以一邊刷牙或開車上班，一邊想著別的事。問題出現在，同樣的捷徑也開始決定我們怎麼度過夜晚、回覆誰的訊息，以及多常拿起手機。",
+ "要改變這一點，並不需要戲劇性的自我重塑。研究行為的學者認為，小而具體的改變比大範圍的承諾更能持久。與其發誓要「更專心」，不如在工作的第一個小時把手機放到另一個房間。一個很小的調整就能讓舊模式被看見，而被看見的東西就能被質疑。",
+ "也許最重要的一步，是你怎麼描述自己。說「我是每晚都會閱讀的人」的人，往往比說「我應該多讀書」的人行動得更一致。換句話說，身分認同會悄悄塑造行為。因此，重新開始與其說是抹去過去，不如說是一次又一次選擇你想成為的人。"],
+ vocab:[["autopilot","auto-（自己）+ pilot（駕駛）","自動駕駛；不假思索的狀態","I answered the email on autopilot and missed the key detail."],
+ ["sustainable","sustain（維持，sub- 下 + tenere 握住）+ -able（可…的）","可持續的","Walking to work is a sustainable habit for me."],
+ ["reinvention","re-（再）+ invent（發明）+ -tion（名詞）","重塑；徹底改造","Moving cities felt like a reinvention of my life."],
+ ["visible","vis-（看）+ -ible（可…的）","看得見的","Writing down what you spend makes the habit visible."],
+ ["consistent","con-（一起）+ sist-（站立）+ -ent（形容詞）","一致的；始終如一的","She is consistent about going to bed at eleven."]],
+ chunks:[["on autopilot","不假思索地、機械式地","Many people check their phones on autopilot."],["less about A and more about B","與其說是 A，不如說是 B","Learning is less about talent and more about practice."],["tend to + V","往往會…","People tend to repeat what feels familiar."]]}
+];/*DAILY-END*/
 const BYID={};DATA.forEach(e=>BYID[e.id]=e);
 const KEY='ielts-pain-db-v1';
-const S={status:{},note:{},sel:{},cfg:{tgt:6.5,min:6.0,l:30,r:30,w:6.5,s:6.5},f:{stage:0,skill:'',status:'',sort:'pri'},q:''};
+const S={vk:{},status:{},note:{},sel:{},cfg:{tgt:6.5,min:6.0,l:30,r:30,w:6.5,s:6.5},f:{stage:0,skill:'',status:'',sort:'pri'},q:''};
 const OPEN=new Set();
 let VIEW='home';
 
-function load(){try{const j=JSON.parse(localStorage.getItem(KEY)||'{}');Object.assign(S.status,j.status||{});Object.assign(S.note,j.note||{});Object.assign(S.sel,j.sel||{});Object.assign(S.cfg,j.cfg||{});}catch(e){}}
-function save(){try{localStorage.setItem(KEY,JSON.stringify({status:S.status,note:S.note,sel:S.sel,cfg:S.cfg}));}catch(e){}}
+function load(){try{const j=JSON.parse(localStorage.getItem(KEY)||'{}');Object.assign(S.vk,j.vk||{});Object.assign(S.status,j.status||{});Object.assign(S.note,j.note||{});Object.assign(S.sel,j.sel||{});Object.assign(S.cfg,j.cfg||{});}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({vk:S.vk,status:S.status,note:S.note,sel:S.sel,cfg:S.cfg}));}catch(e){}}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 const pri=e=>e.sev*10+e.freq*3;
 const $=s=>document.querySelector(s);
@@ -801,6 +858,8 @@ function viewHome(){
   const top=DATA.slice().sort((x,y)=>pri(y)-pri(x)||x.id.localeCompare(y.id)).slice(0,6);
   app.innerHTML=`<section class="hero"><h2>先找到你的痛點，再看考官怎麼扣分、怎麼補</h2><p class="lead">${DATA.length} 條痛點，涵蓋聽力、閱讀、寫作、口說，依 Band 5 到 8+ 分成四個關卡。每條都有成因、症狀、解法步驟、範例與當日練習。</p>
   <ol class="how"><li>選一個科目，或到「痛點診斷」勾選你符合的狀況</li><li>依 Step 練習，每條配有今日練習的分鐘數</li><li>在「我的紀錄」標示進度並寫下錯題心得</li></ol></section>
+  <a class="newbar" href="#vocab" style="border-left-color:var(--W)"><b>11/28 新增</b>單字簿：每日 5 字（字根、雅思語塊、商業與日常例句），並連到完整單字簿與心智圖</a>
+  <a class="newbar" href="#daily" style="border-left-color:var(--R)"><b>每天 09:00</b>每日一文：一篇英文短文，中文翻譯與單字點開才看得到</a>
   <a class="newbar" href="#bank"><b>11/28 新增</b>口說 Part 1 題庫 10 題：三步驟答法、實用句型、原創示範回答與計時練習</a>
   <a class="newbar" href="#study" style="border-left-color:var(--ok)"><b>11/28 新增</b>讀書方法互動區：番茄鐘滾動背誦、舒爾特方格、4-4-3 呼吸、睡前音頻</a>
   <h3>四科入口</h3><div class="tiles">${tiles}</div>
@@ -949,7 +1008,7 @@ function rollPaint(){
 function viewStudy(){
   stopTimers();rollInit();const t=STD();
   Object.assign(POMO,{cy:0,ph:0,left:PH[0][1]*60,run:false,brk:false});Object.assign(BRS,{ph:0,left:4,r:0,run:false});
-  app.innerHTML=`<section class="skhead" style="--sk:var(--ok)"><h2>讀書方法<span>Study Method</span></h2><p class="lead">把「滾車輪背書法」整理成可以直接照做的流程，每個工具都能在這頁操作。每天的進度會記在這個瀏覽器裡。</p>
+  app.innerHTML=`${listenCard()}<section class="skhead" style="--sk:var(--ok)"><h2>讀書方法<span>Study Method</span></h2><p class="lead">把「滾車輪背書法」整理成可以直接照做的流程，每個工具都能在這頁操作。每天的進度會記在這個瀏覽器裡。</p>
   <blockquote>方法來源：一則讀書方法影片的整理貼文（Meta AI 頁面）。我在每個工具標了「證據強度」：番茄鐘與間隔複習有研究支持，其他多半只是輔助，不要期待神奇效果。</blockquote></section>
 
   <div class="st"><h3>1. 滾車輪背書法＋番茄鐘<span class="ev">有研究支持：間隔複習、提取練習</span></h3>
@@ -985,6 +1044,78 @@ function viewStudy(){
   <ol class="steps"><li><span class="stp">Step 1</span><span>8:30 啟動清單＋ 4-4-3 呼吸 1 分鐘。</span></li><li><span class="stp">Step 2</span><span>番茄鐘 ×4：複習昨天的單字與句型，再學今天的任務，最後口說或默寫回想。</span></li><li><span class="stp">Step 3</span><span>休息時起身走動，不滑手機。</span></li><li><span class="stp">Step 4</span><span>睡前 20 分鐘聽今天的錄音。</span></li></ol></div>`;
   sgNew();rollPaint();brPaint();
   TM.pomo={iv:setInterval(pomoTick,1000)};TM.br={iv:setInterval(brTick,1000)};
+}
+/* vocab: 每日 5 字。新的一天往陣列最前面加一組即可 */
+const VOCAB_URL='https://claude.ai/artifact/JgpNghZRHEMA4fqWHcSvb2';
+const VOC=[
+{d:'11/28 週六',th:'心理學與食品安全',w:[
+{w:'resilience',p:'n.',zh:'韌性、復原力',root:'re-（再）＋ sil（跳）＋ -ience（名詞）→ 跳回原狀的能力',ch:'build resilience',chz:'培養韌性',biz:'A good pastry business needs **resilience** when ingredient prices rise.',bizz:'好的甜點事業在原料漲價時需要韌性。',life:'Her **resilience** helped her bounce back after a tough week.',lifez:'她的韌性讓她在艱難的一週後重新振作。'},
+{w:'contaminate',p:'v.',zh:'污染',root:'con-（一起）＋ tamin（接觸）＋ -ate（動詞）→ 接觸後弄髒',ch:'contaminate the food supply',chz:'污染食品供應',biz:'Poor storage can **contaminate** an entire batch of ice cream.',bizz:'儲存不當可能污染整批冰淇淋。',life:'Don\'t use the same board for raw meat, or you may **contaminate** the salad.',lifez:'別用同一塊砧板切生肉，否則可能污染沙拉。'},
+{w:'perception',p:'n.',zh:'認知、看法',root:'per-（徹底）＋ cept（拿取）＋ -ion（名詞）→ 透過感官接收並理解',ch:'public perception',chz:'大眾觀感',biz:'Customers\' **perception** of quality is shaped by packaging as well as taste.',bizz:'顧客對品質的看法不僅受味道影響，也受包裝影響。',life:'My **perception** of the city changed after I lived there for a year.',lifez:'住了一年後，我對這座城市的看法改變了。'},
+{w:'hygiene',p:'n.',zh:'衛生',root:'源自希臘文 hygieia（健康女神），無明顯字首，整字記憶即可',ch:'maintain strict hygiene standards',chz:'維持嚴格衛生標準',biz:'Clients expect **hygiene** certification before signing a supply contract.',bizz:'客戶期待在簽供貨合約前先看到衛生認證。',life:'Washing your hands is basic **hygiene**.',lifez:'洗手是基本的衛生習慣。'},
+{w:'cognitive',p:'adj.',zh:'認知的',root:'co-（一起）＋ gnos（知道）＋ -itive（形容詞）→ 與知道、思考有關的',ch:'cognitive development',chz:'認知發展',biz:'Simple menus reduce the **cognitive** load on customers when ordering.',bizz:'簡單的菜單減輕顧客點餐時的認知負擔。',life:'Learning a new language is good **cognitive** exercise.',lifez:'學新語言是很好的認知訓練。'}
+]}
+];
+function vb(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');}
+function viewVocab(){
+  const total=VOC.reduce((n,g)=>n+g.w.length,0),known=Object.keys(S.vk).length;
+  const groups=VOC.map((g,gi)=>`<div class="vday"><b>${esc(g.d)}</b><span>主題：${esc(g.th)}・${g.w.length} 字</span></div>`+g.w.map((x,wi)=>{
+    const id=g.d+'|'+x.w;
+    return `<article class="vcard${S.vk[id]?' known':''}"><div class="vh"><span class="vw">${esc(x.w)}</span><span class="vp">${esc(x.p)}</span><span class="vz">${esc(x.zh)}</span></div>
+    <div class="vrow"><b>字根</b><span>${esc(x.root)}</span></div>
+    <div class="vrow"><b>語塊</b><span><strong>${esc(x.ch)}</strong><em>${esc(x.chz)}</em></span></div>
+    <div class="vrow"><b>商業</b><span>${vb(x.biz)}<em>${esc(x.bizz)}</em></span></div>
+    <div class="vrow"><b>日常</b><span>${vb(x.life)}<em>${esc(x.lifez)}</em></span></div>
+    <label class="vk"><input type="checkbox" data-vk="${esc(id)}"${S.vk[id]?' checked':''}> 這個字我已經熟了</label>
+    <button type="button" class="btn2" data-act="my-addv" data-g="${gi}" data-i="${wi}"${MY().some(m=>m.w.toLowerCase()===x.w.toLowerCase())?' disabled':''}>${MY().some(m=>m.w.toLowerCase()===x.w.toLowerCase())?'已加入複習':'加入複習'}</button></article>`;
+  }).join('')).join('');
+  app.innerHTML=`<section class="skhead" style="--sk:var(--W)"><h2>單字簿<span>Vocabulary</span></h2><p class="lead">每天 5 個雅思常見單字，用「字根 → 語塊 → 商業與日常例句」的順序記，語塊比單字更接近寫作與口說會用到的形式。拼法以英式為主。</p>
+  <blockquote>這一頁放的是每日精選，目前 ${total} 字，已標熟 <b id="vk-n">${known}</b> 字。完整單字簿有搜尋、閃卡、測驗與心智圖，請從下方按鈕開啟。</blockquote></section>
+  <div class="vcta"><a class="go" href="${VOCAB_URL}" target="_blank" rel="noopener">開啟完整單字簿（含心智圖）</a><span class="note">會在新分頁開啟，進度與這個資料庫分開記錄。</span></div>
+  ${myPanel()}
+  ${groups}`;
+}
+
+/* ===== 每日聽力 + 我的複習單字 ===== */
+function isWeekend(){const d=new Date().getDay();return d===0||d===6;}
+function listenCard(){
+  const we=isWeekend();
+  const u=we?'https://www.ted.com/':'https://www.bbc.co.uk/learningenglish/features/6-minute-english';
+  const nm=we?'TED（假日）':'BBC 6 Minute English（平日）';
+  return `<div class="st" style="border-left-color:var(--L)"><h3>今日聽力<span class="ev">${we?'週末':'週一到週五'}</span></h3>
+  <p class="why">平日聽 BBC 6 Minute English，假日聽 TED。通勤或散步時聽，聽完做一次 shadowing。</p>
+  <p><a class="go2" href="${u}" target="_blank" rel="noopener">開啟：${nm}</a></p>
+  <ol class="steps"><li><span class="stp">Step 1</span><span>${we?'挑一支 6–12 分鐘的 TED，先不開字幕聽一遍，抓主旨。':'先不看文字稿聽一遍，抓主旨與 2 個細節。'}</span></li><li><span class="stp">Step 2</span><span>${we?'再開英文字幕聽一遍，標出聽不出來的地方。':'看文字稿（transcript）對照，標出聽不出來的地方。'}</span></li><li><span class="stp">Step 3</span><span>挑 30 秒做 shadowing，延遲約 1 秒跟述 3 次，錄音比對。</span></li><li><span class="stp">Step 4</span><span>挑 2–3 個語塊收進下方「我的複習單字」。</span></li></ol>
+  <p class="note">頁面連結會在新分頁開啟。聽力 Section 的題型技巧請看聽力頁。</p></div>`;
+}
+function MY(){if(!S.cfg.my)S.cfg.my=[];return S.cfg.my;}
+function dstr(n){const d=new Date();d.setDate(d.getDate()+n);return d.toISOString().slice(0,10);}
+const LIT=[1,3,7,14,30];
+function myAdd(w,zh,ex,root){
+  if(!w)return false;const m=MY();
+  if(m.some(x=>x.w.toLowerCase()===w.toLowerCase()))return false;
+  m.push({w,zh:zh||'',ex:ex||'',root:root||'',box:0,due:dstr(0)});save();return true;
+}
+function myPanel(){
+  const m=MY(),t=dstr(0),due=m.filter(x=>x.due<=t);
+  return `<div class="mybox" id="mybox"><h3>我的複習單字</h3>
+  <p class="note">共 ${m.length} 個，今天要複習 <b>${due.length}</b> 個。答「記得」會把下次複習排到 1、3、7、14、30 天後，答「忘了」明天再出現。下面每個單字都有「加入複習」，也可以自己新增。</p>
+  <div id="my-area">${due.length?'<button type="button" class="btn2" data-act="my-start">開始複習（'+due.length+' 個）</button>':'<p class="note">今天沒有要複習的。</p>'}</div>
+  <details><summary>自己新增單字或語塊</summary>
+   <input class="inp" id="my-w" placeholder="單字或語塊，例如 make a difference" aria-label="單字或語塊">
+   <input class="inp" id="my-zh" placeholder="中文意思" aria-label="中文意思">
+   <input class="inp" id="my-root" placeholder="字根、字首或搭配（選填）" aria-label="字根">
+   <input class="inp" id="my-ex" placeholder="自己的例句（選填）" aria-label="例句">
+   <button type="button" class="btn2" data-act="my-new">加入</button></details>
+  ${m.length?'<details><summary>全部清單（'+m.length+'）</summary>'+m.map((x,i)=>`<div class="myrow"><div><b>${esc(x.w)}</b> <small>${esc(x.zh)}${x.root?'｜'+esc(x.root):''}｜第 ${x.box+1}/5 階，下次 ${x.due}</small></div><button type="button" class="btn2" data-act="my-del" data-i="${i}" aria-label="刪除 ${esc(x.w)}">刪除</button></div>`).join('')+'</details>':''}
+  <p class="note">這份清單存在你自己的瀏覽器裡，換裝置或清除資料就不會跟著走。</p></div>`;
+}
+function myShow(){
+  const a=$('#my-area'),Q=window.MQ;if(!a)return;
+  if(!Q||!Q.q.length){a.innerHTML='<p>今天的複習完成。</p><button type="button" class="btn2" data-act="my-done">回到清單</button>';return;}
+  const x=Q.q[0];
+  a.innerHTML=`<p class="note">剩 ${Q.q.length} 個</p><div class="fc"><div class="w">${esc(x.w)}</div>${Q.flip?`<div class="bk"><p><b>${esc(x.zh)}</b></p>${x.root?'<p class="note">'+esc(x.root)+'</p>':''}${x.ex?'<p>'+esc(x.ex)+'</p>':''}</div>`:'<p class="note">先想意思，也可以先造一句，再按「翻面」。</p>'}</div>
+  <div>${Q.flip?'<button type="button" class="btn2" data-act="my-no">忘了</button><button type="button" class="btn2" data-act="my-ok">記得</button>':'<button type="button" class="btn2" data-act="my-flip">翻面</button>'}</div>`;
 }
 function conv(t,n){for(const x of t)if(n>=x[0])return x[1];return 2;}
 function opt(from,to,step,sel){let h='';for(let v=from;v<=to+1e-9;v+=step){h+=`<option value="${v}"${Number(sel)===v?' selected':''}>${v.toFixed(1)}</option>`;}return h;}
@@ -1025,17 +1156,23 @@ function calc(){
   g('#cout').innerHTML=`<div class="${ov>=t?'ok':'no'}"><b>${ov.toFixed(1)}</b><span>總分${ov>=t?'　達目標':'　差 '+gap.toFixed(1)}</span></div>${names.map(x=>one(x[0],x[1])).join('')}<div><b style="font-size:20px">${weak[0]}</b><span>目前最低，先看<a href="#${SK[{聽力:'L',閱讀:'R',寫作:'W',口說:'S'}[weak[0]]].key}">${weak[0]}痛點</a></span></div>`;
 }
 
+function viewDaily(){
+  const items=DAILY.map((d,di)=>`<article class="card dly" style="--sk:var(--R)"><div class="body" style="border-top:0;padding-top:14px"><div class="meta"><span class="id">${esc(d.date)}</span><span class="tag sk">Daily Read</span><span class="tag st">${esc(d.topic)}</span></div><h3 style="font-size:20px">${esc(d.title)}</h3>${d.en.map(p=>`<p class="art">${esc(p)}</p>`).join('')}<details><summary>點開看中文翻譯</summary>${d.zh.map(p=>`<p>${esc(p)}</p>`).join('')}</details><details><summary>點開看重點單字與 chunk</summary><ul>${d.vocab.map((v,vi)=>`<li><b>${esc(v[0])}</b>　${esc(v[2])}<br><span class="note">字根：${esc(v[1])}</span><br><span class="note">例句：${esc(v[3])}</span><br><button type="button" class="btn2" data-act="my-addd" data-d="${di}" data-i="${vi}">加入複習</button></li>`).join('')}</ul><p class="note">IELTS chunk</p><ul>${d.chunks.map((c,ci)=>`<li><b>${esc(c[0])}</b>　${esc(c[1])}<br><span class="note">${esc(c[2])}</span><br><button type="button" class="btn2" data-act="my-addc" data-d="${di}" data-i="${ci}">加入複習</button></li>`).join('')}</ul></details></div></article>`).join('');
+  app.innerHTML=`<section class="skhead" style="--sk:var(--R)"><h2>每日一文<span>Daily Read</span></h2><p class="lead">每天 09:00 新增一篇英文短文（約 250 字，B2–C1 程度）。先自己讀，再點開對照中文翻譯與單字。</p></section><div class="list">${items}</div>`;
+}
 /* routing */
 function route(){
   stopTimers();
   let h=(location.hash||'#home').slice(1);
-  const okv=['home','listening','reading','writing','speaking','bank','study','diagnose','bands','all'];
+  const okv=['home','listening','reading','writing','speaking','bank','vocab','daily','study','diagnose','bands','all'];
   if(okv.indexOf(h)<0)h='home';
   VIEW=h;
   document.querySelectorAll('#nav a').forEach(a=>{if(a.dataset.v===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   if(h==='home')viewHome();
   else if(KEY2SK[h])viewSkill(KEY2SK[h]);
   else if(h==='bank')viewBank();
+  else if(h==='vocab')viewVocab();
+  else if(h==='daily')viewDaily();
   else if(h==='study')viewStudy();
   else if(h==='diagnose')viewDiag();
   else if(h==='bands')viewBands();
@@ -1052,7 +1189,7 @@ function refreshList(){
 /* events */
 $('#q').addEventListener('input',e=>{
   S.q=e.target.value;
-  if(!KEY2SK[VIEW]&&VIEW!=='all'&&VIEW!=='bank'&&VIEW!=='study'){location.hash='#all';}
+  if(!KEY2SK[VIEW]&&VIEW!=='all'&&VIEW!=='bank'&&VIEW!=='study'&&VIEW!=='vocab'&&VIEW!=='daily'){location.hash='#all';}
   else refreshList();
 });
 document.addEventListener('toggle',e=>{
@@ -1066,6 +1203,15 @@ app.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.sg){sgClick(b);return;}
   const ac=b.dataset.act;
+  if(ac==='my-addv'){const x=VOC[Number(b.dataset.g)].w[Number(b.dataset.i)];myAdd(x.ch&&x.ch.length<40?x.w+'（'+x.ch+'）':x.w,x.zh,x.life||'',x.root);b.disabled=true;b.textContent='已加入複習';const p=$('#mybox');if(p)p.outerHTML=myPanel();return;}
+  if(ac==='my-addd'){const v=DAILY[Number(b.dataset.d)].vocab[Number(b.dataset.i)];myAdd(v[0],v[2],v[3],v[1]);b.disabled=true;b.textContent='已加入複習';return;}
+  if(ac==='my-addc'){const c=DAILY[Number(b.dataset.d)].chunks[Number(b.dataset.i)];myAdd(c[0],c[1],c[2]||'','');b.disabled=true;b.textContent='已加入複習';return;}
+  if(ac==='my-new'){const w=$('#my-w').value.trim();if(!w)return;myAdd(w,$('#my-zh').value.trim(),$('#my-ex').value.trim(),$('#my-root').value.trim());$('#mybox').outerHTML=myPanel();return;}
+  if(ac==='my-del'){MY().splice(Number(b.dataset.i),1);save();$('#mybox').outerHTML=myPanel();return;}
+  if(ac==='my-start'){window.MQ={q:MY().filter(x=>x.due<=dstr(0)),flip:false};myShow();return;}
+  if(ac==='my-flip'){window.MQ.flip=true;myShow();return;}
+  if(ac==='my-ok'||ac==='my-no'){const Q=window.MQ,x=Q.q.shift();if(ac==='my-ok'){x.box=Math.min(4,x.box+1);x.due=dstr(LIT[x.box]);}else{x.box=0;x.due=dstr(1);}save();Q.flip=false;myShow();return;}
+  if(ac==='my-done'){$('#mybox').outerHTML=myPanel();return;}
   if(ac==='pm-go'){POMO.run=!POMO.run;pomoPaint();return;}
   if(ac==='pm-skip'){pomoNext();return;}
   if(ac==='pm-reset'){Object.assign(POMO,{cy:0,ph:0,left:PH[0][1]*60,run:false,brk:false});pomoPaint();return;}
@@ -1114,6 +1260,7 @@ function syncFilters(){
 app.addEventListener('change',e=>{
   const t=e.target;
   if(t.dataset&&t.dataset.chk!==undefined){const st=STD();st.chk[t.dataset.chk]=t.checked;save();return;}
+  if(t.dataset&&t.dataset.vk!==undefined){if(t.checked)S.vk[t.dataset.vk]=1;else delete S.vk[t.dataset.vk];save();const c=t.closest('.vcard');if(c)c.classList.toggle('known',t.checked);const n=$('#vk-n');if(n)n.textContent=Object.keys(S.vk).length;return;}
   if(t.id==='cover'){COVER=t.checked;const l=$('#list');if(l)l.classList.toggle('cover',COVER);}
   else if(t.id==='fstatus'){S.f.status=t.value;refreshList();}
   else if(t.id==='fsort'){S.f.sort=t.value;refreshList();}
