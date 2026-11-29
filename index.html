@@ -265,7 +265,7 @@ footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);f
 </style>
 </head>
 <body>
-<div class="ticker" aria-label="最新消息"><div class="track">11/28 新增「今日聽力」（平日 BBC 6 Minute English、假日 TED）與單字簿「我的複習單字」間隔複習｜11/28 新增「每日一文」：每天 09:00 一篇英文短文，中文翻譯與單字點開才顯示｜11/28 新增「單字簿」分頁：每日 5 字（字根拆解、雅思語塊、商業與日常例句）與完整單字簿連結｜11/28 新增「讀書方法」互動區：番茄鐘滾動背誦、舒爾特方格、4-4-3 呼吸、睡前音頻與啟動清單｜11/28 新增口說 Part 1 題庫 10 題：中文題意、三步驟答法、實用句型、原創示範回答，可遮住答案練習並計時｜11/27 上線：聽說讀寫共 44 條痛點，分 Band 5、6、7、8+ 四個關卡，另有痛點診斷與分數換算｜內容為備考整理，非官方資料，請同時對照 IELTS 官方說明</div></div>
+<div class="ticker" aria-label="最新消息"><div class="track">11/29 新增「慣用語」分頁：每天 15 個 Band 7.0 慣用語與雅思例句｜11/29 每日一文：When Thinking Becomes a Trap｜11/28 新增「今日聽力」（平日 BBC 6 Minute English、假日 TED）與單字簿「我的複習單字」間隔複習｜11/28 新增「每日一文」：每天 09:00 一篇英文短文，中文翻譯與單字點開才顯示｜11/28 新增「單字簿」分頁：每日 5 字（字根拆解、雅思語塊、商業與日常例句）與完整單字簿連結｜11/28 新增「讀書方法」互動區：番茄鐘滾動背誦、舒爾特方格、4-4-3 呼吸、睡前音頻與啟動清單｜11/28 新增口說 Part 1 題庫 10 題：中文題意、三步驟答法、實用句型、原創示範回答，可遮住答案練習並計時｜11/27 上線：聽說讀寫共 44 條痛點，分 Band 5、6、7、8+ 四個關卡，另有痛點診斷與分數換算｜內容為備考整理，非官方資料，請同時對照 IELTS 官方說明</div></div>
 <div class="bar">
   <div class="wrap">
     <div class="brand">
@@ -282,7 +282,7 @@ footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);f
       <a href="#bank" data-v="bank" style="--c:var(--S)"><i></i>口說題庫</a>
       <a href="#vocab" data-v="vocab" style="--c:var(--W)"><i></i>單字簿</a>
       <a href="#daily" data-v="daily" style="--c:var(--R)"><i></i>每日一文</a>
-      <a href="#collect" data-v="collect" style="--c:var(--W)"><i></i>收藏文章</a>
+      <a href="#idioms" data-v="idioms" style="--c:var(--S)"><i></i>慣用語</a>
       <a href="#study" data-v="study" style="--c:var(--ok)"><i></i>讀書方法</a>
       <a href="#diagnose" data-v="diagnose"><i></i>痛點診斷</a>
       <a href="#bands" data-v="bands"><i></i>Band 工具</a>
@@ -759,6 +759,21 @@ const CONV=[[9,'39–40','39–40'],[8.5,'37–38','37–38'],[8,'35–36','35�
 
 /* 每日一文：新文章加在 const DAILY=[ 的後面（最新的排最前面），條目之間用逗號分隔 */
 /*DAILY-START*/const DAILY=[
+{date:"2026-11-29",topic:"Overthinking & Reflection",title:"When Thinking Becomes a Trap",
+ en:["Everyone overthinks from time to time. You replay a conversation in the shower, or you rehearse an email ten times before sending it. A little reflection is healthy, because it helps us learn from our mistakes and prepare for what lies ahead. But when our thoughts loop without producing any new insight, thinking stops being useful and starts to drain us.",
+ "Psychologists distinguish between reflection and rumination. Reflection asks, \"What can I learn from this?\" and usually leads to a plan. Rumination asks, \"Why does this always happen to me?\" and leads nowhere. The difference is subtle, yet it explains why two people can spend the same hour thinking about a problem and feel completely different afterwards.",
+ "So how can we break the cycle? One practical method is to set a time limit. Give yourself ten minutes to write down everything that worries you, then decide on one small action. Another approach is to move from abstract questions to concrete ones. Rather than asking \"What if I fail?\", ask \"What is the next step I can take today?\" Movement, even a short walk, also helps by interrupting the loop.",
+ "It is also worth remembering that thoughts are not facts. A worry may feel urgent, but that does not make it accurate. By treating our thoughts as passing events rather than orders, we gain some distance from them. Overthinking rarely disappears completely, but with practice it can become a quieter voice in the background, one we are able to listen to without obeying."],
+ zh:["每個人偶爾都會想太多。你可能在淋浴時重播一段對話，或是在寄出一封信之前演練十次。適度的反思是健康的，因為它幫助我們從錯誤中學習，並為前方的事做準備。但當我們的思緒不斷繞圈、卻沒有產生任何新的洞見時，思考就不再有用，反而開始消耗我們。",
+ "心理學家區分「反思」與「反芻式思考」。反思會問：「我能從這件事學到什麼？」通常會帶來一個計畫。反芻則會問：「為什麼這種事總是發生在我身上？」卻哪裡也去不了。這個差別很細微，卻解釋了為什麼兩個人花同樣一小時思考同一個問題，事後的感受會完全不同。",
+ "那麼要如何打破這個循環？一個實用的方法是設定時間限制：給自己十分鐘，把所有擔心的事寫下來，然後決定一個小行動。另一個方法是從抽象的問題轉向具體的問題。與其問「如果我失敗了怎麼辦？」，不如問「今天我能採取的下一步是什麼？」活動身體，即使只是短短散步，也能打斷思緒的循環。",
+ "同時也值得記住：想法不等於事實。一個擔憂可能讓人覺得很急迫，但這不代表它是正確的。當我們把想法視為經過的事件，而不是命令，就能和它們拉開一點距離。想太多很少會完全消失，但透過練習，它可以變成背景裡一個比較安靜的聲音，我們可以聽它說話，卻不必服從它。"],
+ vocab:[["rumination","rumin-（反芻）+ -ation（名詞）","反芻式思考；反覆思索","Late-night rumination about work made it hard for him to sleep."],
+ ["subtle","sub-（下）+ tela（織物）→ 織得細密","細微的；不明顯的","There is a subtle difference between being confident and being proud."],
+ ["concrete","con-（一起）+ crescere（生長）→ 長在一起而成形","具體的","Give me a concrete example so I can picture it."],
+ ["interrupt","inter-（之間）+ rupt（斷裂）","打斷；中斷","A short walk can interrupt a stressful train of thought."],
+ ["obey","ob-（向）+ audire（聽）→ 聽從","服從；遵從","You do not have to obey every worry that crosses your mind."]],
+ chunks:[["stop being useful and start to…","不再有用，反而開始…","Worrying stops being useful and starts to exhaust you."],["Rather than + V-ing, …","與其…，不如…","Rather than replaying the argument, she wrote down what she wanted to say."],["It is worth remembering that…","值得記住的是…","It is worth remembering that progress is rarely a straight line."]]},
 {date:"2026-11-28",topic:"Habits & Identity",title:"Why Starting Over Feels So Hard",
  en:["Most of us have, at some point, wanted to start over. A new year, a new job or a new habit seems to promise a clean slate. Yet when Monday arrives, we often slip back into the same routines without noticing. Psychologists call this living on autopilot: a state in which our actions are driven by habit rather than by conscious choice.",
  "Autopilot is not a flaw; it is a useful feature of the brain. Habits save mental energy, which is why we can brush our teeth or drive to work while thinking about something else. The problem begins when the same shortcuts also decide how we spend our evenings, whom we reply to, and how often we pick up our phones.",
@@ -775,42 +790,26 @@ const CONV=[[9,'39–40','39–40'],[8.5,'37–38','37–38'],[8,'35–36','35�
  ["consistent","con-（一起）+ sist-（站立）+ -ent（形容詞）","一致的；始終如一的","She is consistent about going to bed at eleven."]],
  chunks:[["on autopilot","不假思索地、機械式地","Many people check their phones on autopilot."],["less about A and more about B","與其說是 A，不如說是 B","Learning is less about talent and more about practice."],["tend to + V","往往會…","People tend to repeat what feels familiar."]]}
 ];/*DAILY-END*/
-
-/* 收藏文章：新收藏加在 const COLLECT=[ 的後面（最新的排最前面），只放文字 */
-/*COLLECT-START*/const COLLECT=[
-{date:"2026-11-29",source:"Thought Tide",topic:"Mindset",title:"The Empty Cup Theory",
- en:["Have you heard of the Empty Cup Theory?",
- "Imagine holding a cup filled to the very top. Someone comes along and offers you something new, but there is no room left to receive it. Life can be like that.",
- "We want a better life, but we refuse to change our habits. We want healthier relationships, but we keep repeating the same patterns. We want new opportunities, but we are afraid to leave what feels familiar.",
- "Here are 10 life lessons we can learn from the Empty Cup Theory:",
- "1. Empty your mind of the belief that you already know everything. The moment you stop learning is the moment you limit your own growth.",
- "2. Let go of old beliefs that no longer serve you. Just because you believed something for years doesn't mean it must remain true forever.",
- "3. Be willing to become a beginner again. You don't have to be an expert at everything. Give yourself permission to learn from the ground up.",
- "4. Stop allowing past disappointments to define future opportunities. One bad experience doesn't mean every new experience will end the same way.",
- "5. Listen before you judge. Sometimes, the perspective that challenges your thinking is exactly the perspective you need to hear.",
- "6. Make room for new people and experiences. Don't let your attachment to the past prevent you from discovering what the present has to offer.",
- "7. Release the need to control every outcome. You cannot welcome new possibilities while insisting that everything must happen according to your expectations.",
- "8. Don't let your achievements make you arrogant. There will always be something more to learn, someone to listen to, and another way to improve.",
- "9. Remain curious about life. Keep asking questions, exploring ideas, developing skills, and discovering things you never knew existed.",
- "10. Make room for new knowledge. Make room for different perspectives. Make room for experiences that challenge the person you thought you were.",
- "An empty cup is not a sign of having nothing. Sometimes, it is a sign that you're finally ready to receive something new."],
- zh:["你聽過「空杯理論」嗎？",
- "想像你拿著一杯滿到杯口的水。有人走過來，想給你一點新的東西，可是你已經沒有空間可以接。人生有時就是這樣。",
- "我們想要更好的生活，卻不肯改變習慣；想要更健康的關係，卻一再重複同樣的模式；想要新的機會，卻害怕離開熟悉的一切。",
- "空杯理論教我們的 10 個人生功課：",
- "1. 清空「我什麼都知道」的想法。當你不再學習的那一刻，就是限制自己成長的那一刻。",
- "2. 放下不再適合你的舊信念。就算你相信某件事很多年，也不代表它必須永遠成立。",
- "3. 願意再當一次初學者。你不必樣樣精通，允許自己從頭開始學。",
- "4. 別讓過去的失望定義未來的機會。一次不好的經驗，不代表之後每次都會是同樣的結局。",
- "5. 先聽，再評斷。有時候，挑戰你想法的那個觀點，正是你需要聽到的。",
- "6. 為新的人與新的經驗騰出空間。別讓對過去的執著，阻止你發現當下能給你的東西。",
- "7. 放下掌控每個結果的需要。當你堅持一切都要照你的預期發生，就無法迎接新的可能。",
- "8. 別讓成就讓你變得傲慢。永遠還有更多可以學、更多人值得傾聽、更多可以進步的地方。",
- "9. 對生活保持好奇。持續提問、探索想法、培養技能，去發現你從不知道存在的事物。",
- "10. 為新知識騰出空間，為不同觀點騰出空間，也為那些挑戰「你以為的自己」的經驗騰出空間。",
- "空杯並不代表一無所有。有時候，它代表你終於準備好接收新的東西了。"]}
-];/*COLLECT-END*/
-
+/* 慣用語：每天新增一組，加在 const IDIOMS=[ 後面（最新的排最前面）。條目格式：[慣用語,中文,雅思例句,例句中文] */
+/*IDIOMS-START*/const IDIOMS=[
+{date:"2026-11-29",items:[
+["a blessing in disguise","因禍得福","Losing that job turned out to be a blessing in disguise, because it pushed me to start my own business.","失去那份工作其實是因禍得福，因為它促使我創業。"],
+["hit the nail on the head","一針見血","She hit the nail on the head when she said that stress often comes from unclear priorities.","她說壓力常來自優先順序不清楚，可說一針見血。"],
+["get out of hand","失控","If governments ignore rising rents, the housing crisis could easily get out of hand.","如果政府忽視租金上漲，住房危機很可能會失控。"],
+["on the fence","猶豫不決","I'm still on the fence about studying abroad, as the costs are considerable.","我對出國念書還在猶豫，因為費用相當可觀。"],
+["in the long run","長遠來看","Investing in public transport is more cost-effective in the long run.","長遠來看，投資大眾運輸更具成本效益。"],
+["come to terms with","接受（難以改變的事）","It took him months to come to terms with the fact that the project had failed.","他花了好幾個月才接受計畫失敗的事實。"],
+["a double-edged sword","雙面刃","Social media is a double-edged sword: it connects people, but it can also damage their well-being.","社群媒體是雙面刃：它連結人們，也可能損害身心健康。"],
+["the tip of the iceberg","冰山一角","These complaints are only the tip of the iceberg.","這些抱怨只是冰山一角。"],
+["weigh up the pros and cons","權衡利弊","Before moving abroad, it is wise to weigh up the pros and cons carefully.","搬到國外前，仔細權衡利弊是明智的。"],
+["take it for granted","視為理所當然","Many young people take it for granted that fast internet will always be available.","許多年輕人把高速網路隨時可用視為理所當然。"],
+["bite the bullet","硬著頭皮面對","I decided to bite the bullet and give my first presentation in English.","我決定硬著頭皮用英文做第一次報告。"],
+["cut corners","偷工減料；走捷徑","Companies that cut corners on safety often pay a heavy price later.","在安全上偷工減料的公司，事後往往付出沉重代價。"],
+["once in a blue moon","千載難逢；極少","I only eat fast food once in a blue moon.","我只是偶爾才吃速食。"],
+["keep an eye on","留意；照看","Parents should keep an eye on how much time their children spend online.","家長應留意孩子上網的時間。"],
+["on the same page","看法一致","Before the meeting, we made sure everyone was on the same page.","會議前，我們確保大家看法一致。"]
+]}
+];/*IDIOMS-END*/
 const BYID={};DATA.forEach(e=>BYID[e.id]=e);
 const KEY='ielts-pain-db-v1';
 const S={vk:{},status:{},note:{},sel:{},cfg:{tgt:7.0,min:6.5,l:30,r:30,w:6.5,s:6.5,v7:1},f:{stage:0,skill:'',status:'',sort:'pri'},q:''};
@@ -896,6 +895,7 @@ function viewHome(){
   app.innerHTML=`<section class="hero"><h2>先找到你的痛點，再看考官怎麼扣分、怎麼補</h2><p class="lead">${DATA.length} 條痛點，涵蓋聽力、閱讀、寫作、口說，依 Band 5 到 8+ 分成四個關卡。每條都有成因、症狀、解法步驟、範例與當日練習。</p>
   <ol class="how"><li>選一個科目，或到「痛點診斷」勾選你符合的狀況</li><li>依 Step 練習，每條配有今日練習的分鐘數</li><li>在「我的紀錄」標示進度並寫下錯題心得</li></ol></section>
   <a class="newbar" href="#vocab" style="border-left-color:var(--W)"><b>11/28 新增</b>單字簿：每日 5 字（字根、雅思語塊、商業與日常例句），並連到完整單字簿與心智圖</a>
+  <a class="newbar" href="#idioms"><b>每天新增</b>慣用語：每天 15 個 Band 7.0 慣用語，附雅思例句與中文，可加入複習</a>
   <a class="newbar" href="#daily" style="border-left-color:var(--R)"><b>每天 09:00</b>每日一文：一篇英文短文，中文翻譯與單字點開才看得到</a>
   <a class="newbar" href="#bank"><b>11/28 新增</b>口說 Part 1 題庫 10 題：三步驟答法、實用句型、原創示範回答與計時練習</a>
   <a class="newbar" href="#study" style="border-left-color:var(--ok)"><b>11/28 新增</b>讀書方法互動區：番茄鐘滾動背誦、舒爾特方格、4-4-3 呼吸、睡前音頻</a>
@@ -1196,15 +1196,15 @@ function viewDaily(){
   const items=DAILY.map((d,di)=>`<article class="card dly" style="--sk:var(--R)"><div class="body" style="border-top:0;padding-top:14px"><div class="meta"><span class="id">${esc(d.date)}</span><span class="tag sk">Daily Read</span><span class="tag st">${esc(d.topic)}</span></div><h3 style="font-size:20px">${esc(d.title)}</h3>${d.en.map(p=>`<p class="art">${esc(p)}</p>`).join('')}<details><summary>點開看中文翻譯</summary>${d.zh.map(p=>`<p>${esc(p)}</p>`).join('')}</details><details><summary>點開看重點單字與 chunk</summary><ul>${d.vocab.map((v,vi)=>`<li><b>${esc(v[0])}</b>　${esc(v[2])}<br><span class="note">字根：${esc(v[1])}</span><br><span class="note">例句：${esc(v[3])}</span><br><button type="button" class="btn2" data-act="my-addd" data-d="${di}" data-i="${vi}">加入複習</button></li>`).join('')}</ul><p class="note">IELTS chunk</p><ul>${d.chunks.map((c,ci)=>`<li><b>${esc(c[0])}</b>　${esc(c[1])}<br><span class="note">${esc(c[2])}</span><br><button type="button" class="btn2" data-act="my-addc" data-d="${di}" data-i="${ci}">加入複習</button></li>`).join('')}</ul></details></div></article>`).join('');
   app.innerHTML=`<section class="skhead" style="--sk:var(--R)"><h2>每日一文<span>Daily Read</span></h2><p class="lead">每天 09:00 新增一篇英文短文（約 250 字，B2–C1 程度）。先自己讀，再點開對照中文翻譯與單字。</p></section><div class="list">${items}</div>`;
 }
-function viewCollect(){
-  const items=COLLECT.map(d=>`<article class="card dly" style="--sk:var(--W)"><div class="body" style="border-top:0;padding-top:14px"><div class="meta"><span class="id">${esc(d.date)}</span><span class="tag sk">Saved</span><span class="tag st">${esc(d.topic)}</span></div><h3 style="font-size:20px">${esc(d.title)}</h3><p class="note">原文作者：${esc(d.source)}。這裡只收藏文字，供英文閱讀練習用。</p>${d.en.map(p=>`<p class="art">${esc(p)}</p>`).join('')}<details><summary>點開看中文翻譯</summary>${d.zh.map(p=>`<p>${esc(p)}</p>`).join('')}</details></div></article>`).join('');
-  app.innerHTML=`<section class="skhead" style="--sk:var(--W)"><h2>收藏文章<span>Saved Reads</span></h2><p class="lead">看到值得讀的英文文章就收在這裡，只留文字。先自己讀，再點開對照中文翻譯。</p></section><div class="list">${items}</div>`;
+function viewIdioms(){
+  const g=IDIOMS.map((d,di)=>`<div class="vday"><b>${esc(d.date)}</b><span>${d.items.length} 個 Band 7.0 慣用語</span></div>`+d.items.map((x,i)=>`<article class="vcard" style="border-left-color:var(--S)"><div class="vh"><span class="vw">${esc(x[0])}</span><span class="vz">${esc(x[1])}</span></div><div class="vrow"><b>例句</b><span>${esc(x[2])}<em>${esc(x[3])}</em></span></div><button type="button" class="btn2" style="margin-top:10px" data-act="my-addi" data-d="${di}" data-i="${i}">加入複習</button></article>`).join('')).join('');
+  app.innerHTML=`<section class="skhead" style="--sk:var(--S)"><h2>慣用語<span>Idioms</span></h2><p class="lead">每天 15 個 Band 7.0 常用慣用語，附口說與寫作都能用的雅思例句。慣用語要自然、適量地用，不要硬塞。</p></section>${g}`;
 }
 /* routing */
 function route(){
   stopTimers();
   let h=(location.hash||'#home').slice(1);
-  const okv=['home','listening','reading','writing','speaking','bank','vocab','daily','collect','study','diagnose','bands','all'];
+  const okv=['home','listening','reading','writing','speaking','bank','vocab','daily','idioms','study','diagnose','bands','all'];
   if(okv.indexOf(h)<0)h='home';
   VIEW=h;
   document.querySelectorAll('#nav a').forEach(a=>{if(a.dataset.v===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
@@ -1213,7 +1213,7 @@ function route(){
   else if(h==='bank')viewBank();
   else if(h==='vocab')viewVocab();
   else if(h==='daily')viewDaily();
-  else if(h==='collect')viewCollect();
+  else if(h==='idioms')viewIdioms();
   else if(h==='study')viewStudy();
   else if(h==='diagnose')viewDiag();
   else if(h==='bands')viewBands();
@@ -1230,7 +1230,7 @@ function refreshList(){
 /* events */
 $('#q').addEventListener('input',e=>{
   S.q=e.target.value;
-  if(!KEY2SK[VIEW]&&VIEW!=='all'&&VIEW!=='bank'&&VIEW!=='study'&&VIEW!=='vocab'&&VIEW!=='daily'&&VIEW!=='collect'){location.hash='#all';}
+  if(!KEY2SK[VIEW]&&VIEW!=='all'&&VIEW!=='bank'&&VIEW!=='study'&&VIEW!=='vocab'&&VIEW!=='daily'&&VIEW!=='idioms'){location.hash='#all';}
   else refreshList();
 });
 document.addEventListener('toggle',e=>{
@@ -1245,6 +1245,7 @@ app.addEventListener('click',e=>{
   if(b.dataset.sg){sgClick(b);return;}
   const ac=b.dataset.act;
   if(ac==='my-addv'){const x=VOC[Number(b.dataset.g)].w[Number(b.dataset.i)];myAdd(x.ch&&x.ch.length<40?x.w+'（'+x.ch+'）':x.w,x.zh,x.life||'',x.root);b.disabled=true;b.textContent='已加入複習';const p=$('#mybox');if(p)p.outerHTML=myPanel();return;}
+  if(ac==='my-addi'){const x=IDIOMS[Number(b.dataset.d)].items[Number(b.dataset.i)];myAdd(x[0],x[1],x[2],'');b.disabled=true;b.textContent='已加入複習';return;}
   if(ac==='my-addd'){const v=DAILY[Number(b.dataset.d)].vocab[Number(b.dataset.i)];myAdd(v[0],v[2],v[3],v[1]);b.disabled=true;b.textContent='已加入複習';return;}
   if(ac==='my-addc'){const c=DAILY[Number(b.dataset.d)].chunks[Number(b.dataset.i)];myAdd(c[0],c[1],c[2]||'','');b.disabled=true;b.textContent='已加入複習';return;}
   if(ac==='my-new'){const w=$('#my-w').value.trim();if(!w)return;myAdd(w,$('#my-zh').value.trim(),$('#my-ex').value.trim(),$('#my-root').value.trim());$('#mybox').outerHTML=myPanel();return;}
