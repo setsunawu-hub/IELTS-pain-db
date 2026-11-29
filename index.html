@@ -257,6 +257,10 @@ footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);f
   .ex div{grid-template-columns:1fr;gap:2px}
 }
 .dly .art{font-size:17px;line-height:1.85;margin:0 0 12px}
+.dly .sn{cursor:pointer;border-bottom:1px dotted #999}
+.dly .sn.on{background:rgba(127,127,127,.15)}
+.dly .sz{display:none;font-size:14px;line-height:1.6;color:#888;margin:2px 0 8px}
+.dly .sn.on+.sz{display:block}
 .dly details{border-top:1px dashed var(--rule);margin-top:10px}
 .dly details summary{padding:10px 0}
 .dly details p{margin:0 0 10px}
@@ -1193,8 +1197,8 @@ function calc(){
 }
 
 function viewDaily(){
-  const items=DAILY.map((d,di)=>`<article class="card dly" style="--sk:var(--R)"><div class="body" style="border-top:0;padding-top:14px"><div class="meta"><span class="id">${esc(d.date)}</span><span class="tag sk">Daily Read</span><span class="tag st">${esc(d.topic)}</span></div><h3 style="font-size:20px">${esc(d.title)}</h3>${d.en.map(p=>`<p class="art">${esc(p)}</p>`).join('')}<details><summary>點開看中文翻譯</summary>${d.zh.map(p=>`<p>${esc(p)}</p>`).join('')}</details><details><summary>點開看重點單字與 chunk</summary><ul>${d.vocab.map((v,vi)=>`<li><b>${esc(v[0])}</b>　${esc(v[2])}<br><span class="note">字根：${esc(v[1])}</span><br><span class="note">例句：${esc(v[3])}</span><br><button type="button" class="btn2" data-act="my-addd" data-d="${di}" data-i="${vi}">加入複習</button></li>`).join('')}</ul><p class="note">IELTS chunk</p><ul>${d.chunks.map((c,ci)=>`<li><b>${esc(c[0])}</b>　${esc(c[1])}<br><span class="note">${esc(c[2])}</span><br><button type="button" class="btn2" data-act="my-addc" data-d="${di}" data-i="${ci}">加入複習</button></li>`).join('')}</ul></details></div></article>`).join('');
-  app.innerHTML=`<section class="skhead" style="--sk:var(--R)"><h2>每日一文<span>Daily Read</span></h2><p class="lead">每天 09:00 新增一篇英文短文（約 250 字，B2–C1 程度）。先自己讀，再點開對照中文翻譯與單字。</p></section><div class="list">${items}</div>`;
+  const items=DAILY.map((d,di)=>`<article class="card dly" style="--sk:var(--R)"><div class="body" style="border-top:0;padding-top:14px"><div class="meta"><span class="id">${esc(d.date)}</span><span class="tag sk">Daily Read</span><span class="tag st">${esc(d.topic)}</span></div><h3 style="font-size:20px">${esc(d.title)}</h3>${d.sent?d.sent.map(p=>`<p class="art">${p.map(x=>`<span class="sn">${esc(x[0])}</span><span class="sz">${esc(x[1])}</span> `).join('')}</p>`).join(''):d.en.map(p=>`<p class="art">${esc(p)}</p>`).join('')}<details><summary>點開看中文翻譯</summary>${d.zh.map(p=>`<p>${esc(p)}</p>`).join('')}</details><details><summary>點開看重點單字與 chunk</summary><ul>${d.vocab.map((v,vi)=>`<li><b>${esc(v[0])}</b>　${esc(v[2])}<br><span class="note">字根：${esc(v[1])}</span><br><span class="note">例句：${esc(v[3])}</span><br><button type="button" class="btn2" data-act="my-addd" data-d="${di}" data-i="${vi}">加入複習</button></li>`).join('')}</ul><p class="note">IELTS chunk</p><ul>${d.chunks.map((c,ci)=>`<li><b>${esc(c[0])}</b>　${esc(c[1])}<br><span class="note">${esc(c[2])}</span><br><button type="button" class="btn2" data-act="my-addc" data-d="${di}" data-i="${ci}">加入複習</button></li>`).join('')}</ul></details></div></article>`).join('');
+  app.innerHTML=`<section class="skhead" style="--sk:var(--R)"><h2>每日一文<span>Daily Read</span></h2><p class="lead">每天 09:00 新增一篇英文短文（約 250 字，B2–C1 程度）。先自己讀；點英文句子可看該句中文，點開下方可看全文翻譯與單字。</p></section><div class="list">${items}</div>`;
 }
 function viewIdioms(){
   const g=IDIOMS.map((d,di)=>`<div class="vday"><b>${esc(d.date)}</b><span>${d.items.length} 個 Band 7.0 慣用語</span></div>`+d.items.map((x,i)=>`<article class="vcard" style="border-left-color:var(--S)"><div class="vh"><span class="vw">${esc(x[0])}</span><span class="vz">${esc(x[1])}</span></div><div class="vrow"><b>例句</b><span>${esc(x[2])}<em>${esc(x[3])}</em></span></div><button type="button" class="btn2" style="margin-top:10px" data-act="my-addi" data-d="${di}" data-i="${i}">加入複習</button></article>`).join('')).join('');
@@ -1240,6 +1244,7 @@ document.addEventListener('toggle',e=>{
 },true);
 app.addEventListener('click',e=>{
   const mt=e.target.closest('.model .txt');if(mt){mt.classList.toggle('show');return;}
+  const sn=e.target.closest('.dly .sn');if(sn){sn.classList.toggle('on');return;}
   const rv=e.target.closest('[data-reveal]');if(rv){rv.classList.toggle('hid');return;}
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.sg){sgClick(b);return;}
