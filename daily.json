@@ -1,5 +1,137 @@
 [
  {
+  "date": "2026-12-03",
+  "topic": "Perfectionism & Taking Action",
+  "title": "Good Enough Beats Perfect",
+  "en": [
+   "Many of us have put off a project because we wanted to do it perfectly. We rewrite the first sentence ten times, or we delay a difficult conversation until the moment feels right. In the end, the waiting costs us more than a few small mistakes ever would.",
+   "Perfectionism often looks like a high standard, but it is usually driven by fear. Psychologists point out that perfectionists tend to link their worth to their results, so every error feels like a personal verdict. As a result, they avoid risks, and avoiding risks means avoiding growth.",
+   "A more helpful approach is to aim for what some writers call good enough. This does not mean lowering your standards or doing careless work. It means deciding in advance what a satisfactory result looks like, and then stopping when you reach it. A simple rule, such as finishing a draft within one hour, can turn an overwhelming task into a manageable one.",
+   "It also helps to treat your first attempt as an experiment rather than a final exam. Each version teaches you something that thinking alone cannot. Over time, you will probably notice that people care far less about small flaws than you do. So the next time you catch yourself polishing something endlessly, try sending it, and see what happens."
+  ],
+  "zh": [
+   "我們許多人都曾因為想做到完美而一再拖延某項計畫。我們把第一句話改寫十遍，或是把一場困難的對話拖到時機「感覺對了」才進行。到頭來，等待所付出的代價，遠比幾個小錯誤還要高。",
+   "完美主義看起來像是高標準，但背後通常是由恐懼驅動的。心理學家指出，完美主義者傾向把自己的價值與成果綁在一起，所以每個錯誤都像是對自己的一項判決。結果他們避開風險，而避開風險就等於避開成長。",
+   "比較有幫助的做法，是追求一些作家所說的「夠好就好」。這並不代表降低標準，或是敷衍了事。它的意思是事先決定什麼樣的結果算令人滿意，然後在達到時就停手。像是「一小時內完成初稿」這樣簡單的規則，就能把令人招架不住的任務變成可以處理的事。",
+   "把第一次嘗試當成一場實驗，而不是期末考，也同樣有幫助。每一個版本都會教你一些光靠思考學不到的東西。時間一久，你大概會發現，別人對小瑕疵的在意程度遠低於你自己。所以下次當你發現自己無止境地修飾某樣東西時，試著直接送出去，看看會發生什麼事。"
+  ],
+  "sent": [
+   [
+    [
+     "Many of us have put off a project because we wanted to do it perfectly.",
+     "我們許多人都曾因為想做到完美而一再拖延某項計畫。"
+    ],
+    [
+     "We rewrite the first sentence ten times, or we delay a difficult conversation until the moment feels right.",
+     "我們把第一句話改寫十遍，或是把一場困難的對話拖到時機「感覺對了」才進行。"
+    ],
+    [
+     "In the end, the waiting costs us more than a few small mistakes ever would.",
+     "到頭來，等待所付出的代價，遠比幾個小錯誤還要高。"
+    ]
+   ],
+   [
+    [
+     "Perfectionism often looks like a high standard, but it is usually driven by fear.",
+     "完美主義看起來像是高標準，但背後通常是由恐懼驅動的。"
+    ],
+    [
+     "Psychologists point out that perfectionists tend to link their worth to their results, so every error feels like a personal verdict.",
+     "心理學家指出，完美主義者傾向把自己的價值與成果綁在一起，所以每個錯誤都像是對自己的一項判決。"
+    ],
+    [
+     "As a result, they avoid risks, and avoiding risks means avoiding growth.",
+     "結果他們避開風險，而避開風險就等於避開成長。"
+    ]
+   ],
+   [
+    [
+     "A more helpful approach is to aim for what some writers call good enough.",
+     "比較有幫助的做法，是追求一些作家所說的「夠好就好」。"
+    ],
+    [
+     "This does not mean lowering your standards or doing careless work.",
+     "這並不代表降低標準，或是敷衍了事。"
+    ],
+    [
+     "It means deciding in advance what a satisfactory result looks like, and then stopping when you reach it.",
+     "它的意思是事先決定什麼樣的結果算令人滿意，然後在達到時就停手。"
+    ],
+    [
+     "A simple rule, such as finishing a draft within one hour, can turn an overwhelming task into a manageable one.",
+     "像是「一小時內完成初稿」這樣簡單的規則，就能把令人招架不住的任務變成可以處理的事。"
+    ]
+   ],
+   [
+    [
+     "It also helps to treat your first attempt as an experiment rather than a final exam.",
+     "把第一次嘗試當成一場實驗，而不是期末考，也同樣有幫助。"
+    ],
+    [
+     "Each version teaches you something that thinking alone cannot.",
+     "每一個版本都會教你一些光靠思考學不到的東西。"
+    ],
+    [
+     "Over time, you will probably notice that people care far less about small flaws than you do.",
+     "時間一久，你大概會發現，別人對小瑕疵的在意程度遠低於你自己。"
+    ],
+    [
+     "So the next time you catch yourself polishing something endlessly, try sending it, and see what happens.",
+     "所以下次當你發現自己無止境地修飾某樣東西時，試著直接送出去，看看會發生什麼事。"
+    ]
+   ]
+  ],
+  "vocab": [
+   [
+    "perfectionism",
+    "perfect（完美）＋ -ism（主義、傾向）→ 追求完美的傾向",
+    "完美主義",
+    "His perfectionism makes it hard for him to finish anything on time."
+   ],
+   [
+    "overwhelming",
+    "over-（過度）＋ whelm（淹沒）＋ -ing（形容詞）→ 被淹沒般的 → 壓倒性的、令人招架不住的",
+    "令人不堪負荷的",
+    "The amount of homework felt overwhelming at first."
+   ],
+   [
+    "satisfactory",
+    "satis-（足夠）＋ fact（做）＋ -ory（形容詞）→ 做到足夠 → 令人滿意的",
+    "令人滿意的；合格的",
+    "The repair was satisfactory, so we paid the bill."
+   ],
+   [
+    "flaw",
+    "源自古北歐語 flaga（裂片）→ 裂痕 → 缺陷",
+    "瑕疵；缺點",
+    "There is a small flaw in the design, but it works well."
+   ],
+   [
+    "manageable",
+    "manage（應付）＋ -able（可…的）→ 可以應付的",
+    "可應付的；可控制的",
+    "Breaking the job into steps made it manageable."
+   ]
+  ],
+  "chunks": [
+   [
+    "put off a project",
+    "拖延一項計畫",
+    "I kept putting off the project until the deadline was close."
+   ],
+   [
+    "turn an overwhelming task into a manageable one",
+    "把令人不堪負荷的任務變得可處理",
+    "A clear to-do list can turn an overwhelming task into a manageable one."
+   ],
+   [
+    "treat it as an experiment",
+    "把它當成一場實驗",
+    "Try to treat it as an experiment rather than a test of your ability."
+   ]
+  ]
+ },
+ {
   "date": "2026-12-02",
   "topic": "Self-Compassion & Resilience",
   "title": "Self-Compassion After Mistakes",
