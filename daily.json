@@ -1,5 +1,140 @@
 [
  {
+  "date": "2026-12-04",
+  "topic": "Social Comparison & Self-Worth",
+  "title": "Running Your Own Race",
+  "en": [
+   "It is easy to open your phone and feel that everyone else is moving faster than you. One friend has a new job, another is travelling, and a stranger seems to have a perfect morning routine. Within minutes, a day that felt ordinary can start to feel like a failure. Nothing in your own life has changed, only the people you are measuring it against.",
+   "Comparing ourselves with others is a natural habit. Psychologists have long suggested that we use other people to judge our own abilities, especially when there is no clear standard. The problem is that online we usually compare our whole lives with carefully chosen moments from someone else's.",
+   "You do not have to stop noticing others, but you can change the question you ask. Instead of asking why you are behind, ask what exactly you admire. If a friend's fitness progress catches your eye, perhaps you want more energy, not their body or their schedule. Envy can then become useful information about your own values. Once you know what you want, you can choose one small step that fits your own circumstances.",
+   "It also helps to keep a simple record of your own progress. Write down one thing you can do now that was difficult a year ago. The list may look modest at first. Over time, however, it reminds you that growth is happening at your own pace, even when nobody else can see it."
+  ],
+  "zh": [
+   "打開手機，很容易就覺得別人都走得比你快。一個朋友換了新工作，另一個正在旅行，還有個陌生人似乎擁有完美的晨間作息。短短幾分鐘內，原本平凡的一天就可能開始讓人覺得很失敗。你自己的生活毫無改變，變的只是你拿來衡量它的對象。",
+   "拿自己和別人比較，是很自然的習慣。心理學家很早就提出，我們會藉由別人來評斷自己的能力，尤其在沒有明確標準的時候。問題在於，上網時我們常拿自己的整個生活，去比別人精心挑選過的片刻。",
+   "你不必停止留意別人，但可以改變自己問的問題。與其問自己為什麼落後，不如問自己到底欣賞的是什麼。如果朋友的健身進展吸引了你的目光，或許你想要的是更有活力，而不是他的身材或行程。這樣一來，羨慕就能變成關於你自身價值觀的有用線索。一旦知道自己想要什麼，就能選一個符合自身處境的小步驟。",
+   "記下自己的進步，做個簡單的紀錄，也很有幫助。寫下一件一年前很困難、現在卻做得到的事。這份清單起初可能看起來不起眼。然而時間久了，它會提醒你：即使沒有人看見，你也正按照自己的步調成長。"
+  ],
+  "sent": [
+   [
+    [
+     "It is easy to open your phone and feel that everyone else is moving faster than you.",
+     "打開手機，很容易就覺得別人都走得比你快。"
+    ],
+    [
+     "One friend has a new job, another is travelling, and a stranger seems to have a perfect morning routine.",
+     "一個朋友換了新工作，另一個正在旅行，還有個陌生人似乎擁有完美的晨間作息。"
+    ],
+    [
+     "Within minutes, a day that felt ordinary can start to feel like a failure.",
+     "短短幾分鐘內，原本平凡的一天就可能開始讓人覺得很失敗。"
+    ],
+    [
+     "Nothing in your own life has changed, only the people you are measuring it against.",
+     "你自己的生活毫無改變，變的只是你拿來衡量它的對象。"
+    ]
+   ],
+   [
+    [
+     "Comparing ourselves with others is a natural habit.",
+     "拿自己和別人比較，是很自然的習慣。"
+    ],
+    [
+     "Psychologists have long suggested that we use other people to judge our own abilities, especially when there is no clear standard.",
+     "心理學家很早就提出，我們會藉由別人來評斷自己的能力，尤其在沒有明確標準的時候。"
+    ],
+    [
+     "The problem is that online we usually compare our whole lives with carefully chosen moments from someone else's.",
+     "問題在於，上網時我們常拿自己的整個生活，去比別人精心挑選過的片刻。"
+    ]
+   ],
+   [
+    [
+     "You do not have to stop noticing others, but you can change the question you ask.",
+     "你不必停止留意別人，但可以改變自己問的問題。"
+    ],
+    [
+     "Instead of asking why you are behind, ask what exactly you admire.",
+     "與其問自己為什麼落後，不如問自己到底欣賞的是什麼。"
+    ],
+    [
+     "If a friend's fitness progress catches your eye, perhaps you want more energy, not their body or their schedule.",
+     "如果朋友的健身進展吸引了你的目光，或許你想要的是更有活力，而不是他的身材或行程。"
+    ],
+    [
+     "Envy can then become useful information about your own values.",
+     "這樣一來，羨慕就能變成關於你自身價值觀的有用線索。"
+    ],
+    [
+     "Once you know what you want, you can choose one small step that fits your own circumstances.",
+     "一旦知道自己想要什麼，就能選一個符合自身處境的小步驟。"
+    ]
+   ],
+   [
+    [
+     "It also helps to keep a simple record of your own progress.",
+     "記下自己的進步，做個簡單的紀錄，也很有幫助。"
+    ],
+    [
+     "Write down one thing you can do now that was difficult a year ago.",
+     "寫下一件一年前很困難、現在卻做得到的事。"
+    ],
+    [
+     "The list may look modest at first.",
+     "這份清單起初可能看起來不起眼。"
+    ],
+    [
+     "Over time, however, it reminds you that growth is happening at your own pace, even when nobody else can see it.",
+     "然而時間久了，它會提醒你：即使沒有人看見，你也正按照自己的步調成長。"
+    ]
+   ]
+  ],
+  "vocab": [
+   [
+    "comparison",
+    "com-（一起）＋ par（相等）＋ -ison（名詞）：放在一起看是否相等",
+    "比較",
+    "In comparison with last year, I feel calmer."
+   ],
+   [
+    "ordinary",
+    "ordin（順序）＋ -ary（形容詞）：照常規順序的",
+    "平凡的",
+    "It was an ordinary Tuesday until she called."
+   ],
+   [
+    "admire",
+    "ad-（朝向）＋ mir（驚奇）：帶著驚嘆看",
+    "欣賞；欽佩",
+    "I admire the way you stay patient."
+   ],
+   [
+    "envy",
+    "en-（在上）＋ vy（看，源自拉丁 videre）：盯著別人看",
+    "羨慕；嫉妒",
+    "I felt a bit of envy when I saw her holiday photos."
+   ],
+   [
+    "modest",
+    "mod（尺度）＋ -est：守在尺度內的",
+    "不起眼的；謙虛的",
+    "We made a modest start by walking ten minutes a day."
+   ]
+  ],
+  "chunks": [
+   [
+    "at your own pace",
+    "按照自己的步調",
+    "You can work through the online course at your own pace."
+   ],
+   [
+    "catch your eye",
+    "吸引你的目光",
+    "A headline may catch your eye before you check the facts."
+   ]
+  ]
+ },
+ {
   "date": "2026-12-03",
   "topic": "Perfectionism & Taking Action",
   "title": "Good Enough Beats Perfect",
