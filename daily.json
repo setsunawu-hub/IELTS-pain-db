@@ -1,5 +1,153 @@
 [
  {
+  "date": "2026-12-06",
+  "topic": "Rest & Self-Worth",
+  "title": "Resting Without Guilt",
+  "en": [
+   "Do you ever sit down to rest and immediately feel that you should be doing something else? The sofa is comfortable, but your mind is busy listing unfinished tasks. You scroll, glance at your messages and tidy one small corner. An hour later, you have neither worked nor truly rested.",
+   "This guilt often grows from a hidden belief that your value depends on how much you produce. If that is true, every quiet moment looks like falling behind. Yet attention, patience and good judgement are not unlimited. They need time to recover, just as tired muscles do. Rest is not a prize reserved for people who have finished everything, because almost nobody ever does.",
+   "One helpful step is to give your break a clear beginning and end. Tell yourself that for twenty minutes, nothing needs to be solved. Write down any urgent thought so that you do not have to hold it in your head. Then choose something that actually restores you, such as a slow walk, music or simply looking out of the window.",
+   "At first, doing less may feel strangely uncomfortable. You do not need to fight that feeling or obey it. Notice it, and stay where you are a little longer. With practice, you may discover that rest does not take you away from your life. It helps you return to it with more of yourself."
+  ],
+  "zh": [
+   "你是否曾經一坐下來休息，就立刻覺得自己應該去做別的事？沙發很舒服，但你的腦袋正忙著列出還沒完成的事。你滑滑手機、瞄一下訊息，又順手整理了一個小角落。一個小時後，你既沒有做到事，也沒有真正休息到。",
+   "這種罪惡感常來自一個隱藏的信念：你的價值取決於你產出多少。如果真是如此，每個安靜的片刻看起來都像是在落後。然而，專注力、耐心和判斷力並不是無限的。它們需要時間恢復，就像疲勞的肌肉一樣。休息不是只留給做完所有事情的人的獎品，因為幾乎沒有人能把事情全部做完。",
+   "一個有幫助的做法，是讓你的休息有明確的開始和結束。告訴自己，在這二十分鐘裡，沒有任何事需要解決。把任何緊急的念頭寫下來，這樣你就不必一直記在腦中。接著選一件真的能讓你恢復精神的事，例如慢慢散步、聽音樂，或單純看看窗外。",
+   "一開始，少做一點可能會讓你感到莫名地不自在。你不需要對抗這種感覺，也不必聽它的話。留意到它，然後在原地多待一會兒。多加練習後，你或許會發現，休息並不會讓你遠離自己的生活。它讓你能以更完整的自己回到生活中。"
+  ],
+  "sent": [
+   [
+    [
+     "Do you ever sit down to rest and immediately feel that you should be doing something else?",
+     "你是否曾經一坐下來休息，就立刻覺得自己應該去做別的事？"
+    ],
+    [
+     "The sofa is comfortable, but your mind is busy listing unfinished tasks.",
+     "沙發很舒服，但你的腦袋正忙著列出還沒完成的事。"
+    ],
+    [
+     "You scroll, glance at your messages and tidy one small corner.",
+     "你滑滑手機、瞄一下訊息，又順手整理了一個小角落。"
+    ],
+    [
+     "An hour later, you have neither worked nor truly rested.",
+     "一個小時後，你既沒有做到事，也沒有真正休息到。"
+    ]
+   ],
+   [
+    [
+     "This guilt often grows from a hidden belief that your value depends on how much you produce.",
+     "這種罪惡感常來自一個隱藏的信念：你的價值取決於你產出多少。"
+    ],
+    [
+     "If that is true, every quiet moment looks like falling behind.",
+     "如果真是如此，每個安靜的片刻看起來都像是在落後。"
+    ],
+    [
+     "Yet attention, patience and good judgement are not unlimited.",
+     "然而，專注力、耐心和判斷力並不是無限的。"
+    ],
+    [
+     "They need time to recover, just as tired muscles do.",
+     "它們需要時間恢復，就像疲勞的肌肉一樣。"
+    ],
+    [
+     "Rest is not a prize reserved for people who have finished everything, because almost nobody ever does.",
+     "休息不是只留給做完所有事情的人的獎品，因為幾乎沒有人能把事情全部做完。"
+    ]
+   ],
+   [
+    [
+     "One helpful step is to give your break a clear beginning and end.",
+     "一個有幫助的做法，是讓你的休息有明確的開始和結束。"
+    ],
+    [
+     "Tell yourself that for twenty minutes, nothing needs to be solved.",
+     "告訴自己，在這二十分鐘裡，沒有任何事需要解決。"
+    ],
+    [
+     "Write down any urgent thought so that you do not have to hold it in your head.",
+     "把任何緊急的念頭寫下來，這樣你就不必一直記在腦中。"
+    ],
+    [
+     "Then choose something that actually restores you, such as a slow walk, music or simply looking out of the window.",
+     "接著選一件真的能讓你恢復精神的事，例如慢慢散步、聽音樂，或單純看看窗外。"
+    ]
+   ],
+   [
+    [
+     "At first, doing less may feel strangely uncomfortable.",
+     "一開始，少做一點可能會讓你感到莫名地不自在。"
+    ],
+    [
+     "You do not need to fight that feeling or obey it.",
+     "你不需要對抗這種感覺，也不必聽它的話。"
+    ],
+    [
+     "Notice it, and stay where you are a little longer.",
+     "留意到它，然後在原地多待一會兒。"
+    ],
+    [
+     "With practice, you may discover that rest does not take you away from your life.",
+     "多加練習後，你或許會發現，休息並不會讓你遠離自己的生活。"
+    ],
+    [
+     "It helps you return to it with more of yourself.",
+     "它讓你能以更完整的自己回到生活中。"
+    ]
+   ]
+  ],
+  "vocab": [
+   [
+    "productive",
+    "pro-（向前）＋ duct（引導）＋ -ive → 能向前產出的",
+    "有生產力的",
+    "I had a productive morning after a good night's sleep."
+   ],
+   [
+    "recover",
+    "re-（再）＋ cover（拿取）→ 重新取回",
+    "恢復",
+    "It took me a few days to recover from the long trip."
+   ],
+   [
+    "restore",
+    "re-（再）＋ store（建立）→ 重新建立",
+    "使恢復",
+    "A short nap can restore my energy."
+   ],
+   [
+    "uncomfortable",
+    "un-（不）＋ com-（一起）＋ fort（力量）＋ -able",
+    "不自在的",
+    "The silence felt a bit uncomfortable at first."
+   ],
+   [
+    "unlimited",
+    "un-（不）＋ limit（界限）＋ -ed",
+    "無限的",
+    "We do not have unlimited time at weekends."
+   ]
+  ],
+  "chunks": [
+   [
+    "a hidden belief",
+    "隱藏的信念",
+    "A hidden belief can shape how we spend our free time."
+   ],
+   [
+    "fall behind",
+    "落後",
+    "I worry that I will fall behind if I miss one class."
+   ],
+   [
+    "a clear beginning and end",
+    "明確的開始與結束",
+    "Study sessions work better with a clear beginning and end."
+   ]
+  ]
+ },
+ {
   "date": "2026-12-05",
   "topic": "Self-Trust & Small Habits",
   "title": "Keeping Promises to Yourself",
