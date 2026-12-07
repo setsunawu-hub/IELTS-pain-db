@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shen's Band 學習法</title>
+<meta name="description" content="IELTS 學習法：脈絡先行、單字後置。先建立主題背景，再累積詞彙，最後用模考找弱點。">
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#14213d;--muted:#56627a;--rule:#d8deea;--soft:#e8ecf5;--a:#2f5fd0;--b:#0f766e;--c:#9a5b0b;--d:#7e3ab0;--pen:#c0261d;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1422;--card:#161f33;--ink:#e8ecf5;--muted:#9aa7bf;--rule:#27324d;--soft:#1d2842;--a:#8ea8ff;--b:#3cc2b8;--c:#e6a64f;--d:#c58df2;--pen:#ff7a70;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1422;--card:#161f33;--ink:#e8ecf5;--muted:#9aa7bf;--rule:#27324d;--soft:#1d2842;--a:#8ea8ff;--b:#3cc2b8;--c:#e6a64f;--d:#c58df2;--pen:#ff7a70;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,-apple-system,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 56px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 0;font-size:14px}
+.top a{color:var(--muted);text-decoration:none}
+header.hero{padding:10px 0 18px}
+.eyebrow{font-size:12px;letter-spacing:.12em;color:var(--pen);font-weight:700;text-transform:uppercase}
+h1{margin:6px 0 6px;font-size:30px;line-height:1.25;text-wrap:balance}
+h1 small{display:block;font-size:16px;font-weight:500;color:var(--muted);margin-top:6px}
+.lead{margin:10px 0 0;color:var(--muted)}
+.principle{margin:16px 0 0;padding:14px 16px;border-left:5px solid var(--pen);background:var(--card);border-radius:0 10px 10px 0;font-weight:700;font-size:18px}
+nav.steps{display:flex;gap:8px;overflow-x:auto;padding:12px 0;position:sticky;top:0;background:var(--bg);z-index:3;border-bottom:1px solid var(--rule)}
+nav.steps a{flex:0 0 auto;text-decoration:none;color:var(--ink);padding:6px 14px;border:1px solid var(--rule);border-radius:999px;background:var(--card);font-size:14px;white-space:nowrap}
+section{margin:28px 0 0;scroll-margin-top:64px}
+h2{margin:0 0 4px;font-size:22px;line-height:1.3}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--sk,var(--a));padding:2px 10px;border-radius:999px;margin-bottom:6px}
+.goal{color:var(--muted);margin:2px 0 12px}
+.card{background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--sk,var(--a));border-radius:10px;padding:14px 16px;margin:0 0 12px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:6px 0}
+.card ul,.card ol{margin:6px 0;padding-left:22px}
+.card li{margin:3px 0}
+.chk{list-style:none;padding:0!important}
+.chk li{display:flex;gap:10px;align-items:flex-start}
+.chk input{width:20px;height:20px;margin-top:4px;accent-color:var(--sk,var(--a));flex:none}
+.chk label{cursor:pointer}
+.q3{display:grid;gap:8px;margin:8px 0}
+.q3 div{background:var(--soft);border-radius:8px;padding:8px 12px}
+.q3 b{display:block;font-size:13px;color:var(--sk,var(--a))}
+.skill{display:grid;grid-template-columns:1fr;gap:12px}
+.note{font-size:14px;color:var(--muted)}
+.flow{list-style:none;margin:10px 0;padding:0;display:grid;gap:0}
+.flow li{position:relative;background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:10px 14px;margin:0 0 22px;text-align:center;font-weight:600}
+.flow li:not(:last-child)::after{content:"↓";position:absolute;left:50%;bottom:-24px;transform:translateX(-50%);color:var(--muted);font-size:18px}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}
+th,td{border:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.scroll{overflow-x:auto;border-radius:8px}
+.bar{height:8px;background:var(--soft);border-radius:4px;overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%;background:var(--b);width:0;transition:width .3s}
+footer{margin-top:36px;color:var(--muted);font-size:13px;border-top:1px solid var(--rule);padding-top:14px}
+@media (min-width:680px){.skill{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a href="./#ielts" target="_top">← 回雅思資料庫</a><span class="note" id="prog"></span></div>
+<header class="hero">
+  <div class="eyebrow">IELTS Study Method</div>
+  <h1>Shen's Band 學習法<small>沈伯洋式「脈絡先行、單字後置」訓練法</small></h1>
+  <p class="lead">核心概念：脈絡式學習＋提問式輸入。不要一開始就埋頭背單字本，先用熟悉的主題建立背景知識，再從真實文章、聽力與討論中累積詞彙。IELTS 考的是理解、分析與表達，所以訓練以「主題」為單位，而不是照單字書的順序。</p>
+  <p class="principle">先有脈絡，再有單字。</p>
+</header>
+<nav class="steps" aria-label="章節"><a href="#p1">1 搭鷹架</a><a href="#p2">2 辯論式輸入</a><a href="#p3">3 第一次模考</a><a href="#flow">學習邏輯</a></nav>
+
+<section id="p1" style="--sk:var(--a)">
+  <span class="tag">第一階段｜前 2 週</span>
+  <h2>搭鷹架</h2>
+  <p class="goal">目標：建立四個科目的主題詞彙庫與背景知識。兩週內先不急著做模考。</p>
+  <div class="card"><h3>Step 1｜選擇熟悉的主題</h3>
+    <p>先從自己熟悉的領域開始：</p>
+    <ul><li>Technology 科技</li><li>Education 教育</li><li>Society 社會</li><li>Environment 環境</li></ul></div>
+  <div class="card"><h3>Step 2｜閱讀 BBC News 主題文章</h3>
+    <p>找一篇 BBC News 關於該主題的文章，可搭配中英對照工具。閱讀時：</p>
+    <ul class="chk" data-k="s2"><li><input type="checkbox" id="c1"><label for="c1">先理解文章整體脈絡</label></li>
+    <li><input type="checkbox" id="c2"><label for="c2">閱讀逐字稿或完整文章</label></li>
+    <li><input type="checkbox" id="c3"><label for="c3">標記重要單字、片語及句型</label></li>
+    <li><input type="checkbox" id="c4"><label for="c4">整理中英文對照</label></li>
+    <li><input type="checkbox" id="c5"><label for="c5">觀察作者如何提出觀點及支持論點</label></li></ul></div>
+  <div class="card"><h3>Step 3｜三層提問法</h3>
+    <p>每讀完一篇文章，回答三個問題：</p>
+    <div class="q3"><div><b>1 · Main Argument</b>作者主張什麼？</div><div><b>2 · Supporting Evidence</b>證據是什麼？</div><div><b>3 · Personal Opinion</b>我同不同意？為什麼？</div></div>
+    <p>把三個答案用英文寫成約 50 字，交給老師修改。</p></div>
+</section>
+
+<section id="p2" style="--sk:var(--b)">
+  <span class="tag">第二階段｜第 3–8 週</span>
+  <h2>辯論式輸入</h2>
+  <p class="goal">目標：從被動接收轉為主動輸出。這是整套方法的核心。</p>
+  <div class="skill">
+  <div class="card"><h3>Listening 聽力</h3>
+    <p>不要聽完 Section 就直接對答案。以 Section 3 為例：</p>
+    <ul><li>聽兩個學生討論，判斷自己支持哪一方</li><li>寫下支持的理由</li><li>找出雙方論點及證據</li><li>練習用英文表達自己的立場</li></ul>
+    <p class="note">重點：從聽懂內容，進一步做到分析與表達。</p></div>
+  <div class="card"><h3>Reading 閱讀</h3>
+    <p>遇到 True / False / Not Given，練習逆向思考，先問自己：</p>
+    <ul><li>如果我是出題者，這段文字可以怎麼設計陷阱？</li><li>哪些字眼可能改變原文意思？</li><li>原文是否真的支持這個敘述？</li><li>有沒有資訊是文章根本沒有提到的？</li></ul>
+    <p class="note">訓練辨識：同義替換（Paraphrasing）、絕對化用語（Absolute Statements）、因果關係（Cause and Effect）、範圍改變（Changes in Scope）。</p></div>
+  <div class="card"><h3>Speaking 口說</h3>
+    <p>把自己變成老師，主動教導當天學到的主題。例如今天讀了 AI 對工作的影響，用兩分鐘英文向老師總結：</p>
+    <ul><li>What is the main issue?</li><li>What are the potential benefits?</li><li>What are the possible drawbacks?</li><li>What is your personal opinion?</li></ul>
+    <p class="note">老師負責糾正：文法錯誤、發音、不自然的表達、邏輯不清楚的地方。</p></div>
+  <div class="card"><h3>Writing 寫作</h3>
+    <p>把主題閱讀累積的觀點轉換成 IELTS Task 2 論點，練習：</p>
+    <ul><li>Main Argument</li><li>Supporting Reasons</li><li>Examples</li><li>Counterarguments</li><li>Personal Position</li></ul>
+    <p class="note">用 PEEL 架構建立完整段落。</p></div>
+  </div>
+</section>
+
+<section id="p3" style="--sk:var(--c)">
+  <span class="tag">第三階段｜第 9 週</span>
+  <h2>第一次模考</h2>
+  <p class="goal">目標：透過完整模考找出真正的弱點。沒有脈絡的模考容易讓人只看到分數、產生焦慮，所以等八週主題訓練後再做第一次完整模考。</p>
+  <div class="card"><h3>模考後分析：不要只看總分</h3>
+    <div class="scroll"><table><thead><tr><th>科目</th><th>要檢查的問題</th></tr></thead><tbody>
+    <tr><td>Listening</td><td>Section 4 學術詞彙是否不足？是否因為同義替換而漏聽？是否無法掌握長段落資訊？</td></tr>
+    <tr><td>Reading</td><td>哪種題型錯誤率最高？是否找不到定位句？是否無法辨識同義替換？</td></tr>
+    <tr><td>Writing</td><td>Task 2 論點是否太淺？是否缺乏例子與解釋？是否有文法及詞彙錯誤？</td></tr>
+    <tr><td>Speaking</td><td>是否缺乏流暢度？是否無法延伸回答？是否反覆使用相同詞彙？</td></tr></tbody></table></div></div>
+  <div class="card"><h3>最後一步：回到主題重新訓練</h3>
+    <p>根據模考結果，找出最弱的主題或技能，再重新閱讀、聆聽、討論及寫作：</p>
+    <div class="scroll"><table><thead><tr><th>弱點</th><th>對策</th></tr></thead><tbody>
+    <tr><td>Section 4 學術詞彙不足</td><td>增加學術主題聽力</td></tr>
+    <tr><td>Reading 定位能力不足</td><td>加強題型及同義替換</td></tr>
+    <tr><td>Task 2 論點太淺</td><td>加強背景知識及論證</td></tr>
+    <tr><td>Speaking 缺乏流暢度</td><td>增加主題式口頭輸出</td></tr></tbody></table></div></div>
+</section>
+
+<section id="flow" style="--sk:var(--d)">
+  <span class="tag">整體</span>
+  <h2>整套方法的學習邏輯</h2>
+  <ol class="flow"><li>主題背景知識</li><li>真實文章輸入</li><li>主題詞彙累積</li><li>觀點分析與提問</li><li>聽力、閱讀、口說、寫作輸出</li><li>老師修正</li><li>完整模考</li><li>找出弱點並重新訓練</li></ol>
+  <p class="principle" style="border-left-color:var(--d)">先建立脈絡，再累積單字；先理解觀點，再練習輸出。</p>
+</section>
+
+<footer>整理自使用者提供的學習法筆記，內容是備考方法，不是 IELTS 官方資料。Step 2 的勾選狀態只存在這個瀏覽器。</footer>
+</div>
+<script>
+(function(){
+  var KEY='shen-method-v1',boxes=[].slice.call(document.querySelectorAll('.chk input'));
+  var st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+  function paint(){var n=boxes.filter(function(b){return b.checked}).length;var p=document.getElementById('prog');if(p)p.textContent='Step 2 完成 '+n+' / '+boxes.length}
+  boxes.forEach(function(b){b.checked=!!st[b.id];b.addEventListener('change',function(){st[b.id]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}paint()})});
+  paint();
+})();
+</script>
+</body>
+</html>
