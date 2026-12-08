@@ -1098,9 +1098,10 @@ function viewHome(){
   <h3>依 Band 關卡瀏覽</h3><div class="stages">${stages}</div>
   <h3>分數影響最大的 6 個痛點</h3><p class="note">依「對分數的影響」與「發生頻率」排序，是整理者的判斷，不是考試統計。</p><div class="list">${top.map(card).join('')}</div>`;
 }
+const SPK_STRUCT='<section class="panel" style="margin:0 0 16px"><h3 style="margin:0 0 8px">口說三階段考試結構拆解</h3><div class="scroll"><table class="tbl"><thead><tr><th>階段</th><th>進行方式與時間</th><th>核心任務與題型特徵</th><th>常見失分點與應對關鍵</th></tr></thead><tbody><tr><td><b>Part 1<br>日常問答</b></td><td>約 4–5 分鐘。考官針對 2–3 個日常主題（家鄉、工作、食物、興趣等）快速提問。</td><td>考驗基本社交與即時反應能力。問題多圍繞個人生活經驗與偏好。</td><td>回答過短：只回 Yes/No 或單字會讓考官無從評分。每題需維持 2–3 句（約 15–20 秒），採用「直接回答＋原因＋簡短舉例」的結構，避免重複題目整句。</td></tr><tr><td><b>Part 2<br>個人陳述</b></td><td>約 3–4 分鐘（含 1 分鐘準備＋1–2 分鐘連續發言）。考官給一張提示卡（Cue Card），要求描述特定人、事、物或經驗。說滿時間後考官可能補問 1–2 個簡短收尾題。</td><td>描述特定的人、事、物或經驗，需要連續發言並自行組織內容。</td><td>內容枯竭或背稿：1 分鐘筆記只寫關鍵字，不要寫完整句子。依提示順序推進，卡住時補充「過去背景、個人感受、這件事的重要性」把時間撐滿，避免突然說 That\'s all 急停。</td></tr><tr><td><b>Part 3<br>延伸討論</b></td><td>約 4–5 分鐘。從 Part 2 主題延伸出的抽象、社會性深度對談。</td><td>考驗比較、推測、評估與分析能力，是區分 Band 6 與 Band 7+ 的關鍵分水嶺。</td><td>論述扁平與句型單一：不能只用簡單現在式說 I think it\'s good。需先給立場（Generally speaking...），接著帶出對比（過去 vs. 現在、不同世代）並運用條件句或情態動詞（might, could, would）做推測。</td></tr></tbody></table></div></section>';
 function viewSkill(s){
   const k=SK[s],F=FACTS[s];
-  app.innerHTML=`<section class="skhead" style="--sk:var(--${s})"><h2>${k.name}<span>${k.en}</span></h2><p class="lead">${F.lead}</p><dl class="facts">${F.rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl><blockquote>${F.tip}</blockquote>${s==='S'?'<p class="note" style="margin:10px 0 0"><a href="#bank">前往口說 Part 1 題庫（10 題，含計時練習）</a></p>':''}</section>${filterBar(false)}`;
+  app.innerHTML=`<section class="skhead" style="--sk:var(--${s})"><h2>${k.name}<span>${k.en}</span></h2><p class="lead">${F.lead}</p><dl class="facts">${F.rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl><blockquote>${F.tip}</blockquote>${s==='S'?'<p class="note" style="margin:10px 0 0"><a href="#bank">前往口說 Part 1 題庫（10 題，含計時練習）</a></p>':''}</section>${s==='S'?SPK_STRUCT:''}${filterBar(false)}`;
   renderList(s);
 }
 function viewAll(){
