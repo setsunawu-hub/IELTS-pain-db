@@ -244,6 +244,8 @@ a.go2{display:inline-block;text-decoration:none;background:var(--ink);color:var(
 @media (max-width:420px){.vcard .vrow{grid-template-columns:1fr;gap:2px}}
 
 .skills h3{margin:22px 0 8px;font-size:20px;border-bottom:2px solid var(--rule);padding-bottom:4px}.skills h3:first-child{margin-top:0}.skills h4{margin:16px 0 6px;font-size:16px;display:block}.skills h4::before{display:none}.skills p{margin:6px 0}.skills ul,.skills ol{margin:6px 0 10px;padding-left:22px}.skills li{margin:3px 0}.skills li p{margin:0}.skills .scroll{margin:8px 0 12px}.skills .tbl th{white-space:nowrap}
+.ck-opt{display:block;width:100%;text-align:left;margin:0 0 8px}.btn2.on{background:var(--ok);border-color:var(--ok);color:#fff}.btn2.bad{background:var(--pen);border-color:var(--pen);color:#fff}.ck-pack{margin:0;padding-left:20px}.ck-pack li{margin:0 0 10px}
+@media (prefers-color-scheme:light){:root[data-th="sea"]:not([data-theme="dark"]){--ink:#0b3d6b;--pen:#0b7285}:root[data-th="forest"]:not([data-theme="dark"]){--ink:#1f4d3a;--pen:#b5651d}:root[data-th="berry"]:not([data-theme="dark"]){--ink:#5a1f4d;--pen:#c2255c}}
 footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);font-size:13px}
 
 @media (max-width:820px){
@@ -308,6 +310,7 @@ footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);f
       <a href="#bank" data-v="bank" style="--c:var(--S)"><i></i>口說題庫</a>
       <a href="#vocab" data-v="vocab" style="--c:var(--W)"><i></i>單字簿</a>
       <a href="#daily" data-v="daily" style="--c:var(--R)"><i></i>每日一文</a>
+      <a href="#checkin" data-v="checkin" style="--c:var(--S)"><i></i>簽到</a>
       <a href="shen.html" target="_top" style="--c:var(--pen)"><i></i>Shen’sㄅ級分學習法</a>
       <a href="#skills" data-v="skills" style="--c:var(--ok)"><i></i>作答技巧</a>
       <a href="#lib" data-v="lib" style="--c:var(--ok)"><i></i>素材庫</a>
@@ -2574,11 +2577,96 @@ function viewIdioms(){
   const g=IDIOMS.map((d,di)=>`<div class="vday"><b>${esc(d.date)}</b><span>${d.items.length} 個 Band 7.0 慣用語</span></div>`+d.items.map((x,i)=>`<article class="vcard" style="border-left-color:var(--S)"><div class="vh"><span class="vw">${esc(x[0])}</span><span class="vz">${esc(x[1])}</span></div><div class="vrow"><b>例句</b><span>${esc(x[2])}<em>${esc(x[3])}</em></span></div><button type="button" class="btn2" style="margin-top:10px" data-act="my-addi" data-d="${di}" data-i="${i}">加入複習</button></article>`).join('')).join('');
   app.innerHTML=`<section class="skhead" style="--sk:var(--S)"><h2>慣用語<span>Idioms</span></h2><p class="lead">每天 15 個 Band 7.0 常用慣用語，附口說與寫作都能用的雅思例句。慣用語要自然、適量地用，不要硬塞。</p></section>${g}`;
 }
+/* 簽到小測驗：金幣、連續簽到、商店（資料只存在這個瀏覽器） */
+const CK_KEY='ielts-checkin-v1';
+const CK_THEMES=[{id:'def',n:'預設',p:0},{id:'sea',n:'海軍藍',p:20},{id:'forest',n:'森林綠',p:20},{id:'berry',n:'莓果紫',p:20}];
+const CK_TITLES=[[0,'備考新手'],[50,'每日簽到者'],[150,'穩定累積者'],[300,'Band 7 衝刺者']];
+const CK_PACKS=[
+ {id:'t2',n:'Task 2 論述句型包',p:30,d:'6 個寫作論述句型，附中文與原創例句。',items:[
+  ['There is a growing consensus that…','越來越多人認為…','There is a growing consensus that schools should teach media literacy.'],
+  ['This is not to say that…, but rather that…','這並不是說…，而是…','This is not to say that homework is useless, but rather that it should be meaningful.'],
+  ['A case in point is…','一個恰當的例子是…','A case in point is Finland, where students have shorter school days yet perform well.'],
+  ['Only by…can we…','只有透過…，我們才能…','Only by investing in public transport can cities reduce congestion.'],
+  ['…, which in turn…','…，進而…','Remote work saves commuting time, which in turn improves employees’ wellbeing.'],
+  ['Critics may argue that…; however, …','批評者可能認為…；然而…','Critics may argue that online learning is isolating; however, it offers flexibility that many students value.']]},
+ {id:'s3',n:'Part 3 推測與評估句型包',p:60,d:'6 個口說 Part 3 句型，用來推測、比較與保留意見。',items:[
+  ['I’d say it largely depends on…','我會說這很大程度取決於…','I’d say it largely depends on how much support people receive at home.'],
+  ['If that were the case, … would …','如果真是那樣，…就會…','If that were the case, more companies would offer flexible hours.'],
+  ['It could well be that…','很可能是因為…','It could well be that younger people value experiences more than possessions.'],
+  ['On balance, I’d lean towards…','整體來看，我傾向…','On balance, I’d lean towards stricter rules on single-use plastics.'],
+  ['That said, there’s a flip side to this.','話雖如此，這件事也有另一面。','Technology saves time. That said, there’s a flip side to this: we are always reachable.'],
+  ['Over the next decade, we’re likely to see…','未來十年，我們很可能會看到…','Over the next decade, we’re likely to see more people learning through short online courses.']]},
+ {id:'t1',n:'Task 1 趨勢描述句型包',p:100,d:'6 個圖表描述句型，適合寫概述與比較。',items:[
+  ['The figure peaked at … before declining to …','數字在…達到高峰，之後下降到…','The figure peaked at 40% in 2015 before declining to 28% by 2020.'],
+  ['… accounted for the largest share of …','…佔…的最大比例','Housing accounted for the largest share of household spending.'],
+  ['Despite a slight dip in …, the overall trend was upward.','儘管…略有下滑，整體趨勢仍是上升。','Despite a slight dip in 2018, the overall trend was upward.'],
+  ['… was almost double that of …','…幾乎是…的兩倍','Spending in the city was almost double that of rural areas.'],
+  ['There was a marked disparity between … and …','…與…之間有明顯差距','There was a marked disparity between urban and rural internet access.'],
+  ['… remained broadly stable at around …','…大致維持穩定，約在…','Unemployment remained broadly stable at around 5%.']]}];
+function ckToday(d){d=d||new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+function ckYest(){const d=new Date();d.setDate(d.getDate()-1);return ckToday(d);}
+function ckLoad(){const def={coins:0,total:0,last:'',streak:0,days:0,bought:[],theme:'def'};try{return Object.assign(def,JSON.parse(localStorage.getItem(CK_KEY)||'{}'));}catch(e){return def;}}
+function ckSave(s){try{localStorage.setItem(CK_KEY,JSON.stringify(s));}catch(e){}}
+function ckApplyTheme(){try{document.documentElement.setAttribute('data-th',ckLoad().theme||'def');}catch(e){}}
+function ckTitle(t){let r=CK_TITLES[0][1];CK_TITLES.forEach(x=>{if(t>=x[0])r=x[1];});return r;}
+function ckRng(seed){let a=seed>>>0;return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function ckShuffle(arr,r){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function ckMake(seed){
+  const r=ckRng(seed);
+  const vp=[];VOC.forEach(g=>g.w.forEach(w=>{if(w.w&&w.zh)vp.push({q:w.w,a:w.zh,t:'單字'});}));
+  const ip=[];IDIOMS.forEach(d=>d.items.forEach(x=>ip.push({q:x[0],a:x[1],t:'慣用語'})));
+  const pick=(pool,n)=>ckShuffle(pool,r).slice(0,n);
+  const qs=pick(vp,3).concat(pick(ip,2));
+  return qs.map(q=>{const pool=(q.t==='單字'?vp:ip).filter(x=>x.a!==q.a);const opts=pick(pool,3).map(x=>x.a).concat(q.a);return {q:q.q,a:q.a,t:q.t,o:ckShuffle(opts,r)};});
+}
+let CKQ=null;
+function ckStart(practice){const seed=practice?Math.floor(Math.random()*1e9):Number(ckToday().replace(/-/g,''));CKQ={qs:ckMake(seed),i:0,score:0,sel:null,done:false,practice:!!practice,res:null};}
+function ckFinish(){
+  const s=ckLoad(),t=ckToday();let gain=0,msg='';
+  if(!CKQ.practice&&s.last!==t){
+    gain=CKQ.score*2+5;
+    s.streak=(s.last===ckYest())?s.streak+1:1;
+    let b=0;if(s.streak%7===0)b=15;else if(s.streak%3===0)b=5;
+    gain+=b;if(b)msg='連續簽到 '+s.streak+' 天，加碼 '+b+' 枚。';
+    s.coins+=gain;s.total+=gain;s.last=t;s.days+=1;ckSave(s);
+  }
+  CKQ.done=true;CKQ.res={gain:gain,msg:msg};
+}
+function viewCheckin(){
+  const s=ckLoad(),t=ckToday(),signed=s.last===t;
+  if(!CKQ)ckStart(false);
+  let quiz='';
+  if(CKQ.done){
+    quiz=`<div class="panel"><h3>${CKQ.practice?'練習結束':'今天簽到完成'}</h3><p>答對 ${CKQ.score} / ${CKQ.qs.length} 題。${CKQ.practice?'練習模式不給金幣。':(CKQ.res.gain?'獲得 <b>'+CKQ.res.gain+'</b> 枚金幣（答對每題 2 枚＋完成獎勵 5 枚）。'+esc(CKQ.res.msg):'今天已領過金幣。')}</p><button type="button" class="btn2" data-ck="practice">再玩一次（練習，不給金幣）</button></div>`;
+  }else{
+    const q=CKQ.qs[CKQ.i];
+    quiz=`<div class="panel"><div class="note">${signed&&!CKQ.practice?'今天已簽到，這是練習。':(CKQ.practice?'練習模式，不給金幣。':'今日簽到小測驗')}｜第 ${CKQ.i+1} / ${CKQ.qs.length} 題｜${q.t}</div><h3 style="margin:8px 0">${esc(q.q)}</h3><p class="note" style="margin:0 0 8px">選出最接近的中文意思</p>${q.o.map((o,k)=>{let cls='btn2';if(CKQ.sel!==null){if(o===q.a)cls+=' on';else if(k===CKQ.sel)cls+=' bad';}return `<button type="button" class="${cls} ck-opt" data-ck="ans" data-k="${k}"${CKQ.sel!==null?' disabled':''}>${esc(o)}</button>`;}).join('')}${CKQ.sel!==null?`<div style="margin-top:10px"><button type="button" class="btn2" data-ck="next">${CKQ.i+1>=CKQ.qs.length?'完成':'下一題'}</button></div>`:''}</div>`;
+  }
+  const themes=CK_THEMES.map(x=>{const own=x.p===0||s.bought.indexOf('th-'+x.id)>=0;const on=s.theme===x.id;return `<button type="button" class="chip" data-ck="${own?'theme':'buy'}" data-id="${own?x.id:'th-'+x.id}" data-p="${x.p}" aria-pressed="${on}">${esc(x.n)}${own?(on?'（使用中）':''):'｜'+x.p+' 枚'}</button>`;}).join('');
+  const packs=CK_PACKS.map(p=>{const own=s.bought.indexOf(p.id)>=0;return `<article class="panel"><h3 style="margin:0 0 4px">${esc(p.n)}</h3><p class="note" style="margin:0 0 8px">${esc(p.d)}</p>${own?`<ul class="ck-pack">${p.items.map(i=>`<li><b>${esc(i[0])}</b><br>${esc(i[1])}<br><span class="note">${esc(i[2])}</span></li>`).join('')}</ul>`:`<button type="button" class="btn2" data-ck="buy" data-id="${p.id}" data-p="${p.p}"${s.coins<p.p?' disabled':''}>${p.p} 枚金幣解鎖${s.coins<p.p?'（還差 '+(p.p-s.coins)+' 枚）':''}</button>`}</article>`;}).join('');
+  app.innerHTML=`<section class="skhead" style="--sk:var(--S)"><h2>每日簽到<span>Check-in</span></h2><p class="lead">每天做 5 題小測驗（3 題單字、2 題慣用語，題目來自單字簿與慣用語）。答對一題 2 枚金幣，完成再加 5 枚；連續簽到 3 天加 5 枚、7 天加 15 枚。</p>
+  <dl class="facts"><dt>金幣</dt><dd><b style="font-size:20px">${s.coins}</b> 枚（累積 ${s.total}）</dd><dt>連續簽到</dt><dd>${s.last===t||s.last===ckYest()?s.streak:0} 天｜共簽到 ${s.days} 天</dd><dt>稱號</dt><dd>${esc(ckTitle(s.total))}</dd></dl><blockquote>${signed?'今天已簽到。明天再來，連續天數會繼續累積。':'今天還沒簽到，做完下面的小測驗就能領金幣。'}</blockquote></section>
+  ${quiz}
+  <h3 style="margin:22px 0 8px">金幣商店</h3><p class="note">解鎖後內容會留在這個瀏覽器。配色只在淺色模式生效。</p>
+  <div class="chips" style="margin:8px 0 14px">${themes}</div>${packs}
+  <p class="note">簽到紀錄與金幣只存在這個瀏覽器，清除網站資料或換裝置會歸零。</p>`;
+}
+app.addEventListener('click',e=>{
+  const b=e.target.closest('[data-ck]');if(!b||b.disabled||VIEW!=='checkin')return;
+  const a=b.dataset.ck;
+  if(a==='ans'&&CKQ&&CKQ.sel===null){const q=CKQ.qs[CKQ.i],k=Number(b.dataset.k);CKQ.sel=k;if(q.o[k]===q.a)CKQ.score++;viewCheckin();}
+  else if(a==='next'&&CKQ){CKQ.sel=null;CKQ.i++;if(CKQ.i>=CKQ.qs.length){CKQ.i=CKQ.qs.length-1;ckFinish();}viewCheckin();}
+  else if(a==='practice'){ckStart(true);viewCheckin();}
+  else if(a==='theme'){const s=ckLoad();s.theme=b.dataset.id;ckSave(s);ckApplyTheme();viewCheckin();}
+  else if(a==='buy'){const s=ckLoad(),id=b.dataset.id,p=Number(b.dataset.p);if(s.bought.indexOf(id)<0&&s.coins>=p){s.coins-=p;s.bought.push(id);if(id.indexOf('th-')===0)s.theme=id.slice(3);ckSave(s);ckApplyTheme();}viewCheckin();}
+});
+ckApplyTheme();
+
 /* routing */
 function route(){
   stopTimers();
   let h=(location.hash||'#home').slice(1);
-  const okv=['home','start','tasks','lib','saved','listening','reading','writing','speaking','bank','vocab','daily','idioms','study','diagnose','bands','skills','all'];
+  const okv=['home','start','tasks','lib','saved','listening','reading','writing','speaking','bank','vocab','daily','idioms','study','diagnose','bands','skills','checkin','all'];
   if(okv.indexOf(h)<0)h='home';
   VIEW=h;
   document.querySelectorAll('#nav a').forEach(a=>{if(a.dataset.v===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
@@ -2590,6 +2678,7 @@ function route(){
   else if(h==='saved')viewSaved();
   else if(h==='lib')viewLib();
   else if(h==='skills')viewSkills();
+  else if(h==='checkin')viewCheckin();
   else if(h==='tasks')viewTasks();
   else if(h==='daily')viewDaily();
   else if(h==='idioms')viewIdioms();
@@ -2609,7 +2698,7 @@ function refreshList(){
 /* events */
 $('#q').addEventListener('input',e=>{
   S.q=e.target.value;
-  if(!KEY2SK[VIEW]&&VIEW!=='all'&&VIEW!=='bank'&&VIEW!=='study'&&VIEW!=='vocab'&&VIEW!=='daily'&&VIEW!=='idioms'&&VIEW!=='tasks'&&VIEW!=='start'&&VIEW!=='saved'&&VIEW!=='lib'&&VIEW!=='skills'){location.hash='#all';}
+  if(!KEY2SK[VIEW]&&VIEW!=='all'&&VIEW!=='bank'&&VIEW!=='study'&&VIEW!=='vocab'&&VIEW!=='daily'&&VIEW!=='idioms'&&VIEW!=='tasks'&&VIEW!=='start'&&VIEW!=='saved'&&VIEW!=='lib'&&VIEW!=='skills'&&VIEW!=='checkin'){location.hash='#all';}
   else refreshList();
 });
 document.addEventListener('toggle',e=>{
