@@ -1,5 +1,145 @@
 [
  {
+  "date": "2026-12-08",
+  "topic": "Procrastination & Getting Started",
+  "title": "Starting Before You Feel Ready",
+  "en": [
+   "You have an email to write, a form to fill in, or a chapter to read. Somehow, you find yourself cleaning your desk instead. Many people call this laziness, but that explanation misses something important. We often delay a task not because we do not care, but because it makes us feel uneasy.",
+   "The discomfort may come from fear of doing badly, confusion about where to begin, or simple boredom. When we postpone the task, the unpleasant feeling disappears for a while. That temporary relief teaches the brain to avoid it again. Meanwhile, the task grows more intimidating, and we add guilt on top of the original worry.",
+   "A kinder approach is to make the first step almost too small to refuse. Instead of telling yourself to finish the report, open the file and write one rough sentence. Set a timer for five minutes and give yourself permission to stop when it rings. Often, you will choose to continue, because starting was the hardest part.",
+   "It also helps to notice the feeling without arguing with it. You might say, \"I feel nervous about this, and I can still begin.\" You do not need to feel ready before you act. Momentum usually arrives after the first move, and each small start reminds you that you are capable of more than your hesitation suggests."
+  ],
+  "zh": [
+   "你有一封信要寫、一張表要填，或一章書要讀。不知怎麼地，你卻發現自己在整理書桌。很多人把這叫做懶惰，但這個解釋忽略了一件重要的事。我們拖著一件事不做，常常不是因為不在乎，而是因為它讓我們感到不安。",
+   "這種不舒服，可能來自害怕做不好、不知道從哪裡開始，或單純覺得無聊。當我們把事情往後延，不愉快的感覺就暫時消失了。這種短暫的輕鬆，讓大腦學會下次再逃避一次。與此同時，那件事顯得越來越可怕，而我們在原本的擔心上又疊了一層愧疚。",
+   "比較溫柔的做法，是讓第一步小到幾乎無法拒絕。與其叫自己把報告寫完，不如打開檔案，先寫一句粗略的句子。設一個五分鐘的計時器，並允許自己在鈴響時停下來。很多時候你會選擇繼續做下去，因為開始才是最難的部分。",
+   "另外，察覺那份感受而不跟它爭辯，也很有幫助。你可以對自己說：「我對這件事感到緊張，但我還是可以開始。」你不需要等到覺得準備好了才行動。動力通常在踏出第一步之後才出現，而每一次小小的開始，都在提醒你：你能做到的，比你的猶豫讓你以為的更多。"
+  ],
+  "sent": [
+   [
+    [
+     "You have an email to write, a form to fill in, or a chapter to read.",
+     "你有一封信要寫、一張表要填，或一章書要讀。"
+    ],
+    [
+     "Somehow, you find yourself cleaning your desk instead.",
+     "不知怎麼地，你卻發現自己在整理書桌。"
+    ],
+    [
+     "Many people call this laziness, but that explanation misses something important.",
+     "很多人把這叫做懶惰，但這個解釋忽略了一件重要的事。"
+    ],
+    [
+     "We often delay a task not because we do not care, but because it makes us feel uneasy.",
+     "我們拖著一件事不做，常常不是因為不在乎，而是因為它讓我們感到不安。"
+    ]
+   ],
+   [
+    [
+     "The discomfort may come from fear of doing badly, confusion about where to begin, or simple boredom.",
+     "這種不舒服，可能來自害怕做不好、不知道從哪裡開始，或單純覺得無聊。"
+    ],
+    [
+     "When we postpone the task, the unpleasant feeling disappears for a while.",
+     "當我們把事情往後延，不愉快的感覺就暫時消失了。"
+    ],
+    [
+     "That temporary relief teaches the brain to avoid it again.",
+     "這種短暫的輕鬆，讓大腦學會下次再逃避一次。"
+    ],
+    [
+     "Meanwhile, the task grows more intimidating, and we add guilt on top of the original worry.",
+     "與此同時，那件事顯得越來越可怕，而我們在原本的擔心上又疊了一層愧疚。"
+    ]
+   ],
+   [
+    [
+     "A kinder approach is to make the first step almost too small to refuse.",
+     "比較溫柔的做法，是讓第一步小到幾乎無法拒絕。"
+    ],
+    [
+     "Instead of telling yourself to finish the report, open the file and write one rough sentence.",
+     "與其叫自己把報告寫完，不如打開檔案，先寫一句粗略的句子。"
+    ],
+    [
+     "Set a timer for five minutes and give yourself permission to stop when it rings.",
+     "設一個五分鐘的計時器，並允許自己在鈴響時停下來。"
+    ],
+    [
+     "Often, you will choose to continue, because starting was the hardest part.",
+     "很多時候你會選擇繼續做下去，因為開始才是最難的部分。"
+    ]
+   ],
+   [
+    [
+     "It also helps to notice the feeling without arguing with it.",
+     "另外，察覺那份感受而不跟它爭辯，也很有幫助。"
+    ],
+    [
+     "You might say, \"I feel nervous about this, and I can still begin.\"",
+     "你可以對自己說：「我對這件事感到緊張，但我還是可以開始。」"
+    ],
+    [
+     "You do not need to feel ready before you act.",
+     "你不需要等到覺得準備好了才行動。"
+    ],
+    [
+     "Momentum usually arrives after the first move, and each small start reminds you that you are capable of more than your hesitation suggests.",
+     "動力通常在踏出第一步之後才出現，而每一次小小的開始，都在提醒你：你能做到的，比你的猶豫讓你以為的更多。"
+    ]
+   ]
+  ],
+  "vocab": [
+   [
+    "postpone",
+    "post-（之後）＋ pone（放置）→ 放到後面",
+    "延後；延期",
+    "We had to postpone our picnic because of the rain."
+   ],
+   [
+    "discomfort",
+    "dis-（不）＋ comfort（舒適）→ 不舒適",
+    "不適；不自在",
+    "I felt some discomfort when I spoke in front of strangers."
+   ],
+   [
+    "temporary",
+    "tempor（時間）＋ -ary（形容詞）→ 只在一段時間內的",
+    "暫時的",
+    "The café is using a temporary entrance this week."
+   ],
+   [
+    "intimidating",
+    "in-（使進入）＋ timid（膽怯）＋ -ate ＋ -ing → 使人膽怯的",
+    "令人生畏的",
+    "The gym seemed intimidating on my first visit."
+   ],
+   [
+    "momentum",
+    "mo（移動 movere）＋ -mentum（名詞）→ 推動前進的力量",
+    "動力；氣勢",
+    "Once I washed one dish, I gained momentum and cleaned the whole kitchen."
+   ]
+  ],
+  "chunks": [
+   [
+    "put off a daunting task",
+    "拖延一件令人卻步的事",
+    "Students often put off a daunting task until the deadline is close."
+   ],
+   [
+    "break the cycle of avoidance",
+    "打破逃避的循環",
+    "A short daily routine can help people break the cycle of avoidance."
+   ],
+   [
+    "give yourself permission to",
+    "允許自己…",
+    "Give yourself permission to write an imperfect first draft."
+   ]
+  ]
+ },
+ {
   "date": "2026-12-07",
   "topic": "Boundaries & Saying No",
   "title": "Learning to Say No Kindly",
