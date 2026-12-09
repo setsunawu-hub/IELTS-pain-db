@@ -1,5 +1,145 @@
 [
  {
+  "date": "2026-12-09",
+  "topic": "Decision Fatigue & Simple Routines",
+  "title": "Fewer Choices, Clearer Mind",
+  "en": [
+   "By the time evening arrives, even a simple question can feel surprisingly heavy. What should we eat, which message should we answer first, and should we exercise tonight or leave it until tomorrow? None of these choices is serious, yet together they can quietly drain our energy. We may then blame ourselves for being lazy, when we are simply tired of deciding.",
+   "One gentle solution is to decide some things only once. You might plan three easy breakfasts, choose fixed days for a walk, or lay out your clothes the night before. These small arrangements are not exciting, but they remove the daily debate. Instead of asking whether you feel like doing something, you simply follow the plan you made on a calmer day.",
+   "Some people worry that routines will make life dull. In practice, a few steady habits often create more room for curiosity. When your attention is not scattered across dozens of minor questions, you can spend it on a difficult project, a real conversation or a book you have been meaning to read. Structure does not have to limit freedom; it can protect it.",
+   "This week, notice one decision that keeps returning and annoys you each time. Settle it in advance, try your answer for seven days, and then adjust it if necessary. The aim is not to control every hour. It is to save your best thinking for the things that truly matter to you."
+  ],
+  "zh": [
+   "到了傍晚，就連一個簡單的問題也可能讓人覺得出奇地沉重。該吃什麼、先回哪一則訊息、今晚要運動還是留到明天？這些選擇沒有一個是大事，但加在一起卻會悄悄耗掉我們的精力。接著我們可能怪自己懶惰，其實只是做決定做累了。",
+   "一個溫和的解法是：有些事只決定一次就好。你可以規劃三種簡單的早餐、固定散步的日子，或在前一晚把衣服準備好。這些小安排並不刺激，但能讓你省去每天的內心辯論。你不必再問自己想不想做，只要照著心情較平靜那天訂下的計畫走。",
+   "有些人擔心固定的作息會讓生活變得乏味。實際上，幾個穩定的習慣往往能為好奇心騰出更多空間。當注意力沒有被幾十個小問題打散，你就能把它用在一項困難的專案、一段真誠的對話，或一本一直想讀的書上。結構不一定限制自由，它也可以保護自由。",
+   "這週，留意一個反覆出現、每次都讓你煩躁的決定。事先把它定下來，照你的答案試七天，有需要再調整。目的不是控制每一個小時。而是把最好的思考力留給對你真正重要的事。"
+  ],
+  "sent": [
+   [
+    [
+     "By the time evening arrives, even a simple question can feel surprisingly heavy.",
+     "到了傍晚，就連一個簡單的問題也可能讓人覺得出奇地沉重。"
+    ],
+    [
+     "What should we eat, which message should we answer first, and should we exercise tonight or leave it until tomorrow?",
+     "該吃什麼、先回哪一則訊息、今晚要運動還是留到明天？"
+    ],
+    [
+     "None of these choices is serious, yet together they can quietly drain our energy.",
+     "這些選擇沒有一個是大事，但加在一起卻會悄悄耗掉我們的精力。"
+    ],
+    [
+     "We may then blame ourselves for being lazy, when we are simply tired of deciding.",
+     "接著我們可能怪自己懶惰，其實只是做決定做累了。"
+    ]
+   ],
+   [
+    [
+     "One gentle solution is to decide some things only once.",
+     "一個溫和的解法是：有些事只決定一次就好。"
+    ],
+    [
+     "You might plan three easy breakfasts, choose fixed days for a walk, or lay out your clothes the night before.",
+     "你可以規劃三種簡單的早餐、固定散步的日子，或在前一晚把衣服準備好。"
+    ],
+    [
+     "These small arrangements are not exciting, but they remove the daily debate.",
+     "這些小安排並不刺激，但能讓你省去每天的內心辯論。"
+    ],
+    [
+     "Instead of asking whether you feel like doing something, you simply follow the plan you made on a calmer day.",
+     "你不必再問自己想不想做，只要照著心情較平靜那天訂下的計畫走。"
+    ]
+   ],
+   [
+    [
+     "Some people worry that routines will make life dull.",
+     "有些人擔心固定的作息會讓生活變得乏味。"
+    ],
+    [
+     "In practice, a few steady habits often create more room for curiosity.",
+     "實際上，幾個穩定的習慣往往能為好奇心騰出更多空間。"
+    ],
+    [
+     "When your attention is not scattered across dozens of minor questions, you can spend it on a difficult project, a real conversation or a book you have been meaning to read.",
+     "當注意力沒有被幾十個小問題打散，你就能把它用在一項困難的專案、一段真誠的對話，或一本一直想讀的書上。"
+    ],
+    [
+     "Structure does not have to limit freedom; it can protect it.",
+     "結構不一定限制自由，它也可以保護自由。"
+    ]
+   ],
+   [
+    [
+     "This week, notice one decision that keeps returning and annoys you each time.",
+     "這週，留意一個反覆出現、每次都讓你煩躁的決定。"
+    ],
+    [
+     "Settle it in advance, try your answer for seven days, and then adjust it if necessary.",
+     "事先把它定下來，照你的答案試七天，有需要再調整。"
+    ],
+    [
+     "The aim is not to control every hour.",
+     "目的不是控制每一個小時。"
+    ],
+    [
+     "It is to save your best thinking for the things that truly matter to you.",
+     "而是把最好的思考力留給對你真正重要的事。"
+    ]
+   ]
+  ],
+  "vocab": [
+   [
+    "surprisingly",
+    "sur-（超過）＋ prise（抓住）＋ -ing ＋ -ly（副詞）",
+    "出乎意料地",
+    "The test was surprisingly easy."
+   ],
+   [
+    "arrangement",
+    "ar-（朝向）＋ range（排列）＋ -ment（名詞）",
+    "安排",
+    "We made an arrangement to meet on Friday."
+   ],
+   [
+    "curiosity",
+    "curi（關心、留意）＋ -osity（性質名詞）",
+    "好奇心",
+    "Out of curiosity, I tried the new café."
+   ],
+   [
+    "scattered",
+    "scatter（四散）＋ -ed（形容詞）",
+    "分散的",
+    "My notes were scattered all over the desk."
+   ],
+   [
+    "adjust",
+    "ad-（朝向）＋ just（靠近、使合適）",
+    "調整",
+    "You can adjust the height of the chair."
+   ]
+  ],
+  "chunks": [
+   [
+    "drain our energy",
+    "耗盡我們的精力",
+    "Long meetings can drain our energy."
+   ],
+   [
+    "decide something in advance",
+    "事先決定某事",
+    "I decide my lunch in advance on busy days."
+   ],
+   [
+    "create more room for",
+    "為……騰出更多空間",
+    "A shorter commute would create more room for exercise."
+   ]
+  ]
+ },
+ {
   "date": "2026-12-08",
   "topic": "Procrastination & Getting Started",
   "title": "Starting Before You Feel Ready",
