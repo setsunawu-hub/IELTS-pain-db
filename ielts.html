@@ -302,7 +302,8 @@ footer{border-top:1px solid var(--rule);padding:16px 0 30px;color:var(--muted);f
     <input class="search" id="q" type="search" placeholder="搜尋痛點、題型或關鍵字，例如：T/F/NG、逗號、Part 2、拼寫" aria-label="搜尋痛點">
     <nav class="nav" id="nav" aria-label="分類">
       <a href="#start" data-v="start" style="--c:var(--ok)"><i></i>新手起點</a>
-      <a href="#tasks" data-v="tasks" style="--c:var(--pen)"><i></i>每日任務</a>
+      <a href="#keys" data-v="keys" style="--c:var(--pen)"><i></i>備考重點</a>
+<a href="#tasks" data-v="tasks" style="--c:var(--pen)"><i></i>每日任務</a>
       <a href="#listening" data-v="listening" style="--c:var(--L)"><i></i>聽力</a>
       <a href="#reading" data-v="reading" style="--c:var(--R)"><i></i>閱讀</a>
       <a href="#writing" data-v="writing" style="--c:var(--W)"><i></i>寫作</a>
@@ -1147,6 +1148,48 @@ const SHOWS=[
  ['進階聽力',[['黑錢勝地 Ozark','語速快、劇情讚，適合挑戰進階聽力'],['大熊餐廳 The Bear','餐廳和職場英文超多，語速快']]]];
 function showsPanel(){
   return `<details class="panel res"><summary><b>追劇學英文：10 部影集</b></summary>${SHOWS.map(g=>`<p style="margin:12px 0 4px"><b>${g[0]}</b></p><ul>${g[1].map(x=>`<li><b>${esc(x[0])}</b><br><span class="note">${esc(x[1])}</span></li>`).join('')}</ul>`).join('')}<p class="note">看法：同一段 1–2 分鐘先開英文字幕看懂，再關字幕聽一次，挑 2–3 句跟讀。劇中俚語和粗口適合練聽力，不要搬進寫作。</p></details>`;
+}
+const KEYS=[
+ ['L','聽力',
+  ['精讀 1–2 本劍橋模擬考書，不要盲目刷題。',[
+   '檢討七步：做題 → 訂正 → 讀錄音稿 → 找同義替換 → 查字典 → 看稿聽 → 不看稿聽寫。',
+   '鎖定 B1–B2 核心字與同義字，填空題多半考中級詞彙。',
+   '熟悉英、澳腔與連音、弱讀；特別檢討「沒聽到、沒聽懂」的題目。',
+   '考前練好英打與拼字，注意單複數。']],
+  ['不要把英文當背景音，聽完要主動回想內容。',[
+   'Part 1、2（生活情境）：中級單字、地名、人名不出錯；用模考書、BBC 6 Minute English、YouTube 做提取練習（用自己的話摘要）。',
+   'Part 3、4（學術）：固定書桌時間做精聽與聽寫；多選陷阱題要真的懂題意，長期練邏輯與同義改寫。',
+   '知識輸入：TED-Ed、BBC Earth、國家地理等，擴充詞彙。']]],
+ ['R','閱讀',
+  ['先懂題型再刷題。Academic 閱讀 7 分約可錯 8–10 題（各場略有差異）。',[
+   '先求對再求快：做題 → 訂正 → 找同義替換 → 查關鍵字；難句看不懂要找人問。',
+   '刷題前弄懂 T/F/NG、Headings、Summary 的邏輯，針對弱項加練。',
+   '遇到冷僻專有名詞先抓段落大意，不花時間死背。']],
+  ['打好文法句構與詞彙量，朝 C1 前進。',[
+   '拆長難句：熟時態與簡單、複合、複雜句；需要就補文法。',
+   'Skim／Scan：找到關鍵句後，精讀前後文。',
+   '多讀建築、演化、行為科學等科普；可精讀 BBC Lingohack 短新聞，每週換主題。']]],
+ ['W','寫作',
+  ['不背萬用模板，練熟寫作流程與機考打字。',[
+   'Task 2 四段：首段表態 → 兩段本文（主題句＋論證）→ 結論重申立場，不加新觀點。',
+   'Task 1：比較大趨勢與數字差異，不寫流水帳。',
+   '機考沒有拼字檢查：用半形英文標點、注意空格；多次 60 分鐘計時實戰。']],
+  ['連續正確的簡單句，勝過錯誤很多的長難句。',[
+   '做自己的佳句本：寫得順、能套用各題的句型；先寫對，再寫好、寫快。',
+   '依常考主題（高齡化、AI、環保、數據趨勢）收集詞彙與句型。',
+   '平常看社會議題，參考別人的觀點，再練習說出自己的看法。']]],
+ ['S','口說',
+  ['不背僵硬模板，狂練簡單但正確的口說。',[
+   '考前用考題開口練並用手機錄音，習慣緊張感。',
+   '背可替換的句構，套進自己的經歷。',
+   '自己抓不出發音、文法、用詞錯誤時，找人幫你檢查。']],
+  ['看熟不等於會說，要實際開口。',[
+   '發音：練正確率、弱讀、連音、語調。',
+   '隨機抽考題，用「1+1 答題法」「心智圖」「AEC 答題法」把答案拉長、組織出層次（原圖卡未說明各法步驟）。',
+   '平常看社會議題，練習產出自己的觀點。']]]];
+function viewKeys(){
+  const block=(name,x)=>`<p style="margin:14px 0 4px"><b>${name}</b>　${esc(x[0])}</p><ul>${x[1].map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`;
+  app.innerHTML=`<section class="skhead" style="--sk:var(--pen)"><h2>備考重點<span>Key Points</span></h2><p class="lead">四科各分短期衝刺與長期抗戰。整理自社群圖卡，非 IELTS 官方資料。</p></section>${KEYS.map(k=>`<div class="panel dly" style="border-left:4px solid var(--${k[0]})"><h3 style="margin-top:0">${k[1]}</h3>${block('短期衝刺',k[2])}${block('長期抗戰',k[3])}</div>`).join('')}<p class="note">大小寫：聽力與閱讀答案大小寫通常不影響得分，拼寫與單複數才要特別小心。</p>`;
 }
 function viewSkill(s){
   const k=SK[s],F=FACTS[s];
@@ -2740,13 +2783,14 @@ ckApplyTheme();
 function route(){
   stopTimers();
   let h=(location.hash||'#home').slice(1);
-  const okv=['home','start','tasks','lib','saved','listening','reading','writing','speaking','bank','vocab','daily','idioms','study','diagnose','bands','skills','checkin','all'];
+  const okv=['home','keys','start','tasks','lib','saved','listening','reading','writing','speaking','bank','vocab','daily','idioms','study','diagnose','bands','skills','checkin','all'];
   if(okv.indexOf(h)<0)h='home';
   VIEW=h;
   document.querySelectorAll('#nav a').forEach(a=>{if(a.dataset.v===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   if(h==='home')viewHome();
   else if(KEY2SK[h])viewSkill(KEY2SK[h]);
   else if(h==='bank')viewBank();
+  else if(h==='keys')viewKeys();
   else if(h==='vocab')viewVocab();
   else if(h==='start')viewStart();
   else if(h==='saved')viewSaved();
