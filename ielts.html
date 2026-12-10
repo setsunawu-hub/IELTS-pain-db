@@ -1515,6 +1515,8 @@ function viewStart(){
    ['Task 1','描述圖表、流程圖或地圖，不需要意見，要有概述句與數據比較。'],
    ['Task 2','針對一個社會議題寫議論文，要有明確立場、理由與例子。']];
   const res=[
+   ['刷題・模擬考｜IELTS Lab','http://ieltslab.study/tw','線上刷題與模擬考。第三方網站，分數僅供參考。'],
+   ['學技巧・小撇步｜YouTube：IELTS Lilie','https://www.youtube.com/results?search_query=IELTS+Lilie','看解題技巧與小撇步（連結為 YouTube 搜尋結果）。'],
    ['IELTS 官方學術組樣題','https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test','免費。四科樣題與題型說明，先熟悉題目長什麼樣。'],
    ['British Council 免費模擬題（總覽）','https://takeielts.britishcouncil.org/prepare-test/practice-tests','免費。可選學術組各科練習，適合當模式 2 的計時單項。'],
    ['British Council 閱讀學術組練習','https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests/reading/academic','免費。直接做閱讀題。'],
@@ -1522,8 +1524,8 @@ function viewStart(){
    ['IDP 免費練習題','https://ielts.idp.com/prepare/article-free-practice-tests','免費。另一個官方報名機構的題目來源，可交叉練習。'],
    ['IELTS 官方評分標準（教師指南 PDF）','https://ielts.org/cdn/ielts-guides/ielts-guide-for-teachers.pdf','免費。寫作與口說各評分項目的說明，用來自評。'],
    ['British Council 寫作 Task 2 評分標準','https://takeielts.britishcouncil.org/sites/default/files/IELTS_task_2_Writing_band_descriptors','免費。Task 2 的逐項評分說明。'],
-   ['BBC 6 Minute English','https://www.bbc.co.uk/learningenglish/features/6-minute-english','免費。每集有文字稿，適合每天的聽力與 shadowing。'],
-   ['TED','https://www.ted.com/','免費。可開英文字幕，週末聽力用。']];
+   ['被動聽力（英國腔）｜BBC 6 Minute English','https://www.bbc.co.uk/learningenglish/features/6-minute-english','免費。英國腔。可當被動聽力；每集有文字稿，適合每天的聽力與 shadowing。'],
+   ['被動聽力（美國腔為主）｜TED','https://www.ted.com/','免費。講者口音多元。可開英文字幕，週末聽力用。']];
   const lis=a=>a.map(x=>`<li>${esc(x)}</li>`).join('');
   app.innerHTML=`<div class="stt"><section class="skhead" style="--sk:var(--ok)"><h2>新手起點<span>Start here</span></h2><p class="lead">給目前約 Band 5、還沒做過完整模考的人。先看懂考什麼，再做一次起點診斷，之後每 2 週做一次完整模考，用紀錄看自己哪一科最需要補。</p>
   <blockquote>建議路徑：第 1 週用模式 1、2 各科做一份，填第一筆紀錄。第 2–3 週依最低的那一科練痛點卡。第 4 週做第一次完整模考，和第一筆比較。階段目標先看 6.0，再往 6.5 到 7.0。</blockquote></section>
