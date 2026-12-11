@@ -1,5 +1,145 @@
 [
  {
+  "date": "2026-12-11",
+  "topic": "Environment Design & Habits",
+  "title": "Make the Good Choice Easy",
+  "en": [
+   "Many of us believe that good habits depend on willpower. When we fail to read at night or keep checking our phones, we assume that we are simply weak. Yet our behaviour is shaped, far more than we notice, by what is within easy reach.",
+   "Think about an ordinary evening. You come home tired, the sofa is waiting and your phone is already in your hand. The book you meant to read is on a shelf in another room. In that moment, scrolling is not a carefully considered choice; it is just the shortest path.",
+   "You can change that path before you need any discipline. Leave the book on your pillow, fill a water bottle the night before, or charge your phone outside the bedroom. Each small adjustment makes the helpful action a little easier and the unhelpful one a little harder. You are not tricking yourself; you are giving your tired future self some support.",
+   "There will still be evenings when you ignore the book completely. That is normal, and one missed night does not erase your progress. Instead of blaming your character, look around and ask a gentler question: what made this so easy? Then move one object, close one door or prepare one thing. Change often begins with the room around you, long before it feels like a new version of yourself."
+  ],
+  "zh": [
+   "很多人相信，好習慣靠的是意志力。當我們晚上沒讀成書，或一直查看手機時，就認定自己只是不夠堅強。然而，伸手可及的東西對我們行為的影響，遠比我們察覺到的大。",
+   "想想一個平常的夜晚。你疲憊地回到家，沙發正等著你，手機早已握在手裡。你本來想讀的那本書，卻放在另一個房間的架子上。在那一刻，滑手機並不是深思熟慮的選擇，它只是最短的那條路。",
+   "在需要任何自律之前，你就可以先改變那條路。把書放在枕頭上、前一晚先裝好水壺，或是把手機放在臥室外充電。每一個小調整，都讓有益的行動變得容易一點，讓無益的行動變得麻煩一點。這不是在欺騙自己，而是在幫助未來那個疲憊的你。",
+   "總還是會有一些晚上，你完全不理那本書。這很正常，錯過一個晚上並不會抹去你的進步。與其責怪自己的性格，不如看看四周，問一個溫和一點的問題：是什麼讓這件事變得這麼容易？然後挪動一樣東西、關上一扇門，或準備好一件事。改變往往從你身邊的房間開始，遠在你覺得自己煥然一新之前。"
+  ],
+  "sent": [
+   [
+    [
+     "Many of us believe that good habits depend on willpower.",
+     "很多人相信，好習慣靠的是意志力。"
+    ],
+    [
+     "When we fail to read at night or keep checking our phones, we assume that we are simply weak.",
+     "當我們晚上沒讀成書，或一直查看手機時，就認定自己只是不夠堅強。"
+    ],
+    [
+     "Yet our behaviour is shaped, far more than we notice, by what is within easy reach.",
+     "然而，伸手可及的東西對我們行為的影響，遠比我們察覺到的大。"
+    ]
+   ],
+   [
+    [
+     "Think about an ordinary evening.",
+     "想想一個平常的夜晚。"
+    ],
+    [
+     "You come home tired, the sofa is waiting and your phone is already in your hand.",
+     "你疲憊地回到家，沙發正等著你，手機早已握在手裡。"
+    ],
+    [
+     "The book you meant to read is on a shelf in another room.",
+     "你本來想讀的那本書，卻放在另一個房間的架子上。"
+    ],
+    [
+     "In that moment, scrolling is not a carefully considered choice; it is just the shortest path.",
+     "在那一刻，滑手機並不是深思熟慮的選擇，它只是最短的那條路。"
+    ]
+   ],
+   [
+    [
+     "You can change that path before you need any discipline.",
+     "在需要任何自律之前，你就可以先改變那條路。"
+    ],
+    [
+     "Leave the book on your pillow, fill a water bottle the night before, or charge your phone outside the bedroom.",
+     "把書放在枕頭上、前一晚先裝好水壺，或是把手機放在臥室外充電。"
+    ],
+    [
+     "Each small adjustment makes the helpful action a little easier and the unhelpful one a little harder.",
+     "每一個小調整，都讓有益的行動變得容易一點，讓無益的行動變得麻煩一點。"
+    ],
+    [
+     "You are not tricking yourself; you are giving your tired future self some support.",
+     "這不是在欺騙自己，而是在幫助未來那個疲憊的你。"
+    ]
+   ],
+   [
+    [
+     "There will still be evenings when you ignore the book completely.",
+     "總還是會有一些晚上，你完全不理那本書。"
+    ],
+    [
+     "That is normal, and one missed night does not erase your progress.",
+     "這很正常，錯過一個晚上並不會抹去你的進步。"
+    ],
+    [
+     "Instead of blaming your character, look around and ask a gentler question: what made this so easy?",
+     "與其責怪自己的性格，不如看看四周，問一個溫和一點的問題：是什麼讓這件事變得這麼容易？"
+    ],
+    [
+     "Then move one object, close one door or prepare one thing.",
+     "然後挪動一樣東西、關上一扇門，或準備好一件事。"
+    ],
+    [
+     "Change often begins with the room around you, long before it feels like a new version of yourself.",
+     "改變往往從你身邊的房間開始，遠在你覺得自己煥然一新之前。"
+    ]
+   ]
+  ],
+  "vocab": [
+   [
+    "willpower",
+    "will（意志）＋power（力量）",
+    "意志力",
+    "It took a lot of willpower to skip the second slice of cake."
+   ],
+   [
+    "behaviour",
+    "be-（使成為）＋have（舉止）＋-iour（名詞字尾）",
+    "行為",
+    "The dog's behaviour changed when we moved house."
+   ],
+   [
+    "discipline",
+    "拉丁文 discipulus（學生）→ 訓練、紀律",
+    "自律；紀律",
+    "It takes discipline to get up early on a cold morning."
+   ],
+   [
+    "adjustment",
+    "ad-（朝向）＋just（正確）＋-ment（名詞字尾）",
+    "調整",
+    "I made a small adjustment to the height of my chair."
+   ],
+   [
+    "ignore",
+    "i-/in-（不）＋gnor（知道）",
+    "忽視",
+    "Please don't ignore that strange noise from the fridge."
+   ]
+  ],
+  "chunks": [
+   [
+    "be within easy reach",
+    "伸手可及",
+    "Healthy snacks should be within easy reach."
+   ],
+   [
+    "a carefully considered choice",
+    "經過深思熟慮的選擇",
+    "Choosing a university should be a carefully considered choice."
+   ],
+   [
+    "long before",
+    "遠在……之前",
+    "Children learn to speak long before they learn to write."
+   ]
+  ]
+ },
+ {
   "date": "2026-12-10",
   "topic": "Growth Mindset & Being a Beginner",
   "title": "The Courage to Be a Beginner",
