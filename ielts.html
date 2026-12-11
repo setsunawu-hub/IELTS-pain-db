@@ -1205,9 +1205,29 @@ const TECH={
  L:['Listening｜先讀逐字稿，再聽',['先看 transcript，查完所有生字。','大聲朗讀，標出可能連音、吞音的地方。','邊看逐字稿邊聽一遍，再關掉稿反覆聽到能辨認每個片語。','最後才做題。'],'先修正腦補的發音，讓耳朵認得單字實際的聲音。']};
 function techHtml(k){const t=TECH[k];return `<div class="panel dly" style="border-left:4px solid var(--${k})"><h3 style="margin-top:0">${esc(t[0])}</h3><ol>${t[1].map(i=>`<li>${esc(i)}</li>`).join('')}</ol><p class="note"><b>重點：</b>${esc(t[2])}</p></div>`;}
 function techPanel(){return `<h3 style="margin:18px 0 6px">逆向拆解高分範例，再自己重做</h3><p class="note">整理自 Threads 貼文，非 IELTS 官方資料。核心：用答案和範文當教材，拆出套路後主動重產出（說、寫、聽辨），不要被動刷題對答案。</p>${['S','R','W','L'].map(techHtml).join('')}`;}
+const QUICK={
+ line:'整套備考只抓一條線：<b>改述（paraphrase）</b>。輸入端要「認得出」換字（閱讀、聽力），輸出端要「用得出」換字（口說、寫作）。單字成對背：常見字 → 精準說法。',
+ moves:[
+  ['R','閱讀','定位 → 配對 → 排除',['先看題目圈定位詞（人名、數字、專有名詞）；選擇題圈「選項之間不同」的字。','回原文找同一個詞或它的同義替換，只精讀定位句與前後一句。','訂正時抄下「題目字 = 原文字」配對，並寫一句其他選項為什麼錯。','T/F/NG：有明確矛盾才是 FALSE，沒說到就是 NG。']],
+  ['L','聽力','放掉，不追',['播放前先預讀題目、預測詞性與字數限制。','聽漏就放掉，立刻跟上下一題。','訂正時：讀稿 → 找同義替換 → 大聲朗讀並標連音吞音 → 再聽到能辨認每個片語。','錯因分類：沒聽到、沒聽懂、拼字、單複數。']],
+  ['W','寫作','先對，再用範文換好',['Task 2 四段；一段只發展一個論點：Point → Explanation → Evidence → Link。','Task 1 只描述，不寫原因；一定要有概述。','兩個完整句不能只用逗號連：however、therefore 前面要用分號或句號。','範文只拆不背：每段留 3–5 個關鍵字，蓋住範文重寫，再對比換成更好的說法。']],
+  ['S','口說','直答 + 改述 + 3 片語',['DEAR：直答 → 原因 → 例子 → 感受（Part 1 用前三步，Part 3 四步）。','開口時把題目的常見字換成精準說法，不要照抄題目。','每個 Band 8 範例只挑 3 個可跨主題的片語，用自己的經歷重答並錄音。','評分看精準，不看艱深；換到搭配錯誤或意思跑掉會扣分。']]],
+ para:[['like','enjoy','Part 1'],['job','work','Part 1'],['place','destination','Part 2'],['visited','travelled to','Part 2'],['people','individuals','Part 3'],['move','relocate','Part 3'],['big cities','large urban areas','Part 3']],
+ daily:['改述 2 分鐘：拿一題口說題，把常見字改成精準說法。','主技能 8 分鐘：當天那一科做上面一招（閱讀配對、寫作重構、口說 3 片語、聽力讀稿朗讀）。','錯題 3 分鐘：寫一行「錯因＋下次怎麼做」。','回想 2 分鐘：遮住英文，看中文提示回想昨天的語塊與配對。'],
+ triage:[['看不懂題目或原文','詞彙或同義替換','抄配對，成對背'],['看懂但選錯','定位或範圍判斷','回頭標證據句，檢查範圍、歸屬、比較維度'],['聽得到但寫錯','拼字或單複數','建立自己的易錯字清單'],['句子對但分數低','句型或詞彙單一','用範文關鍵字重寫，換成更精準的說法'],['說到一半卡住','準備不足或詞彙不熟','用 DEAR 結構撐住，改述題目字爭取時間']]
+};
+function quickPanel(){
+  const q=QUICK;
+  return `<section class="panel" style="border-left:4px solid var(--pen)"><h3 style="margin-top:0">精華版：實戰速查</h3><p>${q.line}</p>`+
+  q.moves.map(m=>`<div style="margin:12px 0;border-left:3px solid var(--${m[0]});padding-left:10px"><b>${m[1]}｜${m[2]}</b><ul>${m[3].map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')+
+  `<h4 style="margin:14px 0 4px">改述對照（貼文範例）</h4><div class="scroll"><table class="tbl"><thead><tr><th>常見字</th><th>精準說法</th><th>用在</th></tr></thead><tbody>${q.para.map(r=>`<tr><th>${esc(r[0])}</th><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')}</tbody></table></div><p class="note">enjoy、work 不比 like、job 高級，價值在於沒有照抄題目字。</p>`+
+  `<h4 style="margin:14px 0 4px">每天 15 分鐘</h4><ol>${q.daily.map(i=>`<li>${esc(i)}</li>`).join('')}</ol>`+
+  `<h4 style="margin:14px 0 4px">錯題快速分流</h4><div class="scroll"><table class="tbl"><thead><tr><th>狀況</th><th>多半是</th><th>補法</th></tr></thead><tbody>${q.triage.map(r=>`<tr><th>${esc(r[0])}</th><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')}</tbody></table></div>`+
+  `<p class="note">整理自本站的作答技巧、備考重點，以及 Threads 貼文的內容摘要，非 IELTS 官方資料。</p></section>`;
+}
 function viewKeys(){
   const block=(name,x)=>`<p style="margin:14px 0 4px"><b>${name}</b>　${esc(x[0])}</p><ul>${x[1].map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`;
-  app.innerHTML=`<section class="skhead" style="--sk:var(--pen)"><h2>備考重點<span>Key Points</span></h2><p class="lead">四科各分短期衝刺與長期抗戰。整理自社群圖卡，非 IELTS 官方資料。</p></section>${KEYS.map(k=>`<div class="panel dly" style="border-left:4px solid var(--${k[0]})"><h3 style="margin-top:0">${k[1]}</h3>${block('短期衝刺',k[2])}${block('長期抗戰',k[3])}</div>`).join('')}<p class="note">大小寫：聽力與閱讀答案大小寫通常不影響得分，拼寫與單複數才要特別小心。</p>${techPanel()}`;
+  app.innerHTML=`<section class="skhead" style="--sk:var(--pen)"><h2>備考重點<span>Key Points</span></h2><p class="lead">四科各分短期衝刺與長期抗戰。整理自社群圖卡，非 IELTS 官方資料。</p></section>${quickPanel()}${KEYS.map(k=>`<div class="panel dly" style="border-left:4px solid var(--${k[0]})"><h3 style="margin-top:0">${k[1]}</h3>${block('短期衝刺',k[2])}${block('長期抗戰',k[3])}</div>`).join('')}<p class="note">大小寫：聽力與閱讀答案大小寫通常不影響得分，拼寫與單複數才要特別小心。</p>${techPanel()}`;
 }
 function viewSkill(s){
   const k=SK[s],F=FACTS[s];
