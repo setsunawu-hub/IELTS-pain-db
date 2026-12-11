@@ -1198,13 +1198,21 @@ const KEYS=[
    '發音：練正確率、弱讀、連音、語調。',
    '隨機抽考題，用「1+1 答題法」「心智圖」「AEC 答題法」把答案拉長、組織出層次（原圖卡未說明各法步驟）。',
    '平常看社會議題，練習產出自己的觀點。']]]];
+const TECH={
+ S:['Speaking｜從高分範文反推',['選一題，先看 Band 8 示範回答。','只挑 3 個好用片語，連同它的思路展開方式一起學。','拿開範文，用自己的經歷回答，但套用那 3 個片語。','錄音重聽；換下一題時，語境合適就繼續用同一批片語。'],'背「回答的方式」，不背答案；能跨 10 個主題的片語最值錢。'],
+ R:['Reading｜先看答案，再拆題目',['打開解答，逐題在文章中找出對應的定位句。','把題目與原文之間的同義替換配對記下，例如 rarely = on very few occasions。','說明其他選項為什麼錯。'],'精做 10 回，比只對答案刷 30 回學得更多，目的是摸清出題結構。'],
+ W:['Writing｜用關鍵字默寫重構範文',['讀一篇 Band 8 範文，每段濃縮成 3–5 個關鍵字。','蓋上範文，只看關鍵字自己重寫。','打開範文逐句對比，記下更好的表達，再重寫一次。'],'同一個觀點寫成 6 分和 8 分的差距，就是要學的東西。'],
+ L:['Listening｜先讀逐字稿，再聽',['先看 transcript，查完所有生字。','大聲朗讀，標出可能連音、吞音的地方。','邊看逐字稿邊聽一遍，再關掉稿反覆聽到能辨認每個片語。','最後才做題。'],'先修正腦補的發音，讓耳朵認得單字實際的聲音。']};
+function techHtml(k){const t=TECH[k];return `<div class="panel dly" style="border-left:4px solid var(--${k})"><h3 style="margin-top:0">${esc(t[0])}</h3><ol>${t[1].map(i=>`<li>${esc(i)}</li>`).join('')}</ol><p class="note"><b>重點：</b>${esc(t[2])}</p></div>`;}
+function techPanel(){return `<h3 style="margin:18px 0 6px">逆向拆解高分範例，再自己重做</h3><p class="note">整理自 Threads 貼文，非 IELTS 官方資料。核心：用答案和範文當教材，拆出套路後主動重產出（說、寫、聽辨），不要被動刷題對答案。</p>${['S','R','W','L'].map(techHtml).join('')}`;}
 function viewKeys(){
   const block=(name,x)=>`<p style="margin:14px 0 4px"><b>${name}</b>　${esc(x[0])}</p><ul>${x[1].map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`;
-  app.innerHTML=`<section class="skhead" style="--sk:var(--pen)"><h2>備考重點<span>Key Points</span></h2><p class="lead">四科各分短期衝刺與長期抗戰。整理自社群圖卡，非 IELTS 官方資料。</p></section>${KEYS.map(k=>`<div class="panel dly" style="border-left:4px solid var(--${k[0]})"><h3 style="margin-top:0">${k[1]}</h3>${block('短期衝刺',k[2])}${block('長期抗戰',k[3])}</div>`).join('')}<p class="note">大小寫：聽力與閱讀答案大小寫通常不影響得分，拼寫與單複數才要特別小心。</p>`;
+  app.innerHTML=`<section class="skhead" style="--sk:var(--pen)"><h2>備考重點<span>Key Points</span></h2><p class="lead">四科各分短期衝刺與長期抗戰。整理自社群圖卡，非 IELTS 官方資料。</p></section>${KEYS.map(k=>`<div class="panel dly" style="border-left:4px solid var(--${k[0]})"><h3 style="margin-top:0">${k[1]}</h3>${block('短期衝刺',k[2])}${block('長期抗戰',k[3])}</div>`).join('')}<p class="note">大小寫：聽力與閱讀答案大小寫通常不影響得分，拼寫與單複數才要特別小心。</p>${techPanel()}`;
 }
 function viewSkill(s){
   const k=SK[s],F=FACTS[s];
   app.innerHTML=`<section class="skhead" style="--sk:var(--${s})"><h2>${k.name}<span>${k.en}</span></h2><p class="lead">${F.lead}</p><dl class="facts">${F.rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl><blockquote>${F.tip}</blockquote>${s==='S'?'<p class="note" style="margin:10px 0 0"><a href="#bank">前往口說 Part 1 題庫（10 題，含計時練習）</a></p>':''}</section>${s==='S'?SPK_STRUCT+SPK_PHRASES:''}${filterBar(false)}`;
+  if(TECH[s])app.querySelector('.skhead').insertAdjacentHTML('afterend',techHtml(s));
   if(s==='L')app.querySelector('.skhead').insertAdjacentHTML('afterend',showsPanel());
   if(s==='R')app.querySelector('.skhead').insertAdjacentHTML('afterend',booksPanel());
   renderList(s);
