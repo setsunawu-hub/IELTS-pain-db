@@ -1152,6 +1152,11 @@ const SHOWS=[
  ['英國腔',[['柏捷頓家族：名門韻事 Bridgerton','英國腔＋優雅用字，但有成人情節'],['內政保鑣 Bodyguard','英國口音、政治與職場英文']]],
  ['議題素材',[['黑鏡 Black Mirror','科技、社會議題超豐富，口說素材庫'],['黑色孤兒 Orphan Black','科技、基因、倫理相關單字，適合進階學習']]],
  ['進階聽力',[['黑錢勝地 Ozark','語速快、劇情讚，適合挑戰進階聽力'],['大熊餐廳 The Bear','餐廳和職場英文超多，語速快']]]];
+const BOOKS=[
+ ['The Almanack of Naval Ravikant','Eric Jorgenson 編著｜主題：財富與幸福。整理 Naval Ravikant 的觀點，可累積工作、成長與身心健康類的口說與寫作想法。','https://navalmanack.com/','官網可免費線上閱讀，也能下載 PDF／ePub']];
+function booksPanel(){
+  return `<details class="panel res" open><summary><b>推薦閱讀</b></summary><ul>${BOOKS.map(b=>`<li><a href="${esc(b[2])}" target="_blank" rel="noopener"><b>${esc(b[0])}</b></a><br><span class="note">${esc(b[1])}</span><br><span class="note">${esc(b[3])}</span></li>`).join('')}</ul><p class="note">讀法：一次讀 1–2 頁，用一句英文寫下主旨，再挑 2 個語塊收進「我的複習單字」。</p></details>`;
+}
 function showsPanel(){
   return `<details class="panel res"><summary><b>追劇學英文：10 部影集</b></summary>${SHOWS.map(g=>`<p style="margin:12px 0 4px"><b>${g[0]}</b></p><ul>${g[1].map(x=>`<li><b>${esc(x[0])}</b><br><span class="note">${esc(x[1])}</span></li>`).join('')}</ul>`).join('')}<p class="note">看法：同一段 1–2 分鐘先開英文字幕看懂，再關字幕聽一次，挑 2–3 句跟讀。劇中俚語和粗口適合練聽力，不要搬進寫作。</p></details>`;
 }
@@ -1201,6 +1206,7 @@ function viewSkill(s){
   const k=SK[s],F=FACTS[s];
   app.innerHTML=`<section class="skhead" style="--sk:var(--${s})"><h2>${k.name}<span>${k.en}</span></h2><p class="lead">${F.lead}</p><dl class="facts">${F.rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl><blockquote>${F.tip}</blockquote>${s==='S'?'<p class="note" style="margin:10px 0 0"><a href="#bank">前往口說 Part 1 題庫（10 題，含計時練習）</a></p>':''}</section>${s==='S'?SPK_STRUCT+SPK_PHRASES:''}${filterBar(false)}`;
   if(s==='L')app.querySelector('.skhead').insertAdjacentHTML('afterend',showsPanel());
+  if(s==='R')app.querySelector('.skhead').insertAdjacentHTML('afterend',booksPanel());
   renderList(s);
 }
 function viewAll(){
