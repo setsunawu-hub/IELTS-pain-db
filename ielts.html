@@ -1137,7 +1137,7 @@ function viewHome(){
   <a class="newbar" href="#start" style="border-left-color:var(--ok)"><b>新手先看</b>新手起點：考試格式、模考怎麼做、模考紀錄、入門題與官方資源</a>
   <a class="newbar" href="#tasks" style="border-left-color:var(--pen)"><b>11/29 新增</b>每日任務：每天 08:30 的雅思任務完整存檔，可回顧題目與解答</a>
   <a class="newbar" href="#vocab" style="border-left-color:var(--W)"><b>11/28 新增</b>單字簿：每日 5 字（字根、雅思語塊、商業與日常例句），並連到完整單字簿與心智圖</a>
-  <a class="newbar" href="#idioms"><b>每天新增</b>慣用語：每天 15 個 Band 7.0 慣用語，附雅思例句與中文，可加入複習</a>
+  <a class="newbar" href="#idioms"><b>每天新增</b>慣用語：每天 8 個 Band 7.0 慣用語，附雅思例句與中文，可加入複習</a>
   <a class="newbar" href="#daily" style="border-left-color:var(--R)"><b>每天 09:00</b>每日一文：一篇英文短文，中文翻譯與單字點開才看得到</a>
   <a class="newbar" href="#bank"><b>11/28 新增</b>口說 Part 1 題庫 10 題：三步驟答法、實用句型、原創示範回答與計時練習</a>
   <a class="newbar" href="#study" style="border-left-color:var(--ok)"><b>11/28 新增</b>讀書方法互動區：番茄鐘滾動背誦、舒爾特方格、4-4-3 呼吸、睡前音頻</a>
@@ -1483,17 +1483,19 @@ function viewVocab(){
 }
 
 /* ===== 每日聽力 + 我的複習單字 ===== */
+const CLASS_DATES=[];
 const TIMETABLE=[
- ['週一','07:00 聽力（TED）','12:30 閱讀（IELTS Lab 1 篇）','17:00 寫作','22:00 口說','22:30 寫作'],
- ['週二','07:00 聽力（BBC）','12:30 閱讀','17:00 寫作','22:00 口說','22:30 寫作','23:30 IELTS Lilie'],
- ['週三','07:00 聽力（TED）','12:30 閱讀','17:00 寫作','22:00 口說','22:30 寫作','23:30 IELTS Lilie'],
- ['週四','07:00 聽力（BBC）','12:30 閱讀','17:00 寫作','22:00 口說','22:30 寫作','23:30 IELTS Lilie'],
- ['週五','07:00 聽力（TED）','12:30 閱讀','17:00 寫作','20:00 口說'],
- ['週六','09:00 聽力（IELTS Lab 1 個 section）','14:00 閱讀','20:00 口說','21:00 寫作','23:00 IELTS Lilie'],
- ['週日','綜合小測＋本週回顧']];
+ ['週一','07:00 聽力（TED）15 分','12:30 閱讀（IELTS Lab 1 篇）20 分','21:00 寫作 Task 1（含改寫 3 題、回想、錯題）30 分'],
+ ['週二（上課日）','07:00 聽力（BBC）15 分','晚上 10 分鐘：整理課堂筆記，寫 1 行錯題'],
+ ['週三','07:00 聽力（TED）15 分','12:30 閱讀 20 分','21:00 口說 Part 3（改述、3 個片語、回想、錯題）25 分'],
+ ['週四','07:00 聽力（BBC）15 分','12:30 閱讀 20 分','21:00 寫作 Task 2（含改寫 3 題、回想、錯題）30 分'],
+ ['週五','07:00 聽力（TED）15 分','12:30 閱讀 20 分','21:00 口說 Part 2（改述、3 個片語、回想、錯題）25 分'],
+ ['週六','09:00 聽力（IELTS Lab 1 個 section）40 分','20:00 檢討錯題＋寫作 Task 2 關鍵字重構 30 分'],
+ ['週日','綜合小測 10 題＋本週回顧 30 分（選讀：IELTS Lilie 一支影片）'],
+ ['另一堂課','日期不固定：當天比照週二，只做聽力 15 分＋晚上 10 分鐘整理筆記；日期寫進 CLASS_DATES']];
 function timetablePanel(){
   const today='週'+'日一二三四五六'[new Date().getDay()];
-  return `<div class="panel dly res"><h3 style="margin-top:0">我的時間表</h3>${TIMETABLE.map(r=>`<details${r[0]===today?' open':''}><summary><b>${r[0]}${r[0]===today?'（今天）':''}</b></summary><ul>${r.slice(1).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`).join('')}<p><a href="http://ieltslab.study/tw" target="_blank" rel="noopener">開啟 IELTS Lab</a>　<a href="https://www.youtube.com/results?search_query=IELTS+Lilie" target="_blank" rel="noopener">搜尋 IELTS Lilie</a></p></div>`;
+  return `<div class="panel dly res"><h3 style="margin-top:0">我的時間表</h3>${TIMETABLE.map(r=>`<details${r[0].startsWith(today)?' open':''}><summary><b>${r[0]}${r[0].startsWith(today)?'（今天）':''}</b></summary><ul>${r.slice(1).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`).join('')}<p><a href="http://ieltslab.study/tw" target="_blank" rel="noopener">開啟 IELTS Lab</a>　<a href="https://www.youtube.com/results?search_query=IELTS+Lilie" target="_blank" rel="noopener">搜尋 IELTS Lilie</a></p></div>`;
 }
 function listenCard(){
   const day=new Date().getDay();
@@ -2738,7 +2740,7 @@ function viewTasks(){
 }
 function viewIdioms(){
   const g=IDIOMS.map((d,di)=>`<div class="vday"><b>${esc(d.date)}</b><span>${d.items.length} 個 Band 7.0 慣用語</span></div>`+d.items.map((x,i)=>`<article class="vcard" style="border-left-color:var(--S)"><div class="vh"><span class="vw">${esc(x[0])}</span><span class="vz">${esc(x[1])}</span></div><div class="vrow"><b>例句</b><span>${esc(x[2])}<em>${esc(x[3])}</em></span></div><button type="button" class="btn2" style="margin-top:10px" data-act="my-addi" data-d="${di}" data-i="${i}">加入複習</button></article>`).join('')).join('');
-  app.innerHTML=`<section class="skhead" style="--sk:var(--S)"><h2>慣用語<span>Idioms</span></h2><p class="lead">每天 15 個 Band 7.0 常用慣用語，附口說與寫作都能用的雅思例句。慣用語要自然、適量地用，不要硬塞。</p></section>${g}`;
+  app.innerHTML=`<section class="skhead" style="--sk:var(--S)"><h2>慣用語<span>Idioms</span></h2><p class="lead">每天 8 個 Band 7.0 常用慣用語，附口說與寫作都能用的雅思例句。慣用語要自然、適量地用，不要硬塞。</p></section>${g}`;
 }
 /* 簽到小測驗：金幣、連續簽到、商店（資料只存在這個瀏覽器） */
 const CK_KEY='ielts-checkin-v1';
