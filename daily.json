@@ -1,5 +1,149 @@
 [
  {
+  "date": "2026-12-13",
+  "topic": "Asking for Help & Connection",
+  "title": "Letting Someone Help You",
+  "en": [
+   "Many capable people find it surprisingly hard to ask for help. They will stay up late, search for answers alone and insist that everything is fine. Somewhere along the way, they have learned that needing support is a sign of weakness. The result is a life that looks independent from the outside but feels lonely from within.",
+   "Psychologists have noticed that we often misjudge how others will react. We imagine that a friend will feel annoyed or think less of us. In reality, many people are glad to be asked, because helping makes them feel trusted and useful. Think of the last time someone came to you with a problem. You probably did not see a burden; you saw a person you cared about.",
+   "If asking feels uncomfortable, begin with something small and specific. Instead of saying that you are overwhelmed, you might ask a colleague to check one page of a report. You could ask a friend to listen for ten minutes without offering advice. A clear request is easier to answer, and it leaves the other person free to say no.",
+   "Accepting help does not mean handing over your whole life. You still make your own choices and do your own growing. You simply stop pretending that you must do it without anyone beside you. Today, notice one thing that feels heavy, and let someone hold a corner of it with you."
+  ],
+  "zh": [
+   "許多能幹的人出乎意料地難以開口求助。他們寧可熬夜、獨自找答案，並堅稱一切都很好。不知從何時起，他們學到了「需要支援就是軟弱」的觀念。結果是一種外表看來獨立、內心卻感到孤單的生活。",
+   "心理學家注意到，我們常常誤判別人會有什麼反應。我們想像朋友會覺得厭煩，或因此看輕我們。事實上，許多人很高興被請求幫忙，因為幫助別人讓他們覺得受到信任、自己有用。回想上一次有人帶著難題來找你的情景。你看到的大概不是一個負擔，而是一個你在乎的人。",
+   "如果開口讓你不自在，就從一件小而具體的事開始。與其說自己快被壓垮了，你可以請同事幫忙看一頁報告。你也可以請朋友聽你說十分鐘，不必給建議。清楚的請求比較容易回應，也讓對方能自在地拒絕。",
+   "接受幫助並不代表把整個人生交給別人。你仍然自己做選擇，也仍然靠自己成長。你只是不再假裝自己必須在沒有任何人陪伴下完成一切。今天，留意一件讓你覺得沉重的事，讓某個人和你一起分擔一角。"
+  ],
+  "sent": [
+   [
+    [
+     "Many capable people find it surprisingly hard to ask for help.",
+     "許多能幹的人出乎意料地難以開口求助。"
+    ],
+    [
+     "They will stay up late, search for answers alone and insist that everything is fine.",
+     "他們寧可熬夜、獨自找答案，並堅稱一切都很好。"
+    ],
+    [
+     "Somewhere along the way, they have learned that needing support is a sign of weakness.",
+     "不知從何時起，他們學到了「需要支援就是軟弱」的觀念。"
+    ],
+    [
+     "The result is a life that looks independent from the outside but feels lonely from within.",
+     "結果是一種外表看來獨立、內心卻感到孤單的生活。"
+    ]
+   ],
+   [
+    [
+     "Psychologists have noticed that we often misjudge how others will react.",
+     "心理學家注意到，我們常常誤判別人會有什麼反應。"
+    ],
+    [
+     "We imagine that a friend will feel annoyed or think less of us.",
+     "我們想像朋友會覺得厭煩，或因此看輕我們。"
+    ],
+    [
+     "In reality, many people are glad to be asked, because helping makes them feel trusted and useful.",
+     "事實上，許多人很高興被請求幫忙，因為幫助別人讓他們覺得受到信任、自己有用。"
+    ],
+    [
+     "Think of the last time someone came to you with a problem.",
+     "回想上一次有人帶著難題來找你的情景。"
+    ],
+    [
+     "You probably did not see a burden; you saw a person you cared about.",
+     "你看到的大概不是一個負擔，而是一個你在乎的人。"
+    ]
+   ],
+   [
+    [
+     "If asking feels uncomfortable, begin with something small and specific.",
+     "如果開口讓你不自在，就從一件小而具體的事開始。"
+    ],
+    [
+     "Instead of saying that you are overwhelmed, you might ask a colleague to check one page of a report.",
+     "與其說自己快被壓垮了，你可以請同事幫忙看一頁報告。"
+    ],
+    [
+     "You could ask a friend to listen for ten minutes without offering advice.",
+     "你也可以請朋友聽你說十分鐘，不必給建議。"
+    ],
+    [
+     "A clear request is easier to answer, and it leaves the other person free to say no.",
+     "清楚的請求比較容易回應，也讓對方能自在地拒絕。"
+    ]
+   ],
+   [
+    [
+     "Accepting help does not mean handing over your whole life.",
+     "接受幫助並不代表把整個人生交給別人。"
+    ],
+    [
+     "You still make your own choices and do your own growing.",
+     "你仍然自己做選擇，也仍然靠自己成長。"
+    ],
+    [
+     "You simply stop pretending that you must do it without anyone beside you.",
+     "你只是不再假裝自己必須在沒有任何人陪伴下完成一切。"
+    ],
+    [
+     "Today, notice one thing that feels heavy, and let someone hold a corner of it with you.",
+     "今天，留意一件讓你覺得沉重的事，讓某個人和你一起分擔一角。"
+    ]
+   ]
+  ],
+  "vocab": [
+   [
+    "independent",
+    "in-（不）＋depend（依賴）＋-ent（形容詞）",
+    "獨立的",
+    "She became more independent after moving out."
+   ],
+   [
+    "misjudge",
+    "mis-（錯誤）＋judge（判斷）",
+    "誤判",
+    "I often misjudge how long cooking takes."
+   ],
+   [
+    "uncomfortable",
+    "un-（不）＋comfort（舒適）＋-able（能……的）",
+    "不自在的",
+    "The silence made everyone uncomfortable."
+   ],
+   [
+    "overwhelmed",
+    "over-（超過）＋whelm（淹沒）＋-ed",
+    "不堪負荷的",
+    "He felt overwhelmed by all the emails."
+   ],
+   [
+    "specific",
+    "speci-（種類、外形）＋-fic（做成）",
+    "具體的",
+    "Please give me a specific time."
+   ]
+  ],
+  "chunks": [
+   [
+    "a sign of weakness",
+    "軟弱的表現",
+    "Admitting a mistake is not a sign of weakness."
+   ],
+   [
+    "think less of someone",
+    "看輕某人",
+    "No one will think less of you for asking a question."
+   ],
+   [
+    "leave someone free to do something",
+    "讓某人能自在地做某事",
+    "A polite request leaves people free to refuse."
+   ]
+  ]
+ },
+ {
   "date": "2026-12-12",
   "topic": "Journaling & Self-Understanding",
   "title": "Writing Your Way to Clarity",
