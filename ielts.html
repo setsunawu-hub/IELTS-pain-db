@@ -1282,9 +1282,19 @@ function emphPanel(){
    ['All that is required is …','All that is required is a little patience.','所需要的只是一點耐心。','表示「只需要」，可換成 All that is needed is …。']];
   return `<div class="panel dly" style="border-left:4px solid var(--W)"><h3 style="margin-top:0">五個強調句型（寫作・口說）</h3><ol>${R.map(r=>`<li style="margin-bottom:10px"><b>${r[0]}</b><br>${r[1]}<br><span class="note">${r[2]}<br>${r[3]}</span></li>`).join('')}</ol><p class="note">一篇 Task 2 用 1–2 句就夠，放在立場句或結論最有力。練習：換成今天的主題各造一句。</p></div>`;
 }
+function causePanel(){
+  const R=[
+   ['cause','A → B，最直接；證據明確時用','Untreated wastewater can cause serious illness.'],
+   ['lead to','A → B，適合寫連鎖影響','Rising rents may lead to longer commutes and less family time.'],
+   ['contribute to','A 只是原因之一','Constant phone notifications may contribute to poor concentration.'],
+   ['stem from','B ← A，主詞放結果','Much of this waste stems from confusing date labels.'],
+   ['result in','A → B，主詞是原因','Closing rural clinics could result in delayed treatment.'],
+   ['result from','B ← A，主詞是結果','Many workplace injuries result from inadequate training.']];
+  return `<div class="panel dly" style="border-left:4px solid var(--W)"><h3 style="margin-top:0">因果動詞：方向與力道（Task 2）</h3><p>整段都用 A causes B，看不出你對因果有多確定。先判斷證據多強，再選動詞。</p><div class="scroll"><table class="tbl"><thead><tr><th>動詞</th><th>方向與力道</th><th>例句</th></tr></thead><tbody>${R.map(r=>`<tr><th>${r[0]}</th><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</tbody></table></div><p class="note">不確定時加 may、can、could。Task 1 圖表題仍然不寫原因。</p><details><summary><b>小練習（3 題）</b></summary><ol><li>Traffic noise is one of several factors behind poor sleep.（改用 contribute to）</li><li>Poor diets result in many chronic diseases.（改用 result from）</li><li>Weak public transport is the source of heavy congestion.（改用 stem from）</li></ol><details><summary>參考答案</summary><ol><li>Traffic noise may contribute to poor sleep.</li><li>Many chronic diseases result from poor diets.</li><li>Heavy congestion stems from weak public transport.</li></ol></details></details><p class="note">整理自社群貼文的重點，例句另寫；非 IELTS 官方資料。</p></div>`;
+}
 function viewKeys(){
   const block=(name,x)=>`<p style="margin:14px 0 4px"><b>${name}</b>　${esc(x[0])}</p><ul>${x[1].map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`;
-  app.innerHTML=`<section class="skhead" style="--sk:var(--pen)"><h2>備考重點<span>Key Points</span></h2><p class="lead">四科各分短期衝刺與長期抗戰。整理自社群圖卡，非 IELTS 官方資料。</p></section>${quickPanel()}${emphPanel()}${guidePanel()}${KEYS.map(k=>`<div class="panel dly" style="border-left:4px solid var(--${k[0]})"><h3 style="margin-top:0">${k[1]}</h3>${block('短期衝刺',k[2])}${block('長期抗戰',k[3])}</div>`).join('')}<p class="note">大小寫：聽力與閱讀答案大小寫通常不影響得分，拼寫與單複數才要特別小心。</p>${techPanel()}`;
+  app.innerHTML=`<section class="skhead" style="--sk:var(--pen)"><h2>備考重點<span>Key Points</span></h2><p class="lead">四科各分短期衝刺與長期抗戰。整理自社群圖卡，非 IELTS 官方資料。</p></section>${quickPanel()}${emphPanel()}${causePanel()}${guidePanel()}${KEYS.map(k=>`<div class="panel dly" style="border-left:4px solid var(--${k[0]})"><h3 style="margin-top:0">${k[1]}</h3>${block('短期衝刺',k[2])}${block('長期抗戰',k[3])}</div>`).join('')}<p class="note">大小寫：聽力與閱讀答案大小寫通常不影響得分，拼寫與單複數才要特別小心。</p>${techPanel()}`;
 }
 function viewSkill(s){
   const k=SK[s],F=FACTS[s];
