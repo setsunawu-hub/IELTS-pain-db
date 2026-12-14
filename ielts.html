@@ -1235,9 +1235,47 @@ function quickPanel(){
   `<h4 style="margin:14px 0 4px">錯題快速分流</h4><div class="scroll"><table class="tbl"><thead><tr><th>狀況</th><th>多半是</th><th>補法</th></tr></thead><tbody>${q.triage.map(r=>`<tr><th>${esc(r[0])}</th><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')}</tbody></table></div>`+
   `<p class="note">整理自本站的作答技巧、備考重點，以及 Threads 貼文的內容摘要，非 IELTS 官方資料。</p></section>`;
 }
+function guidePanel(){
+  const a=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+  const sec=(t,items)=>`<details><summary><b>${t}</b></summary><ul>${items.map(i=>`<li>${i}</li>`).join('')}</ul></details>`;
+  return `<div class="panel dly" style="border-left:4px solid var(--ok)"><h3 style="margin-top:0">12 週備考全攻略（整理）</h3><p>先做限時模擬找起點 → 依三階段推進 → 每次錯題都弄懂原因再重練。點標題展開。</p>`+
+  sec('起點檢查與三階段',[
+   '起點：原文建議 CEFR B1 左右再開始衝刺；聽力、閱讀正確率不到一半，先補單字、文法與理解力，不要硬刷題。',
+   '第 1–4 週打底：B1–B2 核心字、文法、四科基本功、讀懂評分標準。',
+   '第 5–8 週強化：B2+ 單字、用劍橋題熟悉各題型；寫作和口說先練到能流暢產出。',
+   '第 9–12 週衝刺：每週至少 2 次嚴格限時模考，針對弱項補強，累積替換詞與好句。'])+
+  sec('聽力',[
+   '檢討七步：做題 → 訂正 → 讀錄音稿 → 找錯誤關鍵處 → 查字典 → 看稿聽 → 不看稿聽寫關鍵字。',
+   '填空注意拼字、大小寫、單複數；練英式發音、連音、弱讀。',
+   '看 YouTube 後闔上問自己：剛才講了什麼？用回想取代重看。可看 BBC Earth、The National Gallery。'])+
+  sec('閱讀',[
+   'Academic 閱讀要 7 分，40 題大約只能錯 8–10 題；T/F/NG 與 Matching Headings 先弄懂題型。',
+   '四步：計時 60 分鐘實戰（初學可先不計時）→ 訂正 → 找同義替換 → 只查影響作答的字。',
+   '冷僻專業名詞不必硬背；文法重點放在簡單句、複合句、複雜句、時態、語態與假設語氣。'])+
+  sec('寫作',[
+   'Task 2 約 250 字四段：引言約 30 字（背景＋立場）→ 主體兩段各約 100 字（主題句＋3–4 句支持）→ 結論約 30 字（重申立場，不加新論點）。',
+   'Task 1 學術組：改寫題目 → 大趨勢與極值 → 兩段細節比較；不寫個人結論。',
+   '電腦考沒有拼字檢查：注意半形標點、標點後空一格、分段與大小寫，平常就用打字練習。',
+   '不背萬用模板句（如 Every coin has two sides），改累積自己的句型庫。'])+
+  sec('口說',[
+   'Part 1 回答後多延伸一點；Part 2 用心智圖排兩分鐘的順序；Part 3 在觀點上加層次。',
+   '每天隨機抽題，錄 1.5–2 分鐘即興回答；可以把錄音交給 AI 給回饋，但不要背 AI 寫的答案。',
+   '原文提醒別用背好的開場句（例如 Well, that\'s an interesting question）。思考用語偶爾用即可，要換著說。'])+
+  sec('每天不到 1 小時怎麼排',[
+   '暖身縮短，保留約 45 分鐘實練，一次只專攻一科。',
+   '週一聽力、週二閱讀、週三單字、週四寫作、週五口說，週末複習＋1 次完整模考。',
+   '用計時器或番茄鐘、手機放遠；零碎時間複習單字。'])+
+  sec('資源與考試資訊',[
+   a('https://takeielts.britishcouncil.org/','British Council 免費模擬題')+'；'+a('https://ielts.idp.com/taiwan/results/how-ielts-is-marked','IDP 評分方式')+'。',
+   a('https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000','Oxford 3000／5000 單字表')+'；'+a('https://learnwithacupoftea.com/','一杯茶英文：寫作英打練習')+'。',
+   '劍橋雅思真題（Cambridge IELTS）：原文寫到劍 20，劍橋官方商店已列出 '+a('https://shop.cambridge.org/english/product/2700255600','IELTS 21')+'，買正版。',
+   '考試形式：原文稱台灣 2026 年 2 月起全面電腦考（未能向官方核實）。'+a('https://ielts.org/news-and-insights/updates-to-ielts-test-delivery','IELTS 官方公告')+'是 2026 年中起停紙筆考、時程依地區而異，部分地區可選手寫寫作；報名前向主辦單位確認。',
+   '報名費與日期看 '+a('https://www.britishcouncil.org.tw/exam/ielts/dates-fees-locations','British Council 台灣')+'。'])+
+  `<p class="note">整理自${a('https://leedsmayi.com/prepare_for_ielts_test/','里茲螞蟻〈雅思準備計畫表〉')}（補教業者文章，非 IELTS 官方資料；2026/12/14 整理）。付費課程與導購內容未收錄。</p></div>`;
+}
 function viewKeys(){
   const block=(name,x)=>`<p style="margin:14px 0 4px"><b>${name}</b>　${esc(x[0])}</p><ul>${x[1].map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`;
-  app.innerHTML=`<section class="skhead" style="--sk:var(--pen)"><h2>備考重點<span>Key Points</span></h2><p class="lead">四科各分短期衝刺與長期抗戰。整理自社群圖卡，非 IELTS 官方資料。</p></section>${quickPanel()}${KEYS.map(k=>`<div class="panel dly" style="border-left:4px solid var(--${k[0]})"><h3 style="margin-top:0">${k[1]}</h3>${block('短期衝刺',k[2])}${block('長期抗戰',k[3])}</div>`).join('')}<p class="note">大小寫：聽力與閱讀答案大小寫通常不影響得分，拼寫與單複數才要特別小心。</p>${techPanel()}`;
+  app.innerHTML=`<section class="skhead" style="--sk:var(--pen)"><h2>備考重點<span>Key Points</span></h2><p class="lead">四科各分短期衝刺與長期抗戰。整理自社群圖卡，非 IELTS 官方資料。</p></section>${quickPanel()}${guidePanel()}${KEYS.map(k=>`<div class="panel dly" style="border-left:4px solid var(--${k[0]})"><h3 style="margin-top:0">${k[1]}</h3>${block('短期衝刺',k[2])}${block('長期抗戰',k[3])}</div>`).join('')}<p class="note">大小寫：聽力與閱讀答案大小寫通常不影響得分，拼寫與單複數才要特別小心。</p>${techPanel()}`;
 }
 function viewSkill(s){
   const k=SK[s],F=FACTS[s];
