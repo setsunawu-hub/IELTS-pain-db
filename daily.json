@@ -1,5 +1,149 @@
 [
  {
+  "date": "2026-12-15",
+  "topic": "Naming Emotions & Self-Awareness",
+  "title": "Name What You Feel",
+  "en": [
+   "When someone asks how we are, we often answer \"fine\" or \"stressed\" without really checking. These words are convenient, but they cover a wide range of experiences. Disappointment, envy, loneliness and tiredness can all hide under the same label. If we cannot tell them apart, it is difficult to know what we actually need.",
+   "Psychologists use the term emotional granularity for the ability to describe feelings precisely. Research suggests that people who have it tend to cope with difficult moments more flexibly. A vague sense of feeling bad offers no direction. Realising that you feel left out, however, points towards a possible next step, such as contacting a friend.",
+   "You do not need a large vocabulary to begin. Once or twice a day, pause and ask what is going on inside you. Notice where you feel it in your body, then try two or three words that might fit. Irritated is not quite the same as hurt, and nervous is different from excited. If none of the words feels right, \"I am not sure yet\" is also an honest answer.",
+   "Naming a feeling will not make it disappear, and it is not meant to. What it can do is create a little space between the emotion and your reaction. In that space, you may decide to rest, to speak up or simply to wait. A feeling that has been heard often becomes easier to carry."
+  ],
+  "zh": [
+   "當別人問我們過得如何，我們常常沒有真正留意，就回答「還好」或「壓力很大」。這些詞很方便，卻涵蓋了非常多種不同的感受。失望、嫉妒、寂寞和疲倦，都可能藏在同一個標籤底下。如果分不清這些感受，就很難知道自己真正需要什麼。",
+   "心理學家用「情緒顆粒度」這個詞，來指精確描述感受的能力。研究顯示，具備這種能力的人，往往能更有彈性地應付難熬的時刻。一股說不清的「不舒服」，無法告訴我們該往哪裡走。然而，一旦發現自己是覺得被排除在外，下一步就有了方向，例如聯絡一位朋友。",
+   "開始練習並不需要很大的詞彙量。每天一兩次，停下來問問自己內心正在發生什麼。留意身體哪裡有感覺，再試兩三個可能貼切的詞。煩躁和受傷並不完全一樣，緊張和興奮也有所不同。如果沒有一個詞感覺對，「我還不確定」也是誠實的答案。",
+   "說出感受的名字不會讓它消失，這也不是它的用意。它能做到的，是在情緒和你的反應之間拉出一點空間。在那個空間裡，你可以決定休息、開口表達，或只是等一等。被聽見的感受，往往比較容易承受。"
+  ],
+  "sent": [
+   [
+    [
+     "When someone asks how we are, we often answer \"fine\" or \"stressed\" without really checking.",
+     "當別人問我們過得如何，我們常常沒有真正留意，就回答「還好」或「壓力很大」。"
+    ],
+    [
+     "These words are convenient, but they cover a wide range of experiences.",
+     "這些詞很方便，卻涵蓋了非常多種不同的感受。"
+    ],
+    [
+     "Disappointment, envy, loneliness and tiredness can all hide under the same label.",
+     "失望、嫉妒、寂寞和疲倦，都可能藏在同一個標籤底下。"
+    ],
+    [
+     "If we cannot tell them apart, it is difficult to know what we actually need.",
+     "如果分不清這些感受，就很難知道自己真正需要什麼。"
+    ]
+   ],
+   [
+    [
+     "Psychologists use the term emotional granularity for the ability to describe feelings precisely.",
+     "心理學家用「情緒顆粒度」這個詞，來指精確描述感受的能力。"
+    ],
+    [
+     "Research suggests that people who have it tend to cope with difficult moments more flexibly.",
+     "研究顯示，具備這種能力的人，往往能更有彈性地應付難熬的時刻。"
+    ],
+    [
+     "A vague sense of feeling bad offers no direction.",
+     "一股說不清的「不舒服」，無法告訴我們該往哪裡走。"
+    ],
+    [
+     "Realising that you feel left out, however, points towards a possible next step, such as contacting a friend.",
+     "然而，一旦發現自己是覺得被排除在外，下一步就有了方向，例如聯絡一位朋友。"
+    ]
+   ],
+   [
+    [
+     "You do not need a large vocabulary to begin.",
+     "開始練習並不需要很大的詞彙量。"
+    ],
+    [
+     "Once or twice a day, pause and ask what is going on inside you.",
+     "每天一兩次，停下來問問自己內心正在發生什麼。"
+    ],
+    [
+     "Notice where you feel it in your body, then try two or three words that might fit.",
+     "留意身體哪裡有感覺，再試兩三個可能貼切的詞。"
+    ],
+    [
+     "Irritated is not quite the same as hurt, and nervous is different from excited.",
+     "煩躁和受傷並不完全一樣，緊張和興奮也有所不同。"
+    ],
+    [
+     "If none of the words feels right, \"I am not sure yet\" is also an honest answer.",
+     "如果沒有一個詞感覺對，「我還不確定」也是誠實的答案。"
+    ]
+   ],
+   [
+    [
+     "Naming a feeling will not make it disappear, and it is not meant to.",
+     "說出感受的名字不會讓它消失，這也不是它的用意。"
+    ],
+    [
+     "What it can do is create a little space between the emotion and your reaction.",
+     "它能做到的，是在情緒和你的反應之間拉出一點空間。"
+    ],
+    [
+     "In that space, you may decide to rest, to speak up or simply to wait.",
+     "在那個空間裡，你可以決定休息、開口表達，或只是等一等。"
+    ],
+    [
+     "A feeling that has been heard often becomes easier to carry.",
+     "被聽見的感受，往往比較容易承受。"
+    ]
+   ]
+  ],
+  "vocab": [
+   [
+    "precisely",
+    "pre（事先）＋cis（切）＋-ly → 切得剛好地",
+    "精確地",
+    "Tell me precisely what time the bus leaves."
+   ],
+   [
+    "flexibly",
+    "flex（彎曲）＋-ible（能…的）＋-ly → 能彎地",
+    "有彈性地",
+    "Our team works flexibly when plans change."
+   ],
+   [
+    "vocabulary",
+    "voc（聲音、叫喚）＋-abulary（集合）→ 詞的集合",
+    "詞彙",
+    "Reading every day widens your vocabulary."
+   ],
+   [
+    "irritated",
+    "ir-/in-（向內）＋rit（刺激）＋-ated → 被刺到的",
+    "煩躁的",
+    "I felt irritated by the noise next door."
+   ],
+   [
+    "disappear",
+    "dis-（相反）＋appear（出現）→ 不再出現",
+    "消失",
+    "My headache began to disappear after lunch."
+   ]
+  ],
+  "chunks": [
+   [
+    "tell them apart",
+    "分辨出兩者",
+    "The twins look so alike that few people can tell them apart."
+   ],
+   [
+    "feel left out",
+    "覺得被排除在外",
+    "New students may feel left out during their first week."
+   ],
+   [
+    "speak up",
+    "開口表達意見",
+    "Employees should feel safe to speak up about heavy workloads."
+   ]
+  ]
+ },
+ {
   "date": "2026-12-14",
   "topic": "Self-Identity & Inner Narrative",
   "title": "Rewriting the Story You Tell Yourself",
