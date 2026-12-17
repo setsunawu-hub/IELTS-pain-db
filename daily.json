@@ -1,5 +1,149 @@
 [
  {
+  "date": "2026-12-17",
+  "topic": "Savouring & Noticing the Good",
+  "title": "Let the Good Moments Land",
+  "en": [
+   "You can get through a whole day of small pleasures and barely notice any of them. The coffee was warm, a friend sent a kind message, and the evening sky turned pink. Yet at bedtime, what you remember is the one awkward moment in a meeting. This is not a sign that you are ungrateful.",
+   "Many psychologists argue that our minds give more weight to problems than to pleasant events. It makes sense, because missing a danger could once cost far more than missing a sunset. The trouble is that this habit can follow us into ordinary, safe days. We scan for what went wrong and hurry past what went well.",
+   "One response is to practise savouring, which simply means staying with a good moment a little longer. When something pleasant happens, pause for two or three breaths. Name one detail you can see, hear or feel, such as the smell of rain or the sound of someone laughing. You might also tell another person about it, since sharing often brings the moment back.",
+   "Savouring will not erase a hard week, and it should not be used to pretend that everything is fine. It only makes room for the other half of the truth. Tonight, try to recall one good thing in detail before you reach for your phone. A life is not improved only by fixing what is broken. It also grows when we truly receive what is already there."
+  ],
+  "zh": [
+   "你可能度過了充滿小確幸的一整天，卻幾乎一個都沒注意到。咖啡是溫的，朋友傳來一則貼心的訊息，傍晚的天空變成粉紅色。然而到了睡前，你記得的卻是會議上那個尷尬的瞬間。這並不表示你不懂得感恩。",
+   "許多心理學家認為，我們的大腦對問題的重視程度高於愉快的事。這很合理，因為在過去，錯過危險的代價可能遠高於錯過一場日落。麻煩的是，這個習慣會跟著我們進入平凡又安全的日子。我們搜尋哪裡出了錯，卻匆匆略過哪些事進行得很順利。",
+   "一個回應方式是練習「品味當下」，意思就是在美好時刻多停留一下。當愉快的事發生時，停下來呼吸兩三次。說出一個你看到、聽到或感覺到的細節，例如雨的氣味或某個人的笑聲。你也可以告訴另一個人，因為分享常常能讓那個時刻重現。",
+   "品味當下無法抹掉辛苦的一週，也不該被用來假裝一切都很好。它只是替事實的另一半騰出空間。今晚，在伸手拿手機之前，試著仔細回想一件好事。生活並不是只靠修補壞掉的部分才能變好。當我們真正接住已經擁有的事物，生活也會跟著豐富起來。"
+  ],
+  "sent": [
+   [
+    [
+     "You can get through a whole day of small pleasures and barely notice any of them.",
+     "你可能度過了充滿小確幸的一整天，卻幾乎一個都沒注意到。"
+    ],
+    [
+     "The coffee was warm, a friend sent a kind message, and the evening sky turned pink.",
+     "咖啡是溫的，朋友傳來一則貼心的訊息，傍晚的天空變成粉紅色。"
+    ],
+    [
+     "Yet at bedtime, what you remember is the one awkward moment in a meeting.",
+     "然而到了睡前，你記得的卻是會議上那個尷尬的瞬間。"
+    ],
+    [
+     "This is not a sign that you are ungrateful.",
+     "這並不表示你不懂得感恩。"
+    ]
+   ],
+   [
+    [
+     "Many psychologists argue that our minds give more weight to problems than to pleasant events.",
+     "許多心理學家認為，我們的大腦對問題的重視程度高於愉快的事。"
+    ],
+    [
+     "It makes sense, because missing a danger could once cost far more than missing a sunset.",
+     "這很合理，因為在過去，錯過危險的代價可能遠高於錯過一場日落。"
+    ],
+    [
+     "The trouble is that this habit can follow us into ordinary, safe days.",
+     "麻煩的是，這個習慣會跟著我們進入平凡又安全的日子。"
+    ],
+    [
+     "We scan for what went wrong and hurry past what went well.",
+     "我們搜尋哪裡出了錯，卻匆匆略過哪些事進行得很順利。"
+    ]
+   ],
+   [
+    [
+     "One response is to practise savouring, which simply means staying with a good moment a little longer.",
+     "一個回應方式是練習「品味當下」，意思就是在美好時刻多停留一下。"
+    ],
+    [
+     "When something pleasant happens, pause for two or three breaths.",
+     "當愉快的事發生時，停下來呼吸兩三次。"
+    ],
+    [
+     "Name one detail you can see, hear or feel, such as the smell of rain or the sound of someone laughing.",
+     "說出一個你看到、聽到或感覺到的細節，例如雨的氣味或某個人的笑聲。"
+    ],
+    [
+     "You might also tell another person about it, since sharing often brings the moment back.",
+     "你也可以告訴另一個人，因為分享常常能讓那個時刻重現。"
+    ]
+   ],
+   [
+    [
+     "Savouring will not erase a hard week, and it should not be used to pretend that everything is fine.",
+     "品味當下無法抹掉辛苦的一週，也不該被用來假裝一切都很好。"
+    ],
+    [
+     "It only makes room for the other half of the truth.",
+     "它只是替事實的另一半騰出空間。"
+    ],
+    [
+     "Tonight, try to recall one good thing in detail before you reach for your phone.",
+     "今晚，在伸手拿手機之前，試著仔細回想一件好事。"
+    ],
+    [
+     "A life is not improved only by fixing what is broken.",
+     "生活並不是只靠修補壞掉的部分才能變好。"
+    ],
+    [
+     "It also grows when we truly receive what is already there.",
+     "當我們真正接住已經擁有的事物，生活也會跟著豐富起來。"
+    ]
+   ]
+  ],
+  "vocab": [
+   [
+    "gratitude",
+    "grat（愉悅、感謝）＋-itude（狀態）→ 感謝的狀態",
+    "感恩；感謝",
+    "She wrote a short note to show her gratitude."
+   ],
+   [
+    "ordinary",
+    "ordin（順序、常規）＋-ary → 照常規的",
+    "平凡的；普通的",
+    "It was an ordinary Tuesday until the sun came out."
+   ],
+   [
+    "pleasant",
+    "pleas（使喜悅）＋-ant → 令人喜悅的",
+    "令人愉快的",
+    "We had a pleasant walk after lunch."
+   ],
+   [
+    "recall",
+    "re-（回）＋call（呼喚）→ 喚回",
+    "回想起",
+    "I can't recall where I left my keys."
+   ],
+   [
+    "perspective",
+    "per-（穿透）＋spect（看）＋-ive → 看事情的方式",
+    "觀點；看事情的角度",
+    "A phone call with Mum gave me some perspective."
+   ]
+  ],
+  "chunks": [
+   [
+    "give more weight to",
+    "更重視",
+    "Employers often give more weight to experience than to grades."
+   ],
+   [
+    "stay with the moment",
+    "停留在當下",
+    "Try to stay with the moment before taking a photo."
+   ],
+   [
+    "make room for",
+    "為……騰出空間",
+    "Busy students should make room for rest."
+   ]
+  ]
+ },
+ {
   "date": "2026-12-16",
   "topic": "Fresh Starts & Beginning Again",
   "title": "Begin Again, Any Day",
