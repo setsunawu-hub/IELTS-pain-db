@@ -1,5 +1,153 @@
 [
  {
+  "date": "2026-12-19",
+  "topic": "Motivation & Enjoying the Process",
+  "title": "Falling in Love with the Process",
+  "en": [
+   "Many of us set goals as if life only begins at the finish line. We tell ourselves that we will relax once the exam is passed, the weight is lost or the promotion arrives. The trouble is that the finish line keeps moving. Each success is quickly replaced by a new target, and the satisfaction we expected lasts only a few days.",
+   "Psychologists suggest that people who enjoy the activity itself tend to keep going for longer. A runner who loves the quiet of early morning is less likely to quit than one who only wants a medal. This is not because the first runner cares less about results. Rather, the daily practice already gives them something worth having.",
+   "So how can we learn to enjoy the process? Start by noticing small details that you usually ignore, such as the rhythm of your breathing or the sound of a pen on paper. Next, define success for today in terms of effort, not outcome. For example, you might commit to studying for forty minutes instead of chasing a perfect score. When the day ends, ask yourself one question: what did I enjoy about this?",
+   "Of course, goals still matter. They give direction, and results are often worth celebrating. But a goal works best as a compass, not as a judge. If you can find even a little pleasure along the way, progress stops feeling like a debt you owe your future self. It becomes a part of your life now, and that is a far steadier reason to keep going."
+  ],
+  "zh": [
+   "我們許多人設定目標時，彷彿人生要到終點線才會開始。我們告訴自己，等考試通過、體重減下來或升遷到手，就可以放鬆了。問題是，終點線總是在移動。每一次的成功很快就被新的目標取代，我們期待的滿足感只維持幾天。",
+   "心理學家指出，享受活動本身的人往往能堅持得更久。喜歡清晨寧靜的跑者，比只想要獎牌的跑者更不容易放棄。這並不是因為前一位跑者比較不在乎結果。而是因為每天的練習本身，就已經給了他們值得擁有的東西。",
+   "那麼，我們要如何學會享受過程呢？先從留意你平常忽略的小細節開始，例如呼吸的節奏，或筆在紙上書寫的聲音。接著，用努力而不是結果來定義今天的成功。例如，你可以決定讀書四十分鐘，而不是追求滿分。一天結束時，問自己一個問題：這件事裡有什麼是我喜歡的？",
+   "當然，目標仍然重要。目標給予方向，而成果往往值得慶祝。但目標最好是當作指南針，而不是法官。如果你能在過程中找到哪怕一點點樂趣，進步就不再像是欠未來自己的一筆債。它會變成你當下生活的一部分，而這是一個穩固得多的堅持理由。"
+  ],
+  "sent": [
+   [
+    [
+     "Many of us set goals as if life only begins at the finish line.",
+     "我們許多人設定目標時，彷彿人生要到終點線才會開始。"
+    ],
+    [
+     "We tell ourselves that we will relax once the exam is passed, the weight is lost or the promotion arrives.",
+     "我們告訴自己，等考試通過、體重減下來或升遷到手，就可以放鬆了。"
+    ],
+    [
+     "The trouble is that the finish line keeps moving.",
+     "問題是，終點線總是在移動。"
+    ],
+    [
+     "Each success is quickly replaced by a new target, and the satisfaction we expected lasts only a few days.",
+     "每一次的成功很快就被新的目標取代，我們期待的滿足感只維持幾天。"
+    ]
+   ],
+   [
+    [
+     "Psychologists suggest that people who enjoy the activity itself tend to keep going for longer.",
+     "心理學家指出，享受活動本身的人往往能堅持得更久。"
+    ],
+    [
+     "A runner who loves the quiet of early morning is less likely to quit than one who only wants a medal.",
+     "喜歡清晨寧靜的跑者，比只想要獎牌的跑者更不容易放棄。"
+    ],
+    [
+     "This is not because the first runner cares less about results.",
+     "這並不是因為前一位跑者比較不在乎結果。"
+    ],
+    [
+     "Rather, the daily practice already gives them something worth having.",
+     "而是因為每天的練習本身，就已經給了他們值得擁有的東西。"
+    ]
+   ],
+   [
+    [
+     "So how can we learn to enjoy the process?",
+     "那麼，我們要如何學會享受過程呢？"
+    ],
+    [
+     "Start by noticing small details that you usually ignore, such as the rhythm of your breathing or the sound of a pen on paper.",
+     "先從留意你平常忽略的小細節開始，例如呼吸的節奏，或筆在紙上書寫的聲音。"
+    ],
+    [
+     "Next, define success for today in terms of effort, not outcome.",
+     "接著，用努力而不是結果來定義今天的成功。"
+    ],
+    [
+     "For example, you might commit to studying for forty minutes instead of chasing a perfect score.",
+     "例如，你可以決定讀書四十分鐘，而不是追求滿分。"
+    ],
+    [
+     "When the day ends, ask yourself one question: what did I enjoy about this?",
+     "一天結束時，問自己一個問題：這件事裡有什麼是我喜歡的？"
+    ]
+   ],
+   [
+    [
+     "Of course, goals still matter.",
+     "當然，目標仍然重要。"
+    ],
+    [
+     "They give direction, and results are often worth celebrating.",
+     "目標給予方向，而成果往往值得慶祝。"
+    ],
+    [
+     "But a goal works best as a compass, not as a judge.",
+     "但目標最好是當作指南針，而不是法官。"
+    ],
+    [
+     "If you can find even a little pleasure along the way, progress stops feeling like a debt you owe your future self.",
+     "如果你能在過程中找到哪怕一點點樂趣，進步就不再像是欠未來自己的一筆債。"
+    ],
+    [
+     "It becomes a part of your life now, and that is a far steadier reason to keep going.",
+     "它會變成你當下生活的一部分，而這是一個穩固得多的堅持理由。"
+    ]
+   ]
+  ],
+  "vocab": [
+   [
+    "satisfaction",
+    "satis-（足夠）＋fact（做）＋-ion（名詞）→ 做到足夠 → 滿足",
+    "滿足感",
+    "There is a quiet satisfaction in finishing a long book."
+   ],
+   [
+    "outcome",
+    "out-（出來）＋come（來）→ 結果走出來的樣子",
+    "結果；成果",
+    "The outcome of the interview surprised everyone."
+   ],
+   [
+    "define",
+    "de-（完全）＋fin（界限）＋-e → 劃出界限 → 定義",
+    "定義；明確界定",
+    "Let's define what a good week looks like for us."
+   ],
+   [
+    "psychologist",
+    "psycho-（心靈）＋log（研究）＋-ist（人）→ 研究心靈的人",
+    "心理學家",
+    "A psychologist spoke at the school about sleep habits."
+   ],
+   [
+    "debt",
+    "de-（離開）＋hab（擁有）→ 該還出去的東西 → 債",
+    "債務；虧欠",
+    "I felt I owed my friend a debt of thanks."
+   ]
+  ],
+  "chunks": [
+   [
+    "in terms of",
+    "就……而言",
+    "Schools often measure progress in terms of exam results."
+   ],
+   [
+    "tend to keep going",
+    "往往能持續下去",
+    "People who enjoy their routine tend to keep going for longer."
+   ],
+   [
+    "along the way",
+    "一路上；在過程中",
+    "Learners inevitably make mistakes along the way."
+   ]
+  ]
+ },
+ {
   "date": "2026-12-18",
   "topic": "Uncertainty & Letting Go of Control",
   "title": "Living with Not Knowing Yet",
