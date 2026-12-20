@@ -1,5 +1,149 @@
 [
  {
+  "date": "2026-12-20",
+  "topic": "Handling Criticism",
+  "title": "Hearing Criticism Without Falling Apart",
+  "en": [
+   "Few things ruin an afternoon like a critical comment from someone we respect. Our hearts speed up, our faces grow warm, and we start composing a defence before the other person has finished speaking. This reaction is not a sign of weakness. Researchers note that the brain treats social disapproval as a genuine threat, so the urge to protect ourselves is almost automatic.",
+   "The problem is that a defensive mind hears very little. When we are busy protecting our pride, we miss the useful part of the message, which is often small and specific. A manager who says that your report was hard to follow is not saying that you are a poor employee. Yet many of us quietly turn the first statement into the second.",
+   "A calmer response can be learned in three steps. First, pause and breathe out slowly before you reply, even if it only takes five seconds. Second, ask one clarifying question, such as 'Which part was unclear?', so that the comment becomes concrete. Third, write down only what you can act on and set the rest aside. Some feedback is simply unfair, and you are allowed to let it go.",
+   "Over time, this habit changes how criticism feels. Instead of a verdict on your worth, it becomes information, a little like a map that shows where the road is rough. You will still feel a sting now and then, and that is normal. But when you can say, 'Thank you, I will think about that', you protect both the relationship and your own growth."
+  ],
+  "zh": [
+   "很少有事情比我們尊敬的人說出一句批評更能毀掉一個下午。我們心跳加快、臉頰發熱，在對方還沒說完之前，就已經開始在腦中組織辯解。這種反應並不是軟弱的表現。研究者指出，大腦會把社會性的不認同視為真實的威脅，因此想保護自己的衝動幾乎是自動出現的。",
+   "問題在於，一顆防衛中的心幾乎什麼也聽不進去。當我們忙著保護自尊時，就會錯過訊息中有用的部分，而那部分往往又小又具體。主管說你的報告不容易看懂，並不等於在說你是個差勁的員工。然而我們許多人會在心裡默默把前一句變成後一句。",
+   "更冷靜的回應方式，可以透過三個步驟學會。第一，回應之前先停下來慢慢吐氣，即使只需要五秒鐘。第二，問一個釐清的問題，例如「哪個部分不清楚？」，讓這句評論變得具體。第三，只寫下你可以採取行動的部分，其餘的先放到一邊。有些回饋就是不公平，你也可以選擇放下它。",
+   "隨著時間過去，這個習慣會改變批評帶給你的感受。它不再是對你價值的判決，而是一種資訊，有點像一張標示出哪段路崎嶇難行的地圖。你偶爾還是會感到刺痛，那很正常。但當你能說出「謝謝你，我會好好想想」時，你同時保護了這段關係和自己的成長。"
+  ],
+  "sent": [
+   [
+    [
+     "Few things ruin an afternoon like a critical comment from someone we respect.",
+     "很少有事情比我們尊敬的人說出一句批評更能毀掉一個下午。"
+    ],
+    [
+     "Our hearts speed up, our faces grow warm, and we start composing a defence before the other person has finished speaking.",
+     "我們心跳加快、臉頰發熱，在對方還沒說完之前，就已經開始在腦中組織辯解。"
+    ],
+    [
+     "This reaction is not a sign of weakness.",
+     "這種反應並不是軟弱的表現。"
+    ],
+    [
+     "Researchers note that the brain treats social disapproval as a genuine threat, so the urge to protect ourselves is almost automatic.",
+     "研究者指出，大腦會把社會性的不認同視為真實的威脅，因此想保護自己的衝動幾乎是自動出現的。"
+    ]
+   ],
+   [
+    [
+     "The problem is that a defensive mind hears very little.",
+     "問題在於，一顆防衛中的心幾乎什麼也聽不進去。"
+    ],
+    [
+     "When we are busy protecting our pride, we miss the useful part of the message, which is often small and specific.",
+     "當我們忙著保護自尊時，就會錯過訊息中有用的部分，而那部分往往又小又具體。"
+    ],
+    [
+     "A manager who says that your report was hard to follow is not saying that you are a poor employee.",
+     "主管說你的報告不容易看懂，並不等於在說你是個差勁的員工。"
+    ],
+    [
+     "Yet many of us quietly turn the first statement into the second.",
+     "然而我們許多人會在心裡默默把前一句變成後一句。"
+    ]
+   ],
+   [
+    [
+     "A calmer response can be learned in three steps.",
+     "更冷靜的回應方式，可以透過三個步驟學會。"
+    ],
+    [
+     "First, pause and breathe out slowly before you reply, even if it only takes five seconds.",
+     "第一，回應之前先停下來慢慢吐氣，即使只需要五秒鐘。"
+    ],
+    [
+     "Second, ask one clarifying question, such as 'Which part was unclear?', so that the comment becomes concrete.",
+     "第二，問一個釐清的問題，例如「哪個部分不清楚？」，讓這句評論變得具體。"
+    ],
+    [
+     "Third, write down only what you can act on and set the rest aside.",
+     "第三，只寫下你可以採取行動的部分，其餘的先放到一邊。"
+    ],
+    [
+     "Some feedback is simply unfair, and you are allowed to let it go.",
+     "有些回饋就是不公平，你也可以選擇放下它。"
+    ]
+   ],
+   [
+    [
+     "Over time, this habit changes how criticism feels.",
+     "隨著時間過去，這個習慣會改變批評帶給你的感受。"
+    ],
+    [
+     "Instead of a verdict on your worth, it becomes information, a little like a map that shows where the road is rough.",
+     "它不再是對你價值的判決，而是一種資訊，有點像一張標示出哪段路崎嶇難行的地圖。"
+    ],
+    [
+     "You will still feel a sting now and then, and that is normal.",
+     "你偶爾還是會感到刺痛，那很正常。"
+    ],
+    [
+     "But when you can say, 'Thank you, I will think about that', you protect both the relationship and your own growth.",
+     "但當你能說出「謝謝你，我會好好想想」時，你同時保護了這段關係和自己的成長。"
+    ]
+   ]
+  ],
+  "vocab": [
+   [
+    "defensive",
+    "de-（向下、away）＋fens（打擊）＋-ive（形容詞）→ 擋開打擊的 → 防衛的",
+    "防衛的；自我保護的",
+    "He became defensive as soon as we asked about the missing file."
+   ],
+   [
+    "constructive",
+    "con-（一起）＋struct（建造）＋-ive（形容詞）→ 能建設的 → 有建設性的",
+    "有建設性的",
+    "Her constructive comments helped me improve the essay."
+   ],
+   [
+    "clarify",
+    "clar（清楚）＋-ify（使成為）→ 使清楚",
+    "釐清；澄清",
+    "Could you clarify what you mean by 'soon'?"
+   ],
+   [
+    "objective",
+    "ob-（向著）＋ject（投擲）＋-ive（形容詞）→ 擺在眼前的 → 客觀的",
+    "客觀的；目標",
+    "It is hard to stay objective when the work is your own."
+   ],
+   [
+    "resilient",
+    "re-（回）＋sil（跳）＋-ient（形容詞）→ 能彈回來的 → 有韌性的",
+    "有韌性的；能迅速恢復的",
+    "Resilient people recover quickly from a harsh review."
+   ]
+  ],
+  "chunks": [
+   [
+    "take criticism personally",
+    "把批評當成針對個人",
+    "Try not to take criticism personally; it is usually about the work."
+   ],
+   [
+    "act on feedback",
+    "根據回饋採取行動",
+    "The team acted on feedback and simplified the form."
+   ],
+   [
+    "set something aside",
+    "把某事先放一邊",
+    "She set her disappointment aside and focused on the next draft."
+   ]
+  ]
+ },
+ {
   "date": "2026-12-19",
   "topic": "Motivation & Enjoying the Process",
   "title": "Falling in Love with the Process",
