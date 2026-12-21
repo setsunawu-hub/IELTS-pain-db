@@ -1,5 +1,145 @@
 [
  {
+  "date": "2026-12-21",
+  "topic": "Year-End Reflection & Self-Kindness",
+  "title": "Looking Back Without Keeping Score",
+  "en": [
+   "Late December has a way of turning us into strict examiners. We open last January's list of goals and count the ones that are still unfinished. The language course stopped in April, the running plan lasted three weeks, and the savings target now looks almost funny. Within minutes, a whole year can shrink into a single word: failure.",
+   "Yet a list written twelve months ago was made by someone who could not see what was coming. That person did not know about the busy season at work, the family member who needed help, or the weeks when simply getting through the day took real effort. Judging the year only by the plan ignores everything the plan failed to predict.",
+   "A gentler review asks different questions. What did I handle that I once thought I could not? Which habit survived, even in a smaller form? Who did I become a little closer to? Writing down three honest answers takes perhaps ten minutes, and it often reveals progress that a checklist cannot show.",
+   "None of this means abandoning ambition. You can still admit that some things did not work and decide what to try next. The difference lies in the tone. Speak to yourself as you would to a friend who had carried a heavy year, and then choose one small intention for the next one."
+  ],
+  "zh": [
+   "十二月下旬總有辦法讓我們變成嚴格的考官。我們打開今年一月列下的目標清單，數著那些還沒完成的項目。語言課程在四月就停了，跑步計畫只撐了三週，存錢目標現在看來簡直有點好笑。短短幾分鐘內，一整年就可能被縮成一個詞：失敗。",
+   "然而，十二個月前寫下清單的那個人，根本看不到後來會發生什麼事。那個人不知道工作會有旺季、家人會需要幫忙，也不知道有幾週光是把一天過完就很費力。只用計畫來評斷這一年，等於忽略了計畫沒能預料到的一切。",
+   "比較溫和的回顧會問不一樣的問題。有哪些事我曾以為自己做不到，後來卻處理好了？哪個習慣留了下來，即使規模變小了？我和誰又更親近了一點？寫下三個誠實的答案大約只要十分鐘，卻常能看見清單顯示不出的進步。",
+   "這一切並不代表要放棄抱負。你依然可以承認有些事行不通，並決定接下來要試什麼。差別在於語氣。像對一位扛過沉重一年的朋友那樣對自己說話，然後為下一年選一個小小的目標。"
+  ],
+  "sent": [
+   [
+    [
+     "Late December has a way of turning us into strict examiners.",
+     "十二月下旬總有辦法讓我們變成嚴格的考官。"
+    ],
+    [
+     "We open last January's list of goals and count the ones that are still unfinished.",
+     "我們打開今年一月列下的目標清單，數著那些還沒完成的項目。"
+    ],
+    [
+     "The language course stopped in April, the running plan lasted three weeks, and the savings target now looks almost funny.",
+     "語言課程在四月就停了，跑步計畫只撐了三週，存錢目標現在看來簡直有點好笑。"
+    ],
+    [
+     "Within minutes, a whole year can shrink into a single word: failure.",
+     "短短幾分鐘內，一整年就可能被縮成一個詞：失敗。"
+    ]
+   ],
+   [
+    [
+     "Yet a list written twelve months ago was made by someone who could not see what was coming.",
+     "然而，十二個月前寫下清單的那個人，根本看不到後來會發生什麼事。"
+    ],
+    [
+     "That person did not know about the busy season at work, the family member who needed help, or the weeks when simply getting through the day took real effort.",
+     "那個人不知道工作會有旺季、家人會需要幫忙，也不知道有幾週光是把一天過完就很費力。"
+    ],
+    [
+     "Judging the year only by the plan ignores everything the plan failed to predict.",
+     "只用計畫來評斷這一年，等於忽略了計畫沒能預料到的一切。"
+    ]
+   ],
+   [
+    [
+     "A gentler review asks different questions.",
+     "比較溫和的回顧會問不一樣的問題。"
+    ],
+    [
+     "What did I handle that I once thought I could not?",
+     "有哪些事我曾以為自己做不到，後來卻處理好了？"
+    ],
+    [
+     "Which habit survived, even in a smaller form?",
+     "哪個習慣留了下來，即使規模變小了？"
+    ],
+    [
+     "Who did I become a little closer to?",
+     "我和誰又更親近了一點？"
+    ],
+    [
+     "Writing down three honest answers takes perhaps ten minutes, and it often reveals progress that a checklist cannot show.",
+     "寫下三個誠實的答案大約只要十分鐘，卻常能看見清單顯示不出的進步。"
+    ]
+   ],
+   [
+    [
+     "None of this means abandoning ambition.",
+     "這一切並不代表要放棄抱負。"
+    ],
+    [
+     "You can still admit that some things did not work and decide what to try next.",
+     "你依然可以承認有些事行不通，並決定接下來要試什麼。"
+    ],
+    [
+     "The difference lies in the tone.",
+     "差別在於語氣。"
+    ],
+    [
+     "Speak to yourself as you would to a friend who had carried a heavy year, and then choose one small intention for the next one.",
+     "像對一位扛過沉重一年的朋友那樣對自己說話，然後為下一年選一個小小的目標。"
+    ]
+   ]
+  ],
+  "vocab": [
+   [
+    "examiner",
+    "examine（拉丁語 examinare 稱量、檢查）＋-er（人）",
+    "考官；審查者",
+    "The examiner asked me to speak a little louder."
+   ],
+   [
+    "predict",
+    "pre-（預先）＋dict（說）",
+    "預測",
+    "Nobody can predict exactly how the week will go."
+   ],
+   [
+    "reveal",
+    "re-（反向）＋vel（面紗）→ 揭開面紗",
+    "揭露；顯示",
+    "The photos reveal how much the garden has changed."
+   ],
+   [
+    "ambition",
+    "ambi-（四處）＋it（走）＋-ion → 四處奔走拉票 → 抱負",
+    "抱負；雄心",
+    "Her ambition is to open a small bakery."
+   ],
+   [
+    "intention",
+    "in-（朝向）＋tend（伸展）＋-ion → 心朝向的方向",
+    "意圖；打算",
+    "My intention is to read before bed."
+   ]
+  ],
+  "chunks": [
+   [
+    "get through the day",
+    "撐過一天",
+    "A short walk at lunchtime helps me get through the day."
+   ],
+   [
+    "in a smaller form",
+    "以較小的規模",
+    "My reading habit continued in a smaller form during the exam period."
+   ],
+   [
+    "carry a heavy year",
+    "扛過沉重的一年",
+    "Many carers have carried a heavy year and deserve proper support."
+   ]
+  ]
+ },
+ {
   "date": "2026-12-20",
   "topic": "Handling Criticism",
   "title": "Hearing Criticism Without Falling Apart",
