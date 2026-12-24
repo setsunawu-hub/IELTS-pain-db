@@ -1,5 +1,153 @@
 [
  {
+  "date": "2026-12-24",
+  "topic": "Curiosity & Lifelong Learning",
+  "title": "Staying Curious as an Adult",
+  "en": [
+   "When we were children, we asked questions all day long. Why is the sky blue? Where does the rain go? Somewhere along the way, many of us stopped asking. We learned that questions can sound silly, and that having answers makes us look capable. As adults, we often trade wonder for efficiency, and life slowly turns into a list of tasks.",
+   "Curiosity, however, is not a childish habit that we must outgrow. Research suggests that curious people tend to feel more engaged at work and more satisfied in their relationships. The reason is simple: when we are genuinely interested in something, our attention is fully there. We stop worrying about how we look and start noticing what is actually in front of us.",
+   "Becoming curious again does not require a new degree or a free afternoon. You can begin by asking one more question in an ordinary conversation, or by reading about a subject that has nothing to do with your job. Try following a small interest for a week, such as how bread rises or why old buildings are built the way they are. The goal is not to become an expert; it is to remember how it feels to want to know.",
+   "It also helps to accept that not knowing is a perfectly comfortable place to start. If you wait until you feel qualified, you may wait forever. A curious mind is more like a window than a locked room, because it lets new ideas in. So today, pick one thing you have always wondered about, and spend ten minutes finding out."
+  ],
+  "zh": [
+   "小時候，我們整天都在問問題。天空為什麼是藍色的？雨水都去哪裡了？不知從什麼時候起，我們許多人不再發問了。我們學到問題可能聽起來很傻，而有答案才讓我們顯得有能力。成年之後，我們常常拿驚奇感去換效率，生活慢慢變成一張待辦清單。",
+   "然而，好奇心並不是我們非得長大後就丟棄的幼稚習慣。研究顯示，好奇的人往往在工作上更投入，對自己的人際關係也更滿意。原因很簡單：當我們真正對某件事感興趣時，注意力就會完全在那裡。我們不再擔心自己看起來如何，開始留意眼前真正存在的東西。",
+   "重新變得好奇，不需要新的學位，也不需要一整個空閒的下午。你可以從在平常的對話裡多問一個問題開始，或是讀一讀與你的工作毫無關係的主題。試著花一個星期追隨一個小小的興趣，例如麵包為什麼會膨脹，或老建築為什麼是現在這種蓋法。目標不是成為專家，而是想起「渴望知道」是什麼感覺。",
+   "接受「不知道」是一個完全可以安心的起點，也會有幫助。如果你等到自己覺得夠格才開始，可能永遠都等不到。好奇的心更像一扇窗，而不是一間上鎖的房間，因為它讓新的想法進得來。所以今天，挑一件你一直好奇的事，花十分鐘去弄清楚。"
+  ],
+  "sent": [
+   [
+    [
+     "When we were children, we asked questions all day long.",
+     "小時候，我們整天都在問問題。"
+    ],
+    [
+     "Why is the sky blue?",
+     "天空為什麼是藍色的？"
+    ],
+    [
+     "Where does the rain go?",
+     "雨水都去哪裡了？"
+    ],
+    [
+     "Somewhere along the way, many of us stopped asking.",
+     "不知從什麼時候起，我們許多人不再發問了。"
+    ],
+    [
+     "We learned that questions can sound silly, and that having answers makes us look capable.",
+     "我們學到問題可能聽起來很傻，而有答案才讓我們顯得有能力。"
+    ],
+    [
+     "As adults, we often trade wonder for efficiency, and life slowly turns into a list of tasks.",
+     "成年之後，我們常常拿驚奇感去換效率，生活慢慢變成一張待辦清單。"
+    ]
+   ],
+   [
+    [
+     "Curiosity, however, is not a childish habit that we must outgrow.",
+     "然而，好奇心並不是我們非得長大後就丟棄的幼稚習慣。"
+    ],
+    [
+     "Research suggests that curious people tend to feel more engaged at work and more satisfied in their relationships.",
+     "研究顯示，好奇的人往往在工作上更投入，對自己的人際關係也更滿意。"
+    ],
+    [
+     "The reason is simple: when we are genuinely interested in something, our attention is fully there.",
+     "原因很簡單：當我們真正對某件事感興趣時，注意力就會完全在那裡。"
+    ],
+    [
+     "We stop worrying about how we look and start noticing what is actually in front of us.",
+     "我們不再擔心自己看起來如何，開始留意眼前真正存在的東西。"
+    ]
+   ],
+   [
+    [
+     "Becoming curious again does not require a new degree or a free afternoon.",
+     "重新變得好奇，不需要新的學位，也不需要一整個空閒的下午。"
+    ],
+    [
+     "You can begin by asking one more question in an ordinary conversation, or by reading about a subject that has nothing to do with your job.",
+     "你可以從在平常的對話裡多問一個問題開始，或是讀一讀與你的工作毫無關係的主題。"
+    ],
+    [
+     "Try following a small interest for a week, such as how bread rises or why old buildings are built the way they are.",
+     "試著花一個星期追隨一個小小的興趣，例如麵包為什麼會膨脹，或老建築為什麼是現在這種蓋法。"
+    ],
+    [
+     "The goal is not to become an expert; it is to remember how it feels to want to know.",
+     "目標不是成為專家，而是想起「渴望知道」是什麼感覺。"
+    ]
+   ],
+   [
+    [
+     "It also helps to accept that not knowing is a perfectly comfortable place to start.",
+     "接受「不知道」是一個完全可以安心的起點，也會有幫助。"
+    ],
+    [
+     "If you wait until you feel qualified, you may wait forever.",
+     "如果你等到自己覺得夠格才開始，可能永遠都等不到。"
+    ],
+    [
+     "A curious mind is more like a window than a locked room, because it lets new ideas in.",
+     "好奇的心更像一扇窗，而不是一間上鎖的房間，因為它讓新的想法進得來。"
+    ],
+    [
+     "So today, pick one thing you have always wondered about, and spend ten minutes finding out.",
+     "所以今天，挑一件你一直好奇的事，花十分鐘去弄清楚。"
+    ]
+   ]
+  ],
+  "vocab": [
+   [
+    "outgrow",
+    "out-（超過）＋grow（成長）",
+    "長大後不再……、因成長而不再適合",
+    "Most children outgrow their fear of the dark by the age of seven."
+   ],
+   [
+    "engaged",
+    "en-（使）＋gage（承諾、抵押）＋-ed → 被牽引進去",
+    "投入的、專注的",
+    "The students were fully engaged in the group project."
+   ],
+   [
+    "genuinely",
+    "genu（天生的）＋-ine＋-ly → 天生如此地",
+    "真正地、誠心地",
+    "She was genuinely pleased to hear the good news."
+   ],
+   [
+    "ordinary",
+    "ordin（秩序、常規）＋-ary（……的）",
+    "普通的、平常的",
+    "It was an ordinary Tuesday until the letter arrived."
+   ],
+   [
+    "qualified",
+    "qual（性質）＋-ify（使成為）＋-ed",
+    "有資格的、合格的",
+    "You do not need to feel qualified before you try something new."
+   ]
+  ],
+  "chunks": [
+   [
+    "have nothing to do with",
+    "與……毫無關係",
+    "Her hobby has nothing to do with her job in finance."
+   ],
+   [
+    "tend to",
+    "往往會、傾向於",
+    "People tend to remember stories better than lists."
+   ],
+   [
+    "be genuinely interested in",
+    "對……真正感興趣",
+    "He is genuinely interested in how other cultures cook."
+   ]
+  ]
+ },
+ {
   "date": "2026-12-23",
   "topic": "Comfort Zone & Small Risks",
   "title": "Stepping a Little Outside Your Comfort Zone",
