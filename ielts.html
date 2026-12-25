@@ -1268,6 +1268,10 @@ function quickPanel(){
   `<h4 style="margin:14px 0 4px">錯題快速分流</h4><div class="scroll"><table class="tbl"><thead><tr><th>狀況</th><th>多半是</th><th>補法</th></tr></thead><tbody>${q.triage.map(r=>`<tr><th>${esc(r[0])}</th><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')}</tbody></table></div>`+
   `<p class="note">整理自本站的作答技巧、備考重點，以及 Threads 貼文的內容摘要，非 IELTS 官方資料。</p></section>`;
 }
+function toolsPanel(){
+  const T=[['Cambridge Dictionary','查搭配詞與真實例句，不要逐字翻中文。','每個新語塊查一次例句；記下它常搭配的動詞、介系詞。寫作換字前先確認搭配，例：mitigate the impact of、curb illegal dumping。'],['Daily Dictation','聽寫練拼寫、單複數、字尾 s，對應聽力填空的失分點。','每次 10 分鐘，聽一句打一句；錯處記進錯題本，分類為沒聽到、沒聽懂、拼字、單複數。週六模擬考前後各練一次。']];
+  return `<section class="panel" style="border-left:4px solid var(--pen)"><h3 style="margin-top:0">輔助工具用法</h3>`+T.map(t=>`<div style="margin:10px 0"><b>${esc(t[0])}</b>｜${esc(t[1])}<p class="note" style="margin:4px 0 0">${esc(t[2])}</p></div>`).join('')+`<p class="note">整理自社群貼文與本站做法，非 IELTS 官方資料。</p></section>`;
+}
 function guidePanel(){
   const a=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
   const sec=(t,items)=>`<details><summary><b>${t}</b></summary><ul>${items.map(i=>`<li>${i}</li>`).join('')}</ul></details>`;
@@ -1327,7 +1331,7 @@ function causePanel(){
 }
 function viewKeys(){
   const block=(name,x)=>`<p style="margin:14px 0 4px"><b>${name}</b>　${esc(x[0])}</p><ul>${x[1].map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`;
-  app.innerHTML=`<section class="skhead" style="--sk:var(--pen)"><h2>備考重點<span>Key Points</span></h2><p class="lead">四科各分短期衝刺與長期抗戰。整理自社群圖卡，非 IELTS 官方資料。</p></section>${quickPanel()}${emphPanel()}${causePanel()}${guidePanel()}${KEYS.map(k=>`<div class="panel dly" style="border-left:4px solid var(--${k[0]})"><h3 style="margin-top:0">${k[1]}</h3>${block('短期衝刺',k[2])}${block('長期抗戰',k[3])}</div>`).join('')}<p class="note">大小寫：聽力與閱讀答案大小寫通常不影響得分，拼寫與單複數才要特別小心。</p>${techPanel()}`;
+  app.innerHTML=`<section class="skhead" style="--sk:var(--pen)"><h2>備考重點<span>Key Points</span></h2><p class="lead">四科各分短期衝刺與長期抗戰。整理自社群圖卡，非 IELTS 官方資料。</p></section>${quickPanel()}${toolsPanel()}${emphPanel()}${causePanel()}${guidePanel()}${KEYS.map(k=>`<div class="panel dly" style="border-left:4px solid var(--${k[0]})"><h3 style="margin-top:0">${k[1]}</h3>${block('短期衝刺',k[2])}${block('長期抗戰',k[3])}</div>`).join('')}<p class="note">大小寫：聽力與閱讀答案大小寫通常不影響得分，拼寫與單複數才要特別小心。</p>${techPanel()}`;
 }
 function viewSkill(s){
   const k=SK[s],F=FACTS[s];
